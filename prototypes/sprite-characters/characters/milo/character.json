@@ -1,0 +1,197 @@
+{
+  "schema": "sprite-character/1",
+  "id": "milo",
+  "displayName": "Milo",
+  "status": "ready",
+  "status_values": "pending = no production reference yet · in_production = sheets received, pipeline running · ready = QA passed · reference = Alexander (frozen, the measuring stick) · fixture = QA test data, never a character",
+  "game_roster": {
+    "id": "milo",
+    "access": "FREE"
+  },
+  "card_artwork": "Web Content/assets/Milo.png",
+  "asset_root": "prototypes/sprite-characters/characters/milo/",
+  "world_height": 1.75,
+  "world_height_note": "feet to hair top in world units; set from the turnaround (chibi heights differ per character)",
+  "frame": {
+    "size": 1024,
+    "feet_point": [
+      512,
+      960
+    ],
+    "figure_height_px": 875
+  },
+  "frame_note": "every character is normalised to the same frame (feet point + figure height) so texel density is equal; real height differences come only from world_height",
+  "directions": [
+    "front",
+    "front_right",
+    "right",
+    "back_right",
+    "back",
+    "back_left",
+    "left",
+    "front_left"
+  ],
+  "states": {
+    "idle": {
+      "frames": 48,
+      "fps": 24,
+      "loop": true
+    },
+    "walk": {
+      "frames": 20,
+      "fps": 24,
+      "loop": true
+    }
+  },
+  "states_not_in_scope": [
+    "run",
+    "board actions"
+  ],
+  "reference_sheets": {
+    "master_design": "source/master_design.png",
+    "turnaround_8dir": "reference/turnaround_8dir.webp",
+    "turnaround_sources": "source/candidates/turnaround_v2_2026-11-21/",
+    "parts_front": "source/candidates/parts_front_v2_2026-11-23.png",
+    "parts_front_right": "source/candidates/parts_front_right_v2_clean_2026-11-23.png",
+    "parts_right": "source/candidates/parts_right_clean_2026-11-23.png",
+    "parts_back_right": "source/candidates/parts_back_right_clean_2026-11-23.png",
+    "parts_back": "source/candidates/parts_back_v2_clean_2026-11-23.png",
+    "parts_back_left": "source/candidates/parts_back_left_clean_2026-11-23.png",
+    "parts_left": "source/candidates/parts_left_clean_2026-11-23.png",
+    "parts_front_left": "source/candidates/parts_front_left_clean_2026-11-23.png"
+  },
+  "sheet_layout": "standard_v2",
+  "sheet_layout_note": "standard_v2 = the panel layout of Alexander source_v2 (see templates/REFERENCE_SPEC.md); another layout needs its own slice map",
+  "rig": {
+    "naming": "technical_rig_sheet_v2",
+    "parts_dir": "validated_parts",
+    "rigs_dir": "rigs",
+    "extra_parts": [
+      {
+        "name": "glasses",
+        "parent": "head_base",
+        "z": "front / 3/4 front / side: top of the head group (over hair_front); back 3/4: under hair_front (temple tip beside the ear); none in back",
+        "swing": "none (moves with the head)",
+        "lenses": "alpha 0",
+        "directions": [
+          "front",
+          "front_right",
+          "right",
+          "back_right",
+          "back_left",
+          "left",
+          "front_left"
+        ]
+      }
+    ]
+  },
+  "rig_note": "extra_parts: e.g. skirt, hair_long_back, tie, glasses — each with parent, z rule and swing (see REFERENCE_SPEC.md)",
+  "clothing": {
+    "upper": "cream collared button-up shirt, short sleeves with folded cuffs, untucked, chest pocket on the character's left",
+    "lower": "trousers",
+    "lower_note": "straight dark brown-grey trousers, hems folded once",
+    "shoes": "plain white rounded shoes",
+    "long_hair": false,
+    "accessories": [
+      "glasses (black frame + black temples)",
+      "earbud_left",
+      "hoop_earring_left"
+    ],
+    "not_allowed": [
+      "watch",
+      "belt",
+      "bag",
+      "necklace",
+      "logos"
+    ]
+  },
+  "asymmetric_details": [
+    {
+      "name": "earbud_and_hoop",
+      "character_side": "left",
+      "region": "left ear (on head_base)",
+      "visible_in": [
+        "front",
+        "back",
+        "back_left",
+        "left",
+        "front_left"
+      ]
+    },
+    {
+      "name": "chest_pocket",
+      "character_side": "left",
+      "region": "left chest (on torso)",
+      "visible_in": [
+        "front",
+        "front_right",
+        "left",
+        "front_left"
+      ]
+    }
+  ],
+  "asymmetric_note": "each: {name, character_side: left|right, region, visible_in:[directions]} — QA checks it is never mirrored",
+  "repairs": [],
+  "repairs_note": "art-sheet repairs actually applied (Alexander needed: side torso arm removal, eyes drawn, hip trim, toe direction). New characters start with none and add only what QA proves necessary",
+  "atlas": {
+    "manifest_v2": "atlas_v2/manifest.json",
+    "tiers": [
+      "sd",
+      "hd"
+    ],
+    "formats": [
+      "uastc",
+      "webp"
+    ]
+  },
+  "qa": {
+    "report": "qa/qa_report.json"
+  },
+  "identity_notes_from_card": [
+    "thick fluffy very dark brown hair, warm highlights, bangs to the top of the glasses, tapered nape",
+    "black rectangular thick-rimmed glasses, dark navy-blue temple arms",
+    "white stem wireless earbud + small silver hoop on the character's LEFT ear (card faces screen-left = left side visible)",
+    "cream / off-white collared button-up shirt",
+    "card is an anime side profile: identity only, not a sprite source"
+  ],
+  "missing_deliverables": [],
+  "order": 2,
+  "image_spec": "reference/MILO_IMAGE_SPEC.md",
+  "design_decisions": {
+    "2026-11-21": "master = Milo's Cozy 3D Life-Sim Avatar-2.png; 'Milo chibi in polished studio light-2.png' not used (realistic hair, does not match MAMA/Alexander); glasses temples black as in the master (card shows navy)",
+    "turnaround_v1_2026-11-21": "not accepted: sides of earbud/pocket correct in all 8 views, but head larger / legs shorter, hair lighter and curlier with bangs over the glasses, trousers chocolate brown, figures 680-695 px (< 800). Re-prompt in MILO_IMAGE_SPEC.md 11.1",
+    "turnaround_v2_2026-11-21": "accepted: 4 sheets x 2 views, 900-907 px, earbud/pocket/glasses correct in all 8 views, hair and trousers match the master; head ~5-8% larger than the master (style-level, accepted)",
+    "parts_front_2026-11-23": "partial: head_base, eyes_closed, glasses, torso, arms, legs usable; hair_front and hair_back rejected (hair_back drawn as back-of-head view, hair_front does not match figure); head group 0.83-0.92 of figure scale",
+    "parts_front_v2_2026-11-23": "accepted: whole sheet replaces v1; head group fits at x1.20, hair_back sx_fit ~1.18, head silhouette IoU 0.914",
+    "parts_front_right_2026-11-23": "rejected: face style drift (brown anime eyes with whites/lids instead of black dot eyes), shaggier hair touching glasses; body parts fine",
+    "parts_front_right_v2_2026-11-23": "accepted after Pixelmator background removal + pixel repair from the original: source/candidates/parts_front_right_v2_clean_2026-11-23.png",
+    "parts_right_2026-11-23": "accepted: matches turnaround, real alpha; dust cleaned -> parts_right_clean_2026-11-23.png",
+    "parts_back_right_2026-11-23": "accepted: matches turnaround, real alpha; glasses piece is temple only -> cut visible glasses from the figure at fit time",
+    "parts_back_2026-11-23": "rejected: hair drawn as spiky flared strands (turnaround/back_right are rounded chunky locks); RGB white background, no alpha",
+    "parts_back_v2_2026-11-23": "accepted: rounded hair, real alpha after background removal; dust cleaned -> parts_back_v2_clean_2026-11-23.png",
+    "parts_back_left_2026-11-23": "accepted: earbud on near left ear, rounded hair; stray glasses bit removed from head_base -> parts_back_left_clean_2026-11-23.png",
+    "parts_left_2026-11-23": "accepted: earbud on all left heads, pocket visible; shirt has no front buttons and body slightly slimmer than turnaround (noted)",
+    "parts_front_left_2026-11-23": "accepted: earbud on near left ear in all heads, pocket + buttons; dust cleaned",
+    "parts_colour_drift_2026-11-23": "hair 12-18 levels lighter in back/back_left/left/front_left; normalise hair/shirt/trousers/skin per direction to the front sheet when cutting parts",
+    "production_2026-11-23": "produced from the 8 accepted sheets; visual review found eyes hidden behind the glasses in left / front_left / front_right -> glasses anchored on the head_base eye dots, front_right hair_front lock moved off the far eye, new QA check (eyes visible through the lenses); qa_character PASS 100/100 (MILO_PRODUCTION_QA.md)"
+  },
+  "reference_plan": {
+    "master_design": "source/master_design.png (done)",
+    "turnaround": [
+      "source/turnaround_a.png",
+      "source/turnaround_b.png"
+    ],
+    "parts": "source/candidates/parts_<direction>_<date>.png (front first, then 7)",
+    "no_neck_part": true,
+    "no_hips_part": true
+  },
+  "master_design": {
+    "file": "source/master_design.png",
+    "original": "~/Desktop/PIC/Milo's Cozy 3D Life-Sim Avatar-2.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "note": "sole design authority; same batch and style as MAMA's master"
+  }
+}

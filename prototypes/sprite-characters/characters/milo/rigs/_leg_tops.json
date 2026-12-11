@@ -1,0 +1,178 @@
+{
+ "front_right": {
+  "hem": 682,
+  "crotch_apex": 796,
+  "hips_rows": [
+   610,
+   828
+  ],
+  "hips_px": [
+   235,
+   219
+  ],
+  "hand_cover_filled_px": 3734,
+  "hips_before": {
+   "x": 251.5,
+   "y": 668.35,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "back_right": {
+  "hem": 652,
+  "crotch_apex": 769,
+  "hips_rows": [
+   581,
+   802
+  ],
+  "hips_px": [
+   209,
+   222
+  ],
+  "hand_cover_filled_px": 2166,
+  "hips_before": {
+   "x": 211.5,
+   "y": 638.4,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "back_left": {
+  "hem": 680,
+  "crotch_apex": 796,
+  "hips_rows": [
+   594,
+   829
+  ],
+  "hips_px": [
+   257,
+   236
+  ],
+  "hand_cover_filled_px": 9768,
+  "hips_before": {
+   "x": 209.5,
+   "y": 665.95,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "front_left": {
+  "hem": 654,
+  "crotch_apex": 771,
+  "hips_rows": [
+   587,
+   804
+  ],
+  "hips_px": [
+   233,
+   218
+  ],
+  "hand_cover_filled_px": 2978,
+  "hips_before": {
+   "x": 192.5,
+   "y": 640.1,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "front": {
+  "hem": 658,
+  "crotch_apex": 717,
+  "hips_rows": [
+   579,
+   750
+  ],
+  "hips_px": [
+   223,
+   172
+  ],
+  "hand_cover_filled_px": 5699,
+  "hips_before": {
+   "x": 239.5,
+   "y": 635.4,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "right": {
+  "hem": 666,
+  "crotch_apex": 791,
+  "hips_rows": [
+   608,
+   848
+  ],
+  "hips_px": [
+   170,
+   241
+  ],
+  "hand_cover_filled_px": 6512,
+  "hips_before": {
+   "x": 237.0,
+   "y": 691.75,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "back": {
+  "hem": 688,
+  "crotch_apex": 738,
+  "hips_rows": [
+   617,
+   771
+  ],
+  "hips_px": [
+   240,
+   155
+  ],
+  "hand_cover_filled_px": 4769,
+  "hips_before": {
+   "x": 216.0,
+   "y": 664.05,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ },
+ "left": {
+  "hem": 639,
+  "crotch_apex": 748,
+  "hips_rows": [
+   583,
+   779
+  ],
+  "hips_px": [
+   153,
+   197
+  ],
+  "hand_cover_filled_px": 5394,
+  "hips_before": {
+   "x": 165.5,
+   "y": 625.3,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 1.0
+  }
+ }
+}

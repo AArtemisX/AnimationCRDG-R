@@ -1,0 +1,269 @@
+{
+ "direction": "front",
+ "version": 2,
+ "naming": "technical_rig_sheet_v2",
+ "facing_deg": 0,
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 1.0,
+   "x": 239.5,
+   "y": 658.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null,
+   "source_part": "torso",
+   "fit_scale": 0.877
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 1.0,
+   "x": 239.5,
+   "y": 604.8,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "source_part": "hips"
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 1.0,
+   "x": 233.0,
+   "y": 404.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.95,
+   "parent": "torso",
+   "source_part": "neck",
+   "fit_scale": 1.0,
+   "sy_fit": 0.6,
+   "sx_fit": 0.8
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 0.9983,
+   "x": 232.85,
+   "y": 420.52,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso",
+   "source_part": "head_base",
+   "fit_scale": 1.19
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 0.9983,
+   "x": 237.85,
+   "y": 154.97,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base",
+   "source_part": "hair_front",
+   "fit_scale": 1.178
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 0.9983,
+   "x": 228.36,
+   "y": 181.92,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 0.2,
+   "parent": "head_base",
+   "source_part": "hair_back",
+   "fit_scale": 1.142,
+   "fit_sx": 1.24
+  },
+  "leg_screen_left": {
+   "image": "leg_a.png",
+   "s": 1.0,
+   "x": 186.5,
+   "y": 647.5,
+   "r": 1.0,
+   "pv": [
+    0.5744,
+    0.0
+   ],
+   "z": 1.0,
+   "parent": null,
+   "source_part": "leg_a",
+   "fit_scale": 0.877,
+   "screen_side": "screen_left",
+   "character_side": "right"
+  },
+  "leg_screen_right": {
+   "image": "leg_b.png",
+   "s": 1.0,
+   "x": 296.0,
+   "y": 646.5,
+   "r": 0.0,
+   "pv": [
+    0.4106,
+    0.0
+   ],
+   "z": 1.1,
+   "parent": null,
+   "source_part": "leg_b",
+   "fit_scale": 0.877,
+   "screen_side": "screen_right",
+   "character_side": "left"
+  },
+  "arm_screen_left": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 135.0,
+   "y": 448.5,
+   "r": 0.0,
+   "pv": [
+    0.7273,
+    0.0
+   ],
+   "z": 2.5,
+   "parent": "torso",
+   "source_part": "arm_near",
+   "fit_scale": 0.877,
+   "screen_side": "screen_left",
+   "character_side": "right"
+  },
+  "arm_screen_right": {
+   "image": "arm_far.png",
+   "s": 1.0,
+   "x": 340.0,
+   "y": 449.5,
+   "r": 0.0,
+   "pv": [
+    0.2627,
+    0.0
+   ],
+   "z": 2.6,
+   "parent": "torso",
+   "source_part": "arm_far",
+   "fit_scale": 0.877,
+   "screen_side": "screen_right",
+   "character_side": "left"
+  },
+  "eyes_closed": {
+   "image": "eyes_closed.png",
+   "s": 0.9983,
+   "x": 232.85,
+   "y": 420.52,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4.01,
+   "parent": "head_base",
+   "op": 0.0,
+   "generated": true
+  },
+  "glasses": {
+   "image": "glasses.png",
+   "s": 0.8463,
+   "x": 234.24,
+   "y": 318.65,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.4,
+   "parent": "head_base",
+   "source_part": "glasses",
+   "fit_scale": 1.142,
+   "swing": "none",
+   "eye_anchor": "scale x0.848 (lens spacing = eye spacing), centred on both eyes"
+  }
+ },
+ "norm": {
+  "height": 964,
+  "foot_x": 239.0,
+  "foot_y": 964.0,
+  "ref_size": [
+   458,
+   965
+  ]
+ },
+ "fit": {
+  "method": "fit_milo_parts.py: colour-class body fit, glasses/eye-dot head, hair silhouette, composite descent",
+  "log": {
+   "pairs": {
+    "arms": {
+     "chosen": [
+      "limb_arm_1",
+      "limb_arm_2"
+     ],
+     "score": 1.8362,
+     "swapped_score": 0.5367
+    },
+    "legs": {
+     "chosen": [
+      "limb_leg_1",
+      "limb_leg_2"
+     ],
+     "score": 1.8676,
+     "swapped_score": 1.7318
+    }
+   },
+   "head": [
+    "head scale from eye spacing 125.6 / 103.4 = 1.215 (composite search 1.230)",
+    "glasses on the figure frame: scale 1.189 (lens spacing 1.189)",
+    "hair on the silhouette: hair_back x1.142 sx 1.24, hair_front x1.178",
+    "head_base composite search under the hair: scale 1.190"
+   ],
+   "head_descent_shift": {
+    "head_base": [
+     -47.0,
+     -70.0
+    ],
+    "glasses": [
+     0.0,
+     0.0
+    ]
+   },
+   "composite_error": [
+    0.0935,
+    0.0607
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 1,0; ECC affine refine); only the eye region (9329 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 128x70, head skin colour [243.0, 190.0, 159.0] (design shows no neck)"
+   ]
+  },
+  "legs": "fit_mama_legs.py: legs moved/tilted onto the figure trousers, hips re-cut to the crotch apex, leg tops curved + faded",
+  "polish": "polish_rig.py 2026-11-21: head seated on the collar, nape strip removed, front/back arms above legs",
+  "leg_tops": "fit_leg_tops.py 2026-11-21: hips re-cut from the figure, leg tops curved + faded",
+  "heads": "normalize_heads.py 2026-11-24: head group x1.145 -> head ratio 0.451 (target 0.450)"
+ },
+ "ref_norm": {
+  "ref_size": [
+   458,
+   965
+  ]
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "repairs": {
+  "front": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.877",
+    "arm_near: x0.877",
+    "arm_far: x0.877",
+    "leg_a: x0.877",
+    "leg_b: x0.877",
+    "head_base: x1.19",
+    "glasses: x1.142",
+    "hair_back: x1.142 sx 1.24",
+    "hair_front: x1.178"
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 1,0; ECC affine refine); only the eye region (9329 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 128x70, head skin colour [243.0, 190.0, 159.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 640-751 (hem 658, crotch apex 717)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 7005->6361 px, extra 385->586 px"
+   ]
+  },
+  "left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.877",
+    "arm_near: x0.979",
+    "arm_far: x0.898",
+    "leg_a: x0.877",
+    "leg_b: x0.877",
+    "head_base: x0.78",
+    "glasses: x0.828",
+    "hair_back: x0.905",
+    "hair_front: x0.959"
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 0,1; ECC affine refine); only the eye region (2858 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 60x45, head skin colour [241.0, 189.0, 158.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 639-703 (hem 639, crotch apex 669)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 5596->1532 px, extra 866->1727 px"
+   ],
+   "glasses": [
+    "glasses put back on the figure frame (mask fit); a composite descent had pushed them 87 px onto the back of the head"
+   ]
+  },
+  "front_left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.86",
+    "arm_near: x0.843",
+    "arm_far: x0.877",
+    "leg_a: x0.877",
+    "leg_b: x0.877",
+    "head_base: x1.147",
+    "glasses: x1.177",
+    "hair_back: x1.25",
+    "hair_front: x1.25"
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.01, shift -1,-2; ECC affine refine); only the eye region (3830 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 83x68, head skin colour [242.0, 192.0, 160.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 636-744 (hem 654, crotch apex 710)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 18629->4374 px, extra 1042->917 px"
+   ]
+  },
+  "right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.877",
+    "arm_near: x0.938",
+    "arm_far: x0.877",
+    "leg_a: x0.877",
+    "leg_b: x0.877",
+    "head_base: x0.953",
+    "glasses: x0.934",
+    "hair_back: x1.138",
+    "hair_front: x1.171"
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 1,0; ECC affine refine); only the eye region (4426 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 85x56, head skin colour [236.0, 183.0, 151.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 666-758 (hem 666, crotch apex 696)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 9197->4959 px, extra 1151->738 px"
+   ]
+  },
+  "front_right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.877",
+    "arm_near: x0.877",
+    "arm_far: x0.877",
+    "leg_a: x0.877",
+    "leg_b: x0.877",
+    "head_base: x1.232",
+    "glasses: x1.126",
+    "hair_back: x1.182",
+    "hair_front: x1.332"
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.01, shift -3,-1; ECC affine refine); only the eye region (10720 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 103x71, head skin colour [244.0, 193.0, 162.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 664-732 (hem 682, crotch apex 698)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 11394->10378 px, extra 230->33 px"
+   ],
+   "sleeve": [
+    "arm_near lowered 14 ref px so the sleeve cap stays under the shoulder line in every frame (271 -> 0 px poke)"
+   ],
+   "eyes": [
+    "far eye was under a hair_front lock: head_base + glasses -16 px, hair_front +24, hair_back +16 (far eye visible 13% -> 87%)"
+   ]
+  },
+  "back_right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.931",
+    "arm_near: x0.931",
+    "arm_far: x0.931",
+    "leg_a: x1.039",
+    "leg_b: x0.953",
+    "head_base: x0.95",
+    "hair_back: x1.044",
+    "hair_front: x1.163"
+   ],
+   "neck": [
+    "generated filler 77x56, head skin colour [236.0, 184.0, 153.0] (design shows no neck)"
+   ],
+   "glasses": [
+    "glasses cut from the figure (sheet x 360-402, y 378-448) as the dark-grey frame (max < 105, r-b < 11), 1375 px; the sheet temple piece is not used"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 634-805 (hem 652, crotch apex 771)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 12114->2110 px, extra 1731->1701 px"
+   ]
+  },
+  "back_left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.826",
+    "arm_near: x0.931",
+    "arm_far: x0.895",
+    "leg_a: x0.931",
+    "leg_b: x0.931",
+    "head_base: x0.888",
+    "glasses: x0.818",
+    "hair_back: x0.997",
+    "hair_front: x1.026"
+   ],
+   "neck": [
+    "generated filler 78x60, head skin colour [242.0, 194.0, 164.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 662-830 (hem 680, crotch apex 796)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 17652->2629 px, extra 1808->1443 px"
+   ]
+  },
+  "back": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "colour": [
+    "normalised to the front sheet per group (qa/colour_normalise.json)"
+   ],
+   "scale": [
+    "torso: x0.86",
+    "arm_near: x0.842",
+    "arm_far: x0.86",
+    "leg_a: x0.895",
+    "leg_b: x0.895",
+    "head_base: x0.971",
+    "hair_back: x1.055",
+    "hair_front: x0.933"
+   ],
+   "neck": [
+    "generated filler 97x63, head skin colour [241.0, 191.0, 161.0] (design shows no neck)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 670-760 (hem 688, crotch apex 726)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 3720->3087 px, extra 5145->5178 px"
+   ],
+   "head_base": [
+    "re-placed from the figure ears: outer ear edges 21..399 and ear bottom 368 (reference px) -> scale x1.133 of the raw cut (was 0.971, left ear + earbud hidden under hair_back), resampled once from the raw cut"
+   ],
+   "hair_back": [
+    "scale 1.013, moved up so the ears, earbud and hoop show beside it as in the figure (hair over the figure ear area 39% -> 4%); the sheet hair is wider at ear level than the figure hair"
+   ]
+  },
+  "_all_face_views": {
+   "glasses_eye_anchor": [
+    "glasses re-placed on the head_base eye dots (milo_rig_extras.eye_anchor_glasses): front x0.848 +25 px down, front_right x0.938, left +14,+33, front_left near lens on the eye (-40,+23); right kept (no enclosed lens)"
+   ]
+  }
+ },
+ "source_names": {
+  "front": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "left": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "front_left": {
+   "arm_near": "limb_arm_2",
+   "arm_far": "limb_arm_1",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "right": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "front_right": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "back_right": {
+   "arm_near": "limb_arm_2",
+   "arm_far": "limb_arm_1",
+   "leg_a": "limb_leg_2",
+   "leg_b": "limb_leg_1",
+   "glasses": "figure"
+  },
+  "back_left": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  },
+  "back": {
+   "arm_near": "limb_arm_1",
+   "arm_far": "limb_arm_2",
+   "leg_a": "limb_leg_1",
+   "leg_b": "limb_leg_2"
+  }
+ },
+ "sheets": {
+  "front": "source/candidates/parts_front_v2_2026-11-23.png",
+  "left": "source/candidates/parts_left_clean_2026-11-23.png",
+  "front_left": "source/candidates/parts_front_left_clean_2026-11-23.png",
+  "right": "source/candidates/parts_right_clean_2026-11-23.png",
+  "front_right": "source/candidates/parts_front_right_v2_clean_2026-11-23.png",
+  "back_right": "source/candidates/parts_back_right_clean_2026-11-23.png",
+  "back_left": "source/candidates/parts_back_left_clean_2026-11-23.png",
+  "back": "source/candidates/parts_back_v2_clean_2026-11-23.png"
+ }
+}

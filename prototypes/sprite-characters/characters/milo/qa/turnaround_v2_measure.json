@@ -1,0 +1,50 @@
+{
+ "front": {
+  "height": 904,
+  "width": 424,
+  "feet_y": 921,
+  "sheet": "front_front_right"
+ },
+ "front_right": {
+  "height": 907,
+  "width": 424,
+  "feet_y": 924,
+  "sheet": "front_front_right"
+ },
+ "right": {
+  "height": 900,
+  "width": 395,
+  "feet_y": 922,
+  "sheet": "right_back_right"
+ },
+ "back_right": {
+  "height": 902,
+  "width": 400,
+  "feet_y": 921,
+  "sheet": "right_back_right"
+ },
+ "back": {
+  "height": 905,
+  "width": 406,
+  "feet_y": 922,
+  "sheet": "back_back_left"
+ },
+ "back_left": {
+  "height": 907,
+  "width": 385,
+  "feet_y": 924,
+  "sheet": "back_back_left"
+ },
+ "left": {
+  "height": 903,
+  "width": 399,
+  "feet_y": 922,
+  "sheet": "left_front_left"
+ },
+ "front_left": {
+  "height": 906,
+  "width": 406,
+  "feet_y": 923,
+  "sheet": "left_front_left"
+ }
+}

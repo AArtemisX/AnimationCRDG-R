@@ -1,0 +1,1411 @@
+{
+ "front": {
+  "figure": {
+   "box": [
+    37,
+    67,
+    493,
+    1031
+   ],
+   "area": 289092,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    663,
+    693,
+    896,
+    968
+   ],
+   "area": 51318,
+   "fr": {
+    "shirt": 0.979,
+    "dark": 0.0,
+    "skin": 0.007,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.18
+  },
+  "hair_back": {
+   "box": [
+    843,
+    376,
+    1156,
+    656
+   ],
+   "area": 66768,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.89
+  },
+  "hair_front": {
+   "box": [
+    497,
+    386,
+    837,
+    648
+   ],
+   "area": 55812,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.77
+  },
+  "limb_arm_1": {
+   "box": [
+    486,
+    719,
+    622,
+    971
+   ],
+   "area": 18933,
+   "fr": {
+    "shirt": 0.402,
+    "dark": 0.001,
+    "skin": 0.576,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.85
+  },
+  "limb_arm_2": {
+   "box": [
+    930,
+    718,
+    1063,
+    971
+   ],
+   "area": 18826,
+   "fr": {
+    "shirt": 0.403,
+    "dark": 0.001,
+    "skin": 0.577,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.9
+  },
+  "limb_leg_1": {
+   "box": [
+    1092,
+    671,
+    1229,
+    1030
+   ],
+   "area": 42794,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.763,
+    "skin": 0.0,
+    "white": 0.192,
+    "black": 0.0
+   },
+   "aspect": 2.61
+  },
+  "limb_leg_2": {
+   "box": [
+    1271,
+    671,
+    1409,
+    1030
+   ],
+   "area": 42930,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.762,
+    "skin": 0.0,
+    "white": 0.192,
+    "black": 0.0
+   },
+   "aspect": 2.59
+  },
+  "glasses": {
+   "box": [
+    1174,
+    494,
+    1430,
+    576
+   ],
+   "area": 5988,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.021,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.979
+   },
+   "aspect": 0.32
+  },
+  "head_base": {
+   "box": [
+    528,
+    87,
+    885,
+    354
+   ],
+   "area": 71279,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.032,
+    "skin": 0.912,
+    "white": 0.012,
+    "black": 0.03
+   },
+   "aspect": 0.75,
+   "eye_dots": 2
+  },
+  "eyes_closed_head": {
+   "box": [
+    937,
+    87,
+    1292,
+    354
+   ],
+   "area": 70907,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.041,
+    "skin": 0.936,
+    "white": 0.011,
+    "black": 0.0
+   },
+   "aspect": 0.75,
+   "eye_dots": 0
+  }
+ },
+ "front_right": {
+  "figure": {
+   "box": [
+    17,
+    36,
+    490,
+    998
+   ],
+   "area": 292328,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    527,
+    662,
+    764,
+    942
+   ],
+   "area": 53653,
+   "fr": {
+    "shirt": 0.901,
+    "dark": 0.0,
+    "skin": 0.03,
+    "white": 0.005,
+    "black": 0.0
+   },
+   "aspect": 1.18
+  },
+  "hair_back": {
+   "box": [
+    844,
+    339,
+    1181,
+    635
+   ],
+   "area": 71397,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.88
+  },
+  "hair_front": {
+   "box": [
+    484,
+    345,
+    829,
+    614
+   ],
+   "area": 59430,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.78
+  },
+  "limb_arm_1": {
+   "box": [
+    793,
+    678,
+    907,
+    924
+   ],
+   "area": 19309,
+   "fr": {
+    "shirt": 0.391,
+    "dark": 0.002,
+    "skin": 0.589,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.15
+  },
+  "limb_arm_2": {
+   "box": [
+    980,
+    679,
+    1088,
+    924
+   ],
+   "area": 18240,
+   "fr": {
+    "shirt": 0.418,
+    "dark": 0.0,
+    "skin": 0.574,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.26
+  },
+  "limb_leg_1": {
+   "box": [
+    1131,
+    673,
+    1284,
+    992
+   ],
+   "area": 38876,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.77,
+    "skin": 0.0,
+    "white": 0.208,
+    "black": 0.0
+   },
+   "aspect": 2.08
+  },
+  "limb_leg_2": {
+   "box": [
+    1308,
+    674,
+    1471,
+    972
+   ],
+   "area": 36577,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.732,
+    "skin": 0.0,
+    "white": 0.232,
+    "black": 0.0
+   },
+   "aspect": 1.82
+  },
+  "glasses": {
+   "box": [
+    1204,
+    466,
+    1507,
+    560
+   ],
+   "area": 10278,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.217,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.774
+   },
+   "aspect": 0.31
+  },
+  "head_base": {
+   "box": [
+    551,
+    52,
+    827,
+    314
+   ],
+   "area": 60013,
+   "fr": {
+    "shirt": 0.004,
+    "dark": 0.038,
+    "skin": 0.929,
+    "white": 0.002,
+    "black": 0.022
+   },
+   "aspect": 0.95,
+   "eye_dots": 2
+  },
+  "eyes_closed_head": {
+   "box": [
+    905,
+    53,
+    1180,
+    314
+   ],
+   "area": 59044,
+   "fr": {
+    "shirt": 0.004,
+    "dark": 0.025,
+    "skin": 0.968,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.95,
+   "eye_dots": 0
+  }
+ },
+ "right": {
+  "figure": {
+   "box": [
+    41,
+    15,
+    472,
+    1057
+   ],
+   "area": 247809,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    464,
+    699,
+    672,
+    1000
+   ],
+   "area": 48982,
+   "fr": {
+    "shirt": 0.855,
+    "dark": 0.004,
+    "skin": 0.006,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.44
+  },
+  "hair_back": {
+   "box": [
+    467,
+    335,
+    794,
+    687
+   ],
+   "area": 79340,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.08
+  },
+  "hair_front": {
+   "box": [
+    845,
+    366,
+    1142,
+    642
+   ],
+   "area": 49399,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.93
+  },
+  "limb_arm_1": {
+   "box": [
+    709,
+    720,
+    818,
+    990
+   ],
+   "area": 23547,
+   "fr": {
+    "shirt": 0.363,
+    "dark": 0.0,
+    "skin": 0.627,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.46
+  },
+  "limb_arm_2": {
+   "box": [
+    875,
+    720,
+    986,
+    987
+   ],
+   "area": 21593,
+   "fr": {
+    "shirt": 0.379,
+    "dark": 0.0,
+    "skin": 0.608,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.39
+  },
+  "limb_leg_1": {
+   "box": [
+    1036,
+    704,
+    1211,
+    1050
+   ],
+   "area": 47843,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.749,
+    "skin": 0.0,
+    "white": 0.223,
+    "black": 0.0
+   },
+   "aspect": 1.97
+  },
+  "limb_leg_2": {
+   "box": [
+    1234,
+    707,
+    1411,
+    1045
+   ],
+   "area": 44382,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.729,
+    "skin": 0.0,
+    "white": 0.236,
+    "black": 0.0
+   },
+   "aspect": 1.9
+  },
+  "glasses": {
+   "box": [
+    1173,
+    502,
+    1388,
+    603
+   ],
+   "area": 7321,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.158,
+    "skin": 0.0,
+    "white": 0.096,
+    "black": 0.7
+   },
+   "aspect": 0.47
+  },
+  "head_base": {
+   "box": [
+    523,
+    47,
+    820,
+    317
+   ],
+   "area": 64405,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.012,
+    "skin": 0.97,
+    "white": 0.001,
+    "black": 0.014
+   },
+   "aspect": 0.91,
+   "eye_dots": 1
+  },
+  "eyes_closed_head": {
+   "box": [
+    891,
+    47,
+    1187,
+    317
+   ],
+   "area": 64207,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.013,
+    "skin": 0.986,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.91,
+   "eye_dots": 0
+  }
+ },
+ "back_right": {
+  "figure": {
+   "box": [
+    11,
+    147,
+    422,
+    1139
+   ],
+   "area": 260345,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    403,
+    799,
+    603,
+    1089
+   ],
+   "area": 47900,
+   "fr": {
+    "shirt": 0.987,
+    "dark": 0.0,
+    "skin": 0.001,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.45
+  },
+  "hair_back": {
+   "box": [
+    408,
+    417,
+    770,
+    782
+   ],
+   "area": 97365,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.01
+  },
+  "hair_front": {
+   "box": [
+    786,
+    462,
+    1079,
+    727
+   ],
+   "area": 42534,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.9
+  },
+  "limb_arm_1": {
+   "box": [
+    627,
+    824,
+    728,
+    1078
+   ],
+   "area": 19165,
+   "fr": {
+    "shirt": 0.369,
+    "dark": 0.0,
+    "skin": 0.626,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.5
+  },
+  "limb_arm_2": {
+   "box": [
+    764,
+    824,
+    864,
+    1080
+   ],
+   "area": 20103,
+   "fr": {
+    "shirt": 0.344,
+    "dark": 0.0,
+    "skin": 0.649,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.54
+  },
+  "limb_leg_1": {
+   "box": [
+    896,
+    800,
+    1051,
+    1139
+   ],
+   "area": 44146,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.758,
+    "skin": 0.0,
+    "white": 0.205,
+    "black": 0.0
+   },
+   "aspect": 2.18
+  },
+  "limb_leg_2": {
+   "box": [
+    1063,
+    800,
+    1233,
+    1140
+   ],
+   "area": 44666,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.734,
+    "skin": 0.0,
+    "white": 0.236,
+    "black": 0.0
+   },
+   "aspect": 1.99
+  },
+  "glasses": {
+   "box": [
+    1100,
+    617,
+    1207,
+    673
+   ],
+   "area": 2578,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.637,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.301
+   },
+   "aspect": 0.53
+  },
+  "head_base": {
+   "box": [
+    627,
+    139,
+    898,
+    408
+   ],
+   "area": 60435,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.0,
+    "skin": 0.998,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.99,
+   "eye_dots": 0
+  }
+ },
+ "back": {
+  "figure": {
+   "box": [
+    12,
+    39,
+    436,
+    1006
+   ],
+   "area": 296154,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    487,
+    547,
+    748,
+    875
+   ],
+   "area": 70932,
+   "fr": {
+    "shirt": 0.959,
+    "dark": 0.0,
+    "skin": 0.04,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.26
+  },
+  "hair_back": {
+   "box": [
+    801,
+    78,
+    1192,
+    479
+   ],
+   "area": 123941,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.997,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.03
+  },
+  "hair_front": {
+   "box": [
+    1204,
+    190,
+    1524,
+    438
+   ],
+   "area": 45732,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.996,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.78
+  },
+  "limb_arm_1": {
+   "box": [
+    778,
+    574,
+    904,
+    851
+   ],
+   "area": 23753,
+   "fr": {
+    "shirt": 0.373,
+    "dark": 0.0,
+    "skin": 0.625,
+    "white": 0.002,
+    "black": 0.0
+   },
+   "aspect": 2.19
+  },
+  "limb_arm_2": {
+   "box": [
+    980,
+    575,
+    1103,
+    852
+   ],
+   "area": 23852,
+   "fr": {
+    "shirt": 0.369,
+    "dark": 0.0,
+    "skin": 0.63,
+    "white": 0.001,
+    "black": 0.0
+   },
+   "aspect": 2.24
+  },
+  "limb_leg_1": {
+   "box": [
+    1140,
+    569,
+    1297,
+    926
+   ],
+   "area": 49728,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.769,
+    "skin": 0.0,
+    "white": 0.202,
+    "black": 0.0
+   },
+   "aspect": 2.27
+  },
+  "limb_leg_2": {
+   "box": [
+    1331,
+    569,
+    1489,
+    925
+   ],
+   "area": 49439,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.771,
+    "skin": 0.0,
+    "white": 0.203,
+    "black": 0.0
+   },
+   "aspect": 2.25
+  },
+  "head_base": {
+   "box": [
+    454,
+    164,
+    788,
+    460
+   ],
+   "area": 73239,
+   "fr": {
+    "shirt": 0.011,
+    "dark": 0.001,
+    "skin": 0.968,
+    "white": 0.012,
+    "black": 0.0
+   },
+   "aspect": 0.89,
+   "eye_dots": 0
+  }
+ },
+ "back_left": {
+  "figure": {
+   "box": [
+    31,
+    38,
+    433,
+    1008
+   ],
+   "area": 275350,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    469,
+    534,
+    735,
+    878
+   ],
+   "area": 73063,
+   "fr": {
+    "shirt": 0.963,
+    "dark": 0.0,
+    "skin": 0.034,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.29
+  },
+  "hair_back": {
+   "box": [
+    793,
+    82,
+    1187,
+    483
+   ],
+   "area": 117760,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.02
+  },
+  "hair_front": {
+   "box": [
+    1206,
+    151,
+    1504,
+    394
+   ],
+   "area": 39561,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.82
+  },
+  "limb_arm_1": {
+   "box": [
+    764,
+    571,
+    897,
+    853
+   ],
+   "area": 24548,
+   "fr": {
+    "shirt": 0.366,
+    "dark": 0.0,
+    "skin": 0.632,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.11
+  },
+  "limb_arm_2": {
+   "box": [
+    968,
+    573,
+    1098,
+    849
+   ],
+   "area": 23602,
+   "fr": {
+    "shirt": 0.371,
+    "dark": 0.0,
+    "skin": 0.627,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.11
+  },
+  "limb_leg_1": {
+   "box": [
+    1134,
+    559,
+    1294,
+    932
+   ],
+   "area": 52452,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.779,
+    "skin": 0.0,
+    "white": 0.189,
+    "black": 0.0
+   },
+   "aspect": 2.32
+  },
+  "limb_leg_2": {
+   "box": [
+    1331,
+    559,
+    1492,
+    932
+   ],
+   "area": 52910,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.78,
+    "skin": 0.0,
+    "white": 0.19,
+    "black": 0.0
+   },
+   "aspect": 2.31
+  },
+  "glasses": {
+   "box": [
+    1231,
+    377,
+    1395,
+    454
+   ],
+   "area": 4363,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 1.0
+   },
+   "aspect": 0.47
+  },
+  "head_base": {
+   "box": [
+    473,
+    160,
+    766,
+    465
+   ],
+   "area": 73677,
+   "fr": {
+    "shirt": 0.001,
+    "dark": 0.003,
+    "skin": 0.978,
+    "white": 0.012,
+    "black": 0.0
+   },
+   "aspect": 1.04,
+   "eye_dots": 0
+  }
+ },
+ "left": {
+  "figure": {
+   "box": [
+    21,
+    70,
+    386,
+    997
+   ],
+   "area": 191726,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    598,
+    503,
+    799,
+    838
+   ],
+   "area": 52545,
+   "fr": {
+    "shirt": 0.858,
+    "dark": 0.0,
+    "skin": 0.139,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.66
+  },
+  "hair_back": {
+   "box": [
+    1192,
+    74,
+    1521,
+    443
+   ],
+   "area": 91046,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.12
+  },
+  "hair_front": {
+   "box": [
+    929,
+    145,
+    1187,
+    375
+   ],
+   "area": 35441,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.89
+  },
+  "limb_arm_1": {
+   "box": [
+    843,
+    554,
+    955,
+    831
+   ],
+   "area": 23202,
+   "fr": {
+    "shirt": 0.37,
+    "dark": 0.0,
+    "skin": 0.627,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.46
+  },
+  "limb_arm_2": {
+   "box": [
+    1023,
+    554,
+    1130,
+    831
+   ],
+   "area": 23118,
+   "fr": {
+    "shirt": 0.369,
+    "dark": 0.0,
+    "skin": 0.628,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.57
+  },
+  "limb_leg_1": {
+   "box": [
+    1164,
+    543,
+    1325,
+    905
+   ],
+   "area": 47844,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.762,
+    "skin": 0.0,
+    "white": 0.213,
+    "black": 0.0
+   },
+   "aspect": 2.24
+  },
+  "limb_leg_2": {
+   "box": [
+    1356,
+    544,
+    1501,
+    905
+   ],
+   "area": 47130,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.78,
+    "skin": 0.0,
+    "white": 0.196,
+    "black": 0.0
+   },
+   "aspect": 2.48
+  },
+  "glasses": {
+   "box": [
+    361,
+    558,
+    560,
+    647
+   ],
+   "area": 5096,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.013,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.978
+   },
+   "aspect": 0.45
+  },
+  "head_base": {
+   "box": [
+    394,
+    167,
+    651,
+    431
+   ],
+   "area": 54191,
+   "fr": {
+    "shirt": 0.003,
+    "dark": 0.021,
+    "skin": 0.945,
+    "white": 0.018,
+    "black": 0.004
+   },
+   "aspect": 1.03,
+   "eye_dots": 1
+  },
+  "eyes_closed_head": {
+   "box": [
+    663,
+    167,
+    919,
+    431
+   ],
+   "area": 54022,
+   "fr": {
+    "shirt": 0.003,
+    "dark": 0.019,
+    "skin": 0.952,
+    "white": 0.017,
+    "black": 0.0
+   },
+   "aspect": 1.03,
+   "eye_dots": 0
+  }
+ },
+ "front_left": {
+  "figure": {
+   "box": [
+    5,
+    41,
+    411,
+    999
+   ],
+   "area": 254048,
+   "fr": null,
+   "aspect": null
+  },
+  "torso": {
+   "box": [
+    610,
+    493,
+    829,
+    811
+   ],
+   "area": 54776,
+   "fr": {
+    "shirt": 0.871,
+    "dark": 0.0,
+    "skin": 0.122,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.45
+  },
+  "hair_back": {
+   "box": [
+    1199,
+    92,
+    1520,
+    446
+   ],
+   "area": 80208,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 1.1
+  },
+  "hair_front": {
+   "box": [
+    914,
+    139,
+    1182,
+    402
+   ],
+   "area": 45503,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 1.0,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 0.98
+  },
+  "limb_arm_1": {
+   "box": [
+    845,
+    534,
+    960,
+    800
+   ],
+   "area": 21582,
+   "fr": {
+    "shirt": 0.316,
+    "dark": 0.0,
+    "skin": 0.68,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.3
+  },
+  "limb_arm_2": {
+   "box": [
+    998,
+    536,
+    1107,
+    804
+   ],
+   "area": 22441,
+   "fr": {
+    "shirt": 0.32,
+    "dark": 0.0,
+    "skin": 0.674,
+    "white": 0.0,
+    "black": 0.0
+   },
+   "aspect": 2.45
+  },
+  "limb_leg_1": {
+   "box": [
+    1122,
+    534,
+    1296,
+    907
+   ],
+   "area": 51139,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.738,
+    "skin": 0.0,
+    "white": 0.223,
+    "black": 0.0
+   },
+   "aspect": 2.14
+  },
+  "limb_leg_2": {
+   "box": [
+    1311,
+    535,
+    1486,
+    916
+   ],
+   "area": 52983,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.726,
+    "skin": 0.0,
+    "white": 0.244,
+    "black": 0.0
+   },
+   "aspect": 2.17
+  },
+  "glasses": {
+   "box": [
+    371,
+    574,
+    622,
+    656
+   ],
+   "area": 7116,
+   "fr": {
+    "shirt": 0.0,
+    "dark": 0.02,
+    "skin": 0.0,
+    "white": 0.0,
+    "black": 0.98
+   },
+   "aspect": 0.33
+  },
+  "head_base": {
+   "box": [
+    413,
+    167,
+    654,
+    435
+   ],
+   "area": 52423,
+   "fr": {
+    "shirt": 0.003,
+    "dark": 0.034,
+    "skin": 0.92,
+    "white": 0.022,
+    "black": 0.008
+   },
+   "aspect": 1.11,
+   "eye_dots": 1
+  },
+  "eyes_closed_head": {
+   "box": [
+    664,
+    167,
+    903,
+    435
+   ],
+   "area": 51619,
+   "fr": {
+    "shirt": 0.003,
+    "dark": 0.031,
+    "skin": 0.932,
+    "white": 0.021,
+    "black": 0.0
+   },
+   "aspect": 1.12,
+   "eye_dots": 0
+  }
+ }
+}

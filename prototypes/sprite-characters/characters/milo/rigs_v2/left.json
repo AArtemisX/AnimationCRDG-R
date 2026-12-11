@@ -1,0 +1,231 @@
+{
+ "direction": "left",
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 1.0,
+   "x": 156.5,
+   "y": 640.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null,
+   "source_part": "torso",
+   "fit_scale": 0.877
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 172.0,
+   "y": 405.5,
+   "r": 0.0,
+   "pv": [
+    0.5134,
+    0.0
+   ],
+   "z": 3.5,
+   "parent": "torso",
+   "source_part": "limb_arm_1",
+   "fit_scale": 0.979
+  },
+  "arm_far": {
+   "image": "arm_far.png",
+   "s": 1.0,
+   "x": 140.0,
+   "y": 433.5,
+   "r": 0.0,
+   "pv": [
+    0.4141,
+    0.0
+   ],
+   "z": 0.5,
+   "parent": "torso",
+   "source_part": "limb_arm_2",
+   "fit_scale": 0.898
+  },
+  "leg_a": {
+   "image": "leg_a.png",
+   "s": 1.0,
+   "x": 151.5,
+   "y": 606.0,
+   "r": 3.0,
+   "pv": [
+    0.5385,
+    0.0
+   ],
+   "z": 1.1,
+   "parent": null,
+   "source_part": "limb_leg_1",
+   "fit_scale": 0.877
+  },
+  "leg_b": {
+   "image": "leg_b.png",
+   "s": 1.0,
+   "x": 181.5,
+   "y": 606.0,
+   "r": -1.0,
+   "pv": [
+    0.4961,
+    0.0
+   ],
+   "z": 1.0,
+   "parent": null,
+   "source_part": "limb_leg_2",
+   "fit_scale": 0.877
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.0,
+   "x": 136.5,
+   "y": 357.6,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso",
+   "source_part": "head_base",
+   "fit_scale": 0.78
+  },
+  "glasses": {
+   "image": "glasses.png",
+   "s": 1.0,
+   "x": 121.5,
+   "y": 257.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.4,
+   "parent": "head_base",
+   "source_part": "glasses",
+   "fit_scale": 0.828
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 1.0,
+   "x": 217.0,
+   "y": 175.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 3.95,
+   "parent": "head_base",
+   "source_part": "hair_back",
+   "fit_scale": 0.905
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.0,
+   "x": 124.5,
+   "y": 141.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base",
+   "source_part": "hair_front",
+   "fit_scale": 0.959
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 1.0,
+   "x": 136.5,
+   "y": 347.2,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.9,
+   "parent": "torso",
+   "source_part": "neck",
+   "fit_scale": 1.0
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 1.0,
+   "x": 162.5,
+   "y": 646.9,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "source_part": "figure"
+  }
+ },
+ "norm": {
+  "ref_size": [
+   366,
+   928
+  ]
+ },
+ "fit": {
+  "method": "fit_milo_parts.py: colour-class body fit, glasses/eye-dot head, hair silhouette, composite descent",
+  "log": {
+   "pairs": {
+    "arms": {
+     "chosen": [
+      "limb_arm_1",
+      "limb_arm_2"
+     ],
+     "score": 1.9587,
+     "swapped_score": 1.9587
+    },
+    "legs": {
+     "chosen": [
+      "limb_leg_1",
+      "limb_leg_2"
+     ],
+     "score": 1.5158,
+     "swapped_score": 1.5158
+    }
+   },
+   "head": [
+    "head scale from the composite search: 0.905 (next best [0.93, 0.955, 0.98])",
+    "glasses on the figure frame: scale 0.796 (frame mask)",
+    "hair on the silhouette: hair_back x0.905 sx 1.00, hair_front x0.959",
+    "head_base composite search under the hair: scale 0.780"
+   ],
+   "side_leg_order": {
+    "leg_a_on_top": 0.0946,
+    "leg_b_on_top": 0.0946
+   },
+   "head_descent_shift": {
+    "head_base": [
+     60.0,
+     -70.0
+    ],
+    "glasses": [
+     28.0,
+     -28.0
+    ]
+   },
+   "composite_error": [
+    0.0946,
+    0.0518
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 0,1; ECC affine refine); only the eye region (2858 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 60x45, head skin colour [241.0, 189.0, 158.0] (design shows no neck)"
+   ],
+   "glasses_fix": "composite descent had pushed the glasses 87 px toward the back of the head; put back on the figure frame (mask fit score 0.608)"
+  },
+  "legs": "fit_mama_legs.py: legs moved/tilted onto the figure trousers, hips re-cut to the crotch apex, leg tops curved + faded"
+ }
+}

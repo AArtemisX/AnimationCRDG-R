@@ -1,0 +1,77 @@
+{
+ "id": "alice",
+ "displayName": "Alice",
+ "status": "pending",
+ "qa": "PENDING",
+ "passed": 8,
+ "failed": 2,
+ "info": 0,
+ "missing_deliverables": [
+  "turnaround_8dir",
+  "parts_cardinal",
+  "parts_diagonal",
+  "technical_rig"
+ ],
+ "checks": [
+  {
+   "group": "A structure",
+   "check": "character.json schema",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field world_height",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field frame",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field directions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field states",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field atlas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field rig",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "card artwork in the game assets",
+   "ok": false,
+   "detail": "assets/Alice.png"
+  },
+  {
+   "group": "A structure",
+   "check": "asset root exists",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/alice/"
+  },
+  {
+   "group": "B reference",
+   "check": "production sheets present (turnaround, parts cardinal/diagonal, technical rig)",
+   "ok": false,
+   "detail": "missing: ['turnaround_8dir', 'parts_cardinal', 'parts_diagonal', 'technical_rig']"
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "direction": "front_left",
+ "version": 2,
+ "naming": "technical_rig_sheet_v2",
+ "facing_deg": 315,
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 1.0,
+   "x": 194.0,
+   "y": 653.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null,
+   "source_part": "torso",
+   "fit_scale": 0.92
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 1.0,
+   "x": 197.5,
+   "y": 656.2,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "source_part": "hips"
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 1.0,
+   "x": 190.5,
+   "y": 353.15,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.95,
+   "parent": "torso",
+   "source_part": "neck",
+   "fit_scale": 1.05,
+   "sy_fit": 0.6,
+   "sx_fit": 0.8
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.0518,
+   "x": 206.79,
+   "y": 380.81,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso",
+   "source_part": "head_base",
+   "fit_scale": 1.05
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.0518,
+   "x": 203.64,
+   "y": 155.05,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base",
+   "source_part": "hair_front",
+   "fit_scale": 0.987
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 1.0518,
+   "x": 166.3,
+   "y": 173.46,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 0.2,
+   "parent": "head_base",
+   "source_part": "hair_back",
+   "fit_scale": 0.987
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 274.0,
+   "y": 450.0,
+   "r": 0.0,
+   "pv": [
+    0.223,
+    0.0
+   ],
+   "z": 3.5,
+   "parent": "torso",
+   "source_part": "arm_near",
+   "fit_scale": 0.94,
+   "screen_side": "screen_right",
+   "character_side": "left"
+  },
+  "arm_far": {
+   "image": "arm_far.png",
+   "s": 1.0,
+   "x": 121.5,
+   "y": 469.0,
+   "r": 0.0,
+   "pv": [
+    0.8059,
+    0.0
+   ],
+   "z": 0.5,
+   "parent": "torso",
+   "source_part": "arm_far",
+   "fit_scale": 0.92,
+   "screen_side": "screen_left",
+   "character_side": "right"
+  },
+  "leg_near": {
+   "image": "leg_a.png",
+   "s": 1.0,
+   "x": 261.5,
+   "y": 727.0,
+   "r": 0.0,
+   "pv": [
+    0.4375,
+    0.26457
+   ],
+   "z": 1.1,
+   "parent": null,
+   "source_part": "leg_a",
+   "fit_scale": 0.92,
+   "screen_side": "screen_right",
+   "character_side": "left"
+  },
+  "leg_far": {
+   "image": "leg_b.png",
+   "s": 1.0,
+   "x": 156.5,
+   "y": 722.0,
+   "r": 0.0,
+   "pv": [
+    0.7155,
+    0.26279
+   ],
+   "z": 1.0,
+   "parent": null,
+   "source_part": "leg_b",
+   "fit_scale": 0.92,
+   "screen_side": "screen_left",
+   "character_side": "right"
+  },
+  "eyes_closed": {
+   "image": "eyes_closed.png",
+   "s": 1.0518,
+   "x": 206.79,
+   "y": 380.81,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4.01,
+   "parent": "head_base",
+   "op": 0.0,
+   "generated": true
+  }
+ },
+ "norm": {
+  "height": 1054,
+  "foot_x": 261.0,
+  "foot_y": 1054.0,
+  "ref_size": [
+   390,
+   1056
+  ]
+ },
+ "fit": {
+  "method": "prepare_mama_7dir.py: template match + composite descent on the sheet figure",
+  "legs": "fit_mama_legs.py: legs moved/tilted onto the figure trousers, hips re-cut to the crotch apex, leg tops curved + faded",
+  "polish": "polish_rig.py 2026-11-21: head seated on the collar, nape strip removed, front/back arms above legs",
+  "hips_to_legs": "fit_hips_to_legs.py 2026-11-24: hips kept inside the legs outline, edge-extended, faded below the crotch",
+  "heads": "normalize_heads.py 2026-11-24: head group x1.052 -> head ratio 0.375 (target 0.373)",
+  "leg_extend": "fit_leg_extend.py 2026-11-24: leg tops extended under the shirt, hips kept behind the legs"
+ },
+ "ref_norm": {
+  "ref_size": [
+   390,
+   1056
+  ]
+ }
+}

@@ -1,0 +1,314 @@
+{
+ "repairs": {
+  "front": {
+   "head_base": [
+    "scaled x1.092 (eye spacing full figure / head_base)"
+   ],
+   "hair_front": [
+    "scaled x1.092 (eye spacing full figure / head_base)"
+   ],
+   "hair_back": [
+    "scaled x1.092 (eye spacing full figure / head_base)"
+   ],
+   "neck": [
+    "neck moved to x 236.19 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (298.0, 320.5)"
+   ],
+   "eyes_closed": [
+    "head_base with open eyes painted with skin + the sheet closed-eye strokes (scaled with the head) on the eye centres; same canvas as head_base"
+   ],
+   "hips": [
+    "cut from the full figure rows 641-724 (shirt hem 655, leg top 694); the 17 px under the hem repeat the first trouser row (user decision 2026-11-19)"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 637-742 (hem 655, crotch apex 708)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 5083->3585 px, extra 6474->5310 px"
+   ]
+  },
+  "right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.94",
+    "neck: x0.979",
+    "head_base: x0.979",
+    "hair_back: x1.038",
+    "hair_front: x0.979",
+    "arm_near: x0.92",
+    "arm_far: x0.92",
+    "leg_near: x0.92",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 671-753 (hem 689, crotch apex 719)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 1259->1082 px, extra 825->762 px"
+   ],
+   "arm_near": [
+    "rest pose rotated 15 deg about the shoulder pivot to hang like the full figure (class-fit score 0.758); sheet cut kept as _sheet_arm_near.png"
+   ],
+   "neck": [
+    "neck moved to x 217.0 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (241.5, 373.0)"
+   ]
+  },
+  "left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.98",
+    "neck: x0.92",
+    "head_base: x0.92",
+    "hair_back: x0.975",
+    "hair_front: x0.975",
+    "arm_near: x0.92",
+    "arm_far: x0.92",
+    "leg_near: x0.92",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 653-746 (hem 669, crotch apex 699)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 1702->1126 px, extra 1296->1140 px"
+   ],
+   "arm_near": [
+    "rest pose rotated 24 deg about the shoulder pivot to hang like the full figure (class-fit score 0.863); sheet cut kept as _sheet_arm_near.png",
+    "shoulder pivot moved 10% down into the sleeve cap (rest pose unchanged) so the cap does not poke above the shoulder at full swing",
+    "final shoulder pivot 22% down the sleeve cap (sleeve poke 0)"
+   ],
+   "neck": [
+    "neck moved to x 160.0 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (138.5, 390.0)"
+   ]
+  },
+  "back_right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.92",
+    "neck: x1.02",
+    "head_base: x1.12",
+    "hair_back: x0.959",
+    "hair_front: x0.959",
+    "arm_near: x0.92",
+    "arm_far: x0.92",
+    "leg_near: x1.04",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 626-801 (hem 644, crotch apex 767)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 7034->7034 px, extra 1173->1173 px"
+   ],
+   "neck": [
+    "neck moved to x 193.0 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (203.5, 338.0)"
+   ]
+  },
+  "back": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.92",
+    "neck: x0.92",
+    "head_base: x1.12",
+    "hair_back: x0.975",
+    "hair_front: x0.975",
+    "arm_screen_left: x0.92",
+    "arm_screen_right: x0.92",
+    "leg_screen_left: x0.92",
+    "leg_screen_right: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 628-738 (hem 646, crotch apex 704)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 5994->5994 px, extra 1813->1813 px"
+   ],
+   "neck": [
+    "neck moved to x 217.0 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (217.0, 352.0)"
+   ]
+  },
+  "front_right": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.92",
+    "neck: x1.008",
+    "head_base: x1.008",
+    "hair_back: x0.948",
+    "hair_front: x1.008",
+    "arm_near: x0.98",
+    "arm_far: x0.92",
+    "leg_near: x0.98",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 630-808 (hem 648, crotch apex 774)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 9417->9417 px, extra 454->454 px"
+   ],
+   "neck": [
+    "neck moved to x 214.5 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (227.0, 354.0)"
+   ],
+   "arm_near": [
+    "shoulder pivot moved 6% down into the sleeve cap (rest pose unchanged) so the cap does not poke above the shoulder at full swing",
+    "final shoulder pivot 18% down the sleeve cap (sleeve poke 0)"
+   ]
+  },
+  "front_left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.92",
+    "neck: x1.05",
+    "head_base: x1.05",
+    "hair_back: x0.987",
+    "hair_front: x0.987",
+    "arm_near: x0.94",
+    "arm_far: x0.92",
+    "leg_near: x0.92",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 634-812 (hem 652, crotch apex 778)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 6567->6567 px, extra 1177->1177 px"
+   ],
+   "neck": [
+    "neck moved to x 190.5 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (205.5, 354.0)"
+   ]
+  },
+  "back_left": {
+   "alpha": [
+    "< 40 -> 0, > 235 -> 255"
+   ],
+   "scale": [
+    "torso: x0.92",
+    "neck: x1.058",
+    "head_base: x1.058",
+    "hair_back: x0.995",
+    "hair_front: x0.995",
+    "arm_near: x0.92",
+    "arm_far: x0.92",
+    "leg_near: x0.92",
+    "leg_far: x0.92"
+   ],
+   "legs_fit": [
+    "hips re-cut from the figure rows 645-821 (hem 663, crotch apex 787)",
+    "leg tops curved in at both corners (radius 34% of width) and faded over 28 px into the hips",
+    "legs moved/tilted onto the figure trousers: lower-body missing 8183->7844 px, extra 1428->1438 px"
+   ],
+   "neck": [
+    "neck moved to x 196.5 (collar centre in side/3-4 views, head centre in front/back), y = head pivot - 11; was (187.5, 367.0)"
+   ],
+   "leg_far": [
+    "shoe pointed right while the reference shoes point left -> flipped horizontally (plain trouser leg + shoe, no one-sided detail)"
+   ]
+  }
+ },
+ "source_names": {
+  "front": {
+   "head_base": "head_base",
+   "hair_front": "hair_front",
+   "hair_back": "hair_back",
+   "torso": "torso",
+   "neck": "neck",
+   "arm_near": "arm_screen_left",
+   "arm_far": "arm_screen_right",
+   "leg_a": "leg_screen_left",
+   "leg_b": "leg_screen_right",
+   "eyes_closed": "eyes_closed",
+   "hips": "hips"
+  },
+  "right": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  },
+  "left": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  },
+  "back_right": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  },
+  "back": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_screen_left",
+   "arm_far": "arm_screen_right",
+   "leg_a": "leg_screen_left",
+   "leg_b": "leg_screen_right"
+  },
+  "front_right": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  },
+  "front_left": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  },
+  "back_left": {
+   "torso": "torso",
+   "neck": "neck",
+   "head_base": "head_base",
+   "hair_back": "hair_back",
+   "hair_front": "hair_front",
+   "arm_near": "arm_near",
+   "arm_far": "arm_far",
+   "leg_a": "leg_near",
+   "leg_b": "leg_far"
+  }
+ },
+ "sheets": {
+  "front": "source/candidates/parts_front_v2_2026-11-19.png",
+  "right": "source/candidates/parts_7dir_2026-11-19/right.png",
+  "left": "source/candidates/parts_7dir_2026-11-19/left.png",
+  "back_right": "source/candidates/parts_7dir_2026-11-19/back_right.png",
+  "back": "source/candidates/parts_7dir_2026-11-19/back.png",
+  "front_right": "source/candidates/parts_7dir_2026-11-19/front_right.png",
+  "front_left": "source/candidates/parts_7dir_2026-11-19/front_left.png",
+  "back_left": "source/candidates/parts_7dir_2026-11-19/back_left.png"
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "front": {
+  "hem": 655,
+  "leg_screen_left": {
+   "cut_rows": 34,
+   "added_rows": 122,
+   "height": [
+    350,
+    438
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_screen_right": {
+   "cut_rows": 38,
+   "added_rows": 124,
+   "height": [
+    353,
+    439
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   214,
+   105
+  ]
+ },
+ "front_right": {
+  "hem": 648,
+  "leg_near": {
+   "cut_rows": 27,
+   "added_rows": 137,
+   "height": [
+    339,
+    449
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 33,
+   "added_rows": 159,
+   "height": [
+    317,
+    443
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   188,
+   154
+  ]
+ },
+ "right": {
+  "hem": 689,
+  "leg_near": {
+   "cut_rows": 48,
+   "added_rows": 113,
+   "height": [
+    329,
+    394
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 45,
+   "added_rows": 117,
+   "height": [
+    328,
+    400
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   162,
+   82
+  ]
+ },
+ "back_right": {
+  "hem": 644,
+  "leg_near": {
+   "cut_rows": 39,
+   "added_rows": 106,
+   "height": [
+    363,
+    430
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 31,
+   "added_rows": 128,
+   "height": [
+    320,
+    417
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   185,
+   129
+  ]
+ },
+ "back": {
+  "hem": 646,
+  "leg_screen_left": {
+   "cut_rows": 29,
+   "added_rows": 122,
+   "height": [
+    319,
+    412
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_screen_right": {
+   "cut_rows": 26,
+   "added_rows": 118,
+   "height": [
+    319,
+    411
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   206,
+   110
+  ]
+ },
+ "back_left": {
+  "hem": 663,
+  "leg_near": {
+   "cut_rows": 23,
+   "added_rows": 122,
+   "height": [
+    321,
+    420
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 24,
+   "added_rows": 113,
+   "height": [
+    320,
+    409
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   212,
+   131
+  ]
+ },
+ "left": {
+  "hem": 669,
+  "leg_near": {
+   "cut_rows": 18,
+   "added_rows": 91,
+   "height": [
+    320,
+    393
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 19,
+   "added_rows": 112,
+   "height": [
+    320,
+    413
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   146,
+   93
+  ]
+ },
+ "front_left": {
+  "hem": 652,
+  "leg_near": {
+   "cut_rows": 29,
+   "added_rows": 147,
+   "height": [
+    328,
+    446
+   ],
+   "source": "_sheet_leg_a.png"
+  },
+  "leg_far": {
+   "cut_rows": 30,
+   "added_rows": 143,
+   "height": [
+    317,
+    430
+   ],
+   "source": "_sheet_leg_b.png"
+  },
+  "hips_px": [
+   189,
+   148
+  ]
+ }
+}

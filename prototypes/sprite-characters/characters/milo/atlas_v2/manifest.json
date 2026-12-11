@@ -1,0 +1,1056 @@
+{
+ "version": 1,
+ "source": "export/ (verified frames)",
+ "canvas": {
+  "width": 1024,
+  "height": 1024,
+  "feet_point": [
+   512,
+   960
+  ],
+  "figure_height_px": 875,
+  "background": "transparent"
+ },
+ "fps": 24,
+ "tiers": {
+  "hd": {
+   "scale_from_canvas": 0.5,
+   "figure_height_px": 437.5,
+   "clips": {
+    "idle_front": {
+     "state": "idle",
+     "direction": "front",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 220,
+     "frame_height": 448,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1760,
+      2688
+     ],
+     "crop_in_canvas": [
+      282,
+      74,
+      722,
+      970
+     ],
+     "feet_anchor": [
+      0.52273,
+      0.98884
+     ],
+     "png": "atlas_v2/hd/milo_idle_front.png",
+     "webp": "atlas_v2/hd/milo_idle_front.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 4220381,
+      "webp": 1111748
+     }
+    },
+    "idle_front_right": {
+     "state": "idle",
+     "direction": "front_right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 224,
+     "frame_height": 448,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1792,
+      2688
+     ],
+     "crop_in_canvas": [
+      287,
+      73,
+      735,
+      969
+     ],
+     "feet_anchor": [
+      0.50223,
+      0.98996
+     ],
+     "png": "atlas_v2/hd/milo_idle_front_right.png",
+     "webp": "atlas_v2/hd/milo_idle_front_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3830437,
+      "webp": 969848
+     }
+    },
+    "idle_right": {
+     "state": "idle",
+     "direction": "right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 208,
+     "frame_height": 452,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1664,
+      2712
+     ],
+     "crop_in_canvas": [
+      236,
+      70,
+      652,
+      974
+     ],
+     "feet_anchor": [
+      0.66346,
+      0.98451
+     ],
+     "png": "atlas_v2/hd/milo_idle_right.png",
+     "webp": "atlas_v2/hd/milo_idle_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3075184,
+      "webp": 734954
+     }
+    },
+    "idle_back_right": {
+     "state": "idle",
+     "direction": "back_right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 224,
+     "frame_height": 448,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1792,
+      2688
+     ],
+     "crop_in_canvas": [
+      262,
+      73,
+      710,
+      969
+     ],
+     "feet_anchor": [
+      0.55804,
+      0.98996
+     ],
+     "png": "atlas_v2/hd/milo_idle_back_right.png",
+     "webp": "atlas_v2/hd/milo_idle_back_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3460000,
+      "webp": 792380
+     }
+    },
+    "idle_back": {
+     "state": "idle",
+     "direction": "back",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 216,
+     "frame_height": 448,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1728,
+      2688
+     ],
+     "crop_in_canvas": [
+      292,
+      73,
+      724,
+      969
+     ],
+     "feet_anchor": [
+      0.50926,
+      0.98996
+     ],
+     "png": "atlas_v2/hd/milo_idle_back.png",
+     "webp": "atlas_v2/hd/milo_idle_back.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3606428,
+      "webp": 889398
+     }
+    },
+    "idle_back_left": {
+     "state": "idle",
+     "direction": "back_left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 212,
+     "frame_height": 452,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1696,
+      2712
+     ],
+     "crop_in_canvas": [
+      304,
+      68,
+      728,
+      972
+     ],
+     "feet_anchor": [
+      0.49057,
+      0.98673
+     ],
+     "png": "atlas_v2/hd/milo_idle_back_left.png",
+     "webp": "atlas_v2/hd/milo_idle_back_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3333482,
+      "webp": 809574
+     }
+    },
+    "idle_left": {
+     "state": "idle",
+     "direction": "left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 188,
+     "frame_height": 448,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1504,
+      2688
+     ],
+     "crop_in_canvas": [
+      351,
+      75,
+      727,
+      971
+     ],
+     "feet_anchor": [
+      0.42819,
+      0.98772
+     ],
+     "png": "atlas_v2/hd/milo_idle_left.png",
+     "webp": "atlas_v2/hd/milo_idle_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 2864240,
+      "webp": 755916
+     }
+    },
+    "idle_front_left": {
+     "state": "idle",
+     "direction": "front_left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 196,
+     "frame_height": 452,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1568,
+      2712
+     ],
+     "crop_in_canvas": [
+      286,
+      68,
+      678,
+      972
+     ],
+     "feet_anchor": [
+      0.57653,
+      0.98673
+     ],
+     "png": "atlas_v2/hd/milo_idle_front_left.png",
+     "webp": "atlas_v2/hd/milo_idle_front_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 3287799,
+      "webp": 873662
+     }
+    },
+    "walk_front": {
+     "state": "walk",
+     "direction": "front",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 216,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1080,
+      1808
+     ],
+     "crop_in_canvas": [
+      286,
+      68,
+      718,
+      972
+     ],
+     "feet_anchor": [
+      0.52315,
+      0.98673
+     ],
+     "png": "atlas_v2/hd/milo_walk_front.png",
+     "webp": "atlas_v2/hd/milo_walk_front.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 2194575,
+      "webp": 485902
+     }
+    },
+    "walk_front_right": {
+     "state": "walk",
+     "direction": "front_right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 228,
+     "frame_height": 448,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1140,
+      1792
+     ],
+     "crop_in_canvas": [
+      285,
+      74,
+      741,
+      970
+     ],
+     "feet_anchor": [
+      0.49781,
+      0.98884
+     ],
+     "png": "atlas_v2/hd/milo_walk_front_right.png",
+     "webp": "atlas_v2/hd/milo_walk_front_right.webp",
+     "ground_stride_px_per_cycle": 80.7,
+     "bytes": {
+      "png": 2000550,
+      "webp": 438930
+     }
+    },
+    "walk_right": {
+     "state": "walk",
+     "direction": "right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 212,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1060,
+      1808
+     ],
+     "crop_in_canvas": [
+      234,
+      70,
+      658,
+      974
+     ],
+     "feet_anchor": [
+      0.65566,
+      0.98451
+     ],
+     "png": "atlas_v2/hd/milo_walk_right.png",
+     "webp": "atlas_v2/hd/milo_walk_right.webp",
+     "ground_stride_px_per_cycle": 130.8,
+     "bytes": {
+      "png": 1612616,
+      "webp": 340820
+     }
+    },
+    "walk_back_right": {
+     "state": "walk",
+     "direction": "back_right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 228,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1140,
+      1808
+     ],
+     "crop_in_canvas": [
+      260,
+      72,
+      716,
+      976
+     ],
+     "feet_anchor": [
+      0.55263,
+      0.9823
+     ],
+     "png": "atlas_v2/hd/milo_walk_back_right.png",
+     "webp": "atlas_v2/hd/milo_walk_back_right.webp",
+     "ground_stride_px_per_cycle": 85.0,
+     "bytes": {
+      "png": 1829542,
+      "webp": 374604
+     }
+    },
+    "walk_back": {
+     "state": "walk",
+     "direction": "back",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 212,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1060,
+      1808
+     ],
+     "crop_in_canvas": [
+      296,
+      69,
+      720,
+      973
+     ],
+     "feet_anchor": [
+      0.50943,
+      0.98562
+     ],
+     "png": "atlas_v2/hd/milo_walk_back.png",
+     "webp": "atlas_v2/hd/milo_walk_back.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1936836,
+      "webp": 395418
+     }
+    },
+    "walk_back_left": {
+     "state": "walk",
+     "direction": "back_left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 216,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1080,
+      1808
+     ],
+     "crop_in_canvas": [
+      297,
+      71,
+      729,
+      975
+     ],
+     "feet_anchor": [
+      0.49769,
+      0.98341
+     ],
+     "png": "atlas_v2/hd/milo_walk_back_left.png",
+     "webp": "atlas_v2/hd/milo_walk_back_left.webp",
+     "ground_stride_px_per_cycle": 92.5,
+     "bytes": {
+      "png": 1803441,
+      "webp": 376024
+     }
+    },
+    "walk_left": {
+     "state": "walk",
+     "direction": "left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 196,
+     "frame_height": 452,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      980,
+      1808
+     ],
+     "crop_in_canvas": [
+      336,
+      70,
+      728,
+      974
+     ],
+     "feet_anchor": [
+      0.44898,
+      0.98451
+     ],
+     "png": "atlas_v2/hd/milo_walk_left.png",
+     "webp": "atlas_v2/hd/milo_walk_left.webp",
+     "ground_stride_px_per_cycle": 166.9,
+     "bytes": {
+      "png": 1592601,
+      "webp": 360436
+     }
+    },
+    "walk_front_left": {
+     "state": "walk",
+     "direction": "front_left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 200,
+     "frame_height": 448,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      1000,
+      1792
+     ],
+     "crop_in_canvas": [
+      280,
+      75,
+      680,
+      971
+     ],
+     "feet_anchor": [
+      0.58,
+      0.98772
+     ],
+     "png": "atlas_v2/hd/milo_walk_front_left.png",
+     "webp": "atlas_v2/hd/milo_walk_front_left.webp",
+     "ground_stride_px_per_cycle": 94.3,
+     "bytes": {
+      "png": 1806240,
+      "webp": 405652
+     }
+    }
+   },
+   "gpu_bytes_rgba_mips": 276389888
+  },
+  "sd": {
+   "scale_from_canvas": 0.3125,
+   "figure_height_px": 273.4375,
+   "clips": {
+    "idle_front": {
+     "state": "idle",
+     "direction": "front",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 144,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1152,
+      1704
+     ],
+     "crop_in_canvas": [
+      272,
+      68,
+      733,
+      977
+     ],
+     "feet_anchor": [
+      0.52083,
+      0.98151
+     ],
+     "png": "atlas_v2/sd/milo_idle_front.png",
+     "webp": "atlas_v2/sd/milo_idle_front.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1844489,
+      "webp": 617250
+     }
+    },
+    "idle_front_right": {
+     "state": "idle",
+     "direction": "front_right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 144,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1152,
+      1704
+     ],
+     "crop_in_canvas": [
+      281,
+      67,
+      742,
+      976
+     ],
+     "feet_anchor": [
+      0.5013,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_idle_front_right.png",
+     "webp": "atlas_v2/sd/milo_idle_front_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1675732,
+      "webp": 537682
+     }
+    },
+    "idle_right": {
+     "state": "idle",
+     "direction": "right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 136,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1088,
+      1704
+     ],
+     "crop_in_canvas": [
+      227,
+      67,
+      662,
+      976
+     ],
+     "feet_anchor": [
+      0.65487,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_idle_right.png",
+     "webp": "atlas_v2/sd/milo_idle_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1326625,
+      "webp": 423076
+     }
+    },
+    "idle_back_right": {
+     "state": "idle",
+     "direction": "back_right",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 144,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1152,
+      1704
+     ],
+     "crop_in_canvas": [
+      256,
+      67,
+      717,
+      976
+     ],
+     "feet_anchor": [
+      0.55556,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_idle_back_right.png",
+     "webp": "atlas_v2/sd/milo_idle_back_right.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1466975,
+      "webp": 453940
+     }
+    },
+    "idle_back": {
+     "state": "idle",
+     "direction": "back",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 140,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1120,
+      1704
+     ],
+     "crop_in_canvas": [
+      284,
+      67,
+      732,
+      976
+     ],
+     "feet_anchor": [
+      0.50893,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_idle_back.png",
+     "webp": "atlas_v2/sd/milo_idle_back.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1553951,
+      "webp": 501090
+     }
+    },
+    "idle_back_left": {
+     "state": "idle",
+     "direction": "back_left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 136,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1088,
+      1704
+     ],
+     "crop_in_canvas": [
+      298,
+      66,
+      733,
+      975
+     ],
+     "feet_anchor": [
+      0.49173,
+      0.98371
+     ],
+     "png": "atlas_v2/sd/milo_idle_back_left.png",
+     "webp": "atlas_v2/sd/milo_idle_back_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1431148,
+      "webp": 464036
+     }
+    },
+    "idle_left": {
+     "state": "idle",
+     "direction": "left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 124,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      992,
+      1704
+     ],
+     "crop_in_canvas": [
+      341,
+      69,
+      738,
+      978
+     ],
+     "feet_anchor": [
+      0.43095,
+      0.98041
+     ],
+     "png": "atlas_v2/sd/milo_idle_left.png",
+     "webp": "atlas_v2/sd/milo_idle_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1258985,
+      "webp": 433066
+     }
+    },
+    "idle_front_left": {
+     "state": "idle",
+     "direction": "front_left",
+     "frame_count": 48,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 128,
+     "frame_height": 284,
+     "columns": 8,
+     "rows": 6,
+     "atlas_size": [
+      1024,
+      1704
+     ],
+     "crop_in_canvas": [
+      277,
+      66,
+      687,
+      975
+     ],
+     "feet_anchor": [
+      0.57373,
+      0.98371
+     ],
+     "png": "atlas_v2/sd/milo_idle_front_left.png",
+     "webp": "atlas_v2/sd/milo_idle_front_left.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 1436590,
+      "webp": 492374
+     }
+    },
+    "walk_front": {
+     "state": "walk",
+     "direction": "front",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 140,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      700,
+      1136
+     ],
+     "crop_in_canvas": [
+      278,
+      66,
+      726,
+      975
+     ],
+     "feet_anchor": [
+      0.52232,
+      0.98371
+     ],
+     "png": "atlas_v2/sd/milo_walk_front.png",
+     "webp": "atlas_v2/sd/milo_walk_front.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 954410,
+      "webp": 270248
+     }
+    },
+    "walk_front_right": {
+     "state": "walk",
+     "direction": "front_right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 148,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      740,
+      1136
+     ],
+     "crop_in_canvas": [
+      276,
+      68,
+      750,
+      977
+     ],
+     "feet_anchor": [
+      0.49831,
+      0.98151
+     ],
+     "png": "atlas_v2/sd/milo_walk_front_right.png",
+     "webp": "atlas_v2/sd/milo_walk_front_right.webp",
+     "ground_stride_px_per_cycle": 80.7,
+     "bytes": {
+      "png": 876405,
+      "webp": 247656
+     }
+    },
+    "walk_right": {
+     "state": "walk",
+     "direction": "right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 136,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      680,
+      1136
+     ],
+     "crop_in_canvas": [
+      229,
+      67,
+      664,
+      976
+     ],
+     "feet_anchor": [
+      0.65028,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_walk_right.png",
+     "webp": "atlas_v2/sd/milo_walk_right.webp",
+     "ground_stride_px_per_cycle": 130.8,
+     "bytes": {
+      "png": 699705,
+      "webp": 198976
+     }
+    },
+    "walk_back_right": {
+     "state": "walk",
+     "direction": "back_right",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 144,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      720,
+      1136
+     ],
+     "crop_in_canvas": [
+      258,
+      69,
+      719,
+      978
+     ],
+     "feet_anchor": [
+      0.55122,
+      0.98041
+     ],
+     "png": "atlas_v2/sd/milo_walk_back_right.png",
+     "webp": "atlas_v2/sd/milo_walk_back_right.webp",
+     "ground_stride_px_per_cycle": 85.0,
+     "bytes": {
+      "png": 772884,
+      "webp": 213612
+     }
+    },
+    "walk_back": {
+     "state": "walk",
+     "direction": "back",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 136,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      680,
+      1136
+     ],
+     "crop_in_canvas": [
+      290,
+      67,
+      725,
+      976
+     ],
+     "feet_anchor": [
+      0.51011,
+      0.98261
+     ],
+     "png": "atlas_v2/sd/milo_walk_back.png",
+     "webp": "atlas_v2/sd/milo_walk_back.webp",
+     "ground_stride_px_per_cycle": 0.0,
+     "bytes": {
+      "png": 831573,
+      "webp": 228182
+     }
+    },
+    "walk_back_left": {
+     "state": "walk",
+     "direction": "back_left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 140,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      700,
+      1136
+     ],
+     "crop_in_canvas": [
+      289,
+      69,
+      737,
+      978
+     ],
+     "feet_anchor": [
+      0.49777,
+      0.98041
+     ],
+     "png": "atlas_v2/sd/milo_walk_back_left.png",
+     "webp": "atlas_v2/sd/milo_walk_back_left.webp",
+     "ground_stride_px_per_cycle": 92.5,
+     "bytes": {
+      "png": 774413,
+      "webp": 217114
+     }
+    },
+    "walk_left": {
+     "state": "walk",
+     "direction": "left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 128,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      640,
+      1136
+     ],
+     "crop_in_canvas": [
+      327,
+      68,
+      737,
+      977
+     ],
+     "feet_anchor": [
+      0.45166,
+      0.98151
+     ],
+     "png": "atlas_v2/sd/milo_walk_left.png",
+     "webp": "atlas_v2/sd/milo_walk_left.webp",
+     "ground_stride_px_per_cycle": 166.9,
+     "bytes": {
+      "png": 698312,
+      "webp": 210348
+     }
+    },
+    "walk_front_left": {
+     "state": "walk",
+     "direction": "front_left",
+     "frame_count": 20,
+     "fps": 24,
+     "loop": true,
+     "frame_width": 128,
+     "frame_height": 284,
+     "columns": 5,
+     "rows": 4,
+     "atlas_size": [
+      640,
+      1136
+     ],
+     "crop_in_canvas": [
+      275,
+      69,
+      685,
+      978
+     ],
+     "feet_anchor": [
+      0.57861,
+      0.98041
+     ],
+     "png": "atlas_v2/sd/milo_walk_front_left.png",
+     "webp": "atlas_v2/sd/milo_walk_front_left.webp",
+     "ground_stride_px_per_cycle": 94.3,
+     "bytes": {
+      "png": 788909,
+      "webp": 230914
+     }
+    }
+   },
+   "gpu_bytes_rgba_mips": 113006250
+  }
+ },
+ "stride_note": "ground_stride_px_per_cycle is in px of a 0.5-scale frame (figure 437.5 px), as in Animation_Manifest.json"
+}

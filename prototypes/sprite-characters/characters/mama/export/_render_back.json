@@ -1,0 +1,10 @@
+{
+ "idle_back": {
+  "frames": 48,
+  "stride_px_per_cycle": 0.0
+ },
+ "walk_back": {
+  "frames": 20,
+  "stride_px_per_cycle": 0.0
+ }
+}

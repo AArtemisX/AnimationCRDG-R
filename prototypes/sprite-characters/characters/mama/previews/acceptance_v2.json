@@ -1,0 +1,440 @@
+{
+ "front": {
+  "sleeve": null,
+  "emblem": {
+   "gold_px_frame": 901,
+   "gold_px_reference": 1213,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": -31.6,
+   "reference_offset_px": -35.1,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_screen_left"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "torso_patch_screen_side": null,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 553,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_screen_left": -1,
+    "leg_screen_right": 1
+   },
+   "facing": 0,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "front_right": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 947,
+   "gold_px_reference": 1605,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": -14.0,
+   "reference_offset_px": -24.3,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_near"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 1335,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": 1,
+    "leg_far": 1
+   },
+   "facing": 1,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "right": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 810,
+   "gold_px_reference": 1276,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": 29.7,
+   "reference_offset_px": 34.0,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_near"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 981,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": 1,
+    "leg_far": 1
+   },
+   "facing": 1,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "back_right": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 342,
+   "gold_px_reference": 497,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": 84.7,
+   "reference_offset_px": 104.2,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_near"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 2212,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": 1,
+    "leg_far": 1
+   },
+   "facing": 1,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "back": {
+  "sleeve": null,
+  "emblem": {
+   "gold_px_frame": 0,
+   "gold_px_reference": 0,
+   "expected_visible": false,
+   "torso_mirrored_from_sheet": false,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_screen_right"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "torso_patch_screen_side": null,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 1789,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_screen_left": -1,
+    "leg_screen_right": 1
+   },
+   "facing": 0,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "back_left": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 0,
+   "gold_px_reference": 0,
+   "expected_visible": false,
+   "torso_mirrored_from_sheet": false,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_far"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 1468,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": -1,
+    "leg_far": -1
+   },
+   "facing": -1,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "left": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 236,
+   "gold_px_reference": 275,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": -47.0,
+   "reference_offset_px": -75.1,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_far"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 1528,
+   "idle": {
+    "max_gap_px": 1,
+    "frame": 11,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 2,
+    "frame": 7,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": -1,
+    "leg_far": -1
+   },
+   "facing": -1,
+   "ok": true
+  },
+  "eyes": null
+ },
+ "front_left": {
+  "sleeve": {
+   "idle": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_poke_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "emblem": {
+   "gold_px_frame": 481,
+   "gold_px_reference": 898,
+   "expected_visible": true,
+   "torso_mirrored_from_sheet": false,
+   "frame_offset_px": -23.2,
+   "reference_offset_px": -43.2,
+   "same_side": true,
+   "ok": true
+  },
+  "patch": {
+   "expected_visible": false,
+   "right_arm": [
+    "arm_far"
+   ],
+   "px_on_left_arm_piece": 0,
+   "px_on_right_arm_piece": 0,
+   "px_on_torso": 0,
+   "min_px_in_frames": 0,
+   "ok": true
+  },
+  "neck": {
+   "static_vs_reference_px": 0,
+   "static_outline_diff_px": 1631,
+   "idle": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 48
+   },
+   "walk": {
+    "max_gap_px": 0,
+    "frame": 0,
+    "frames": 20
+   }
+  },
+  "toe": {
+   "toe_sign": {
+    "leg_near": -1,
+    "leg_far": -1
+   },
+   "facing": -1,
+   "ok": true
+  },
+  "eyes": null
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "direction": "front",
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 1.0,
+   "x": 239.5,
+   "y": 658.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null,
+   "source_part": "torso",
+   "fit_scale": 0.877
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 135.0,
+   "y": 448.5,
+   "r": 0.0,
+   "pv": [
+    0.7273,
+    0.0
+   ],
+   "z": 0.5,
+   "parent": "torso",
+   "source_part": "limb_arm_1",
+   "fit_scale": 0.877
+  },
+  "arm_far": {
+   "image": "arm_far.png",
+   "s": 1.0,
+   "x": 340.0,
+   "y": 449.5,
+   "r": 0.0,
+   "pv": [
+    0.2627,
+    0.0
+   ],
+   "z": 0.6,
+   "parent": "torso",
+   "source_part": "limb_arm_2",
+   "fit_scale": 0.877
+  },
+  "leg_a": {
+   "image": "leg_a.png",
+   "s": 1.0,
+   "x": 186.5,
+   "y": 647.5,
+   "r": 1.0,
+   "pv": [
+    0.5744,
+    0.0
+   ],
+   "z": 1.0,
+   "parent": null,
+   "source_part": "limb_leg_1",
+   "fit_scale": 0.877
+  },
+  "leg_b": {
+   "image": "leg_b.png",
+   "s": 1.0,
+   "x": 296.0,
+   "y": 646.5,
+   "r": 0.0,
+   "pv": [
+    0.4106,
+    0.0
+   ],
+   "z": 1.1,
+   "parent": null,
+   "source_part": "limb_leg_2",
+   "fit_scale": 0.877
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.0,
+   "x": 233.0,
+   "y": 420.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso",
+   "source_part": "head_base",
+   "fit_scale": 1.19
+  },
+  "glasses": {
+   "image": "glasses.png",
+   "s": 1.0,
+   "x": 235.5,
+   "y": 293.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.4,
+   "parent": "head_base",
+   "source_part": "glasses",
+   "fit_scale": 1.142
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 1.0,
+   "x": 228.5,
+   "y": 181.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 0.2,
+   "parent": "head_base",
+   "source_part": "hair_back",
+   "fit_scale": 1.142,
+   "fit_sx": 1.24
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.0,
+   "x": 238.0,
+   "y": 154.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base",
+   "source_part": "hair_front",
+   "fit_scale": 1.178
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 1.0,
+   "x": 233.0,
+   "y": 404.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.9,
+   "parent": "torso",
+   "source_part": "neck",
+   "fit_scale": 1.0
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 1.0,
+   "x": 238.5,
+   "y": 656.65,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "source_part": "figure"
+  }
+ },
+ "norm": {
+  "ref_size": [
+   458,
+   965
+  ]
+ },
+ "fit": {
+  "method": "fit_milo_parts.py: colour-class body fit, glasses/eye-dot head, hair silhouette, composite descent",
+  "log": {
+   "pairs": {
+    "arms": {
+     "chosen": [
+      "limb_arm_1",
+      "limb_arm_2"
+     ],
+     "score": 1.8362,
+     "swapped_score": 0.5367
+    },
+    "legs": {
+     "chosen": [
+      "limb_leg_1",
+      "limb_leg_2"
+     ],
+     "score": 1.8676,
+     "swapped_score": 1.7318
+    }
+   },
+   "head": [
+    "head scale from eye spacing 125.6 / 103.4 = 1.215 (composite search 1.230)",
+    "glasses on the figure frame: scale 1.189 (lens spacing 1.189)",
+    "hair on the silhouette: hair_back x1.142 sx 1.24, hair_front x1.178",
+    "head_base composite search under the hair: scale 1.190"
+   ],
+   "head_descent_shift": {
+    "head_base": [
+     -47.0,
+     -70.0
+    ],
+    "glasses": [
+     0.0,
+     0.0
+    ]
+   },
+   "composite_error": [
+    0.0935,
+    0.0607
+   ],
+   "eyes_closed": [
+    "eyes_closed: closed head aligned to head_base (scale 1.00, shift 1,0; ECC affine refine); only the eye region (9329 px, feathered 1.5 px) taken from it; open eye dots left: 0"
+   ],
+   "neck": [
+    "generated filler 128x70, head skin colour [243.0, 190.0, 159.0] (design shows no neck)"
+   ]
+  },
+  "legs": "fit_mama_legs.py: legs moved/tilted onto the figure trousers, hips re-cut to the crotch apex, leg tops curved + faded"
+ }
+}

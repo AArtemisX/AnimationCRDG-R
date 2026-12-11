@@ -1,0 +1,5 @@
+back err [0.0413, 0.0393] {'torso': (0.86, 1.0), 'arm_near': (0.842, 1.0), 'arm_far': (0.86, 1.0), 'leg_a': (0.895, 1.0), 'leg_b': (0.895, 1.0), 'head_base': (np.float64(0.971), 1.0), 'hair_back': (1.055, 1.0), 'hair_front': (0.933, 1.0), 'neck': (1.0, 1.0)}
+    head scale from the composite search: 1.055 (next best [1.03, 1.08, 1.005])
+    hair on the silhouette: hair_back x1.055 sx 1.00, hair_front x0.992
+    back view: head_base on the visible skin (ears / nape), scale 0.971
+    pairs {'arms': {'chosen': ['limb_arm_1', 'limb_arm_2'], 'score': 1.4568, 'swapped_score': 0.5734}, 'legs': {'chosen': ['limb_leg_1', 'limb_leg_2'], 'score': 1.626, 'swapped_score': 1.5584}} 

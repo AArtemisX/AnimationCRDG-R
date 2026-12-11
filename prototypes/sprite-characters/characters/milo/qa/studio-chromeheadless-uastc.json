@@ -1,0 +1,488 @@
+{
+ "format": "uastc",
+ "failTest": null,
+ "roster": [
+  {
+   "id": "alexander",
+   "kind": "character",
+   "status": "reference",
+   "qa": "FAIL"
+  },
+  {
+   "id": "mama",
+   "kind": "character",
+   "status": "ready",
+   "qa": "PASS"
+  },
+  {
+   "id": "milo",
+   "kind": "character",
+   "status": "ready",
+   "qa": "PASS"
+  },
+  {
+   "id": "albert",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "alice",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "dylan",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nancy",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nicolas",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "noah",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "qa_short",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  },
+  {
+   "id": "qa_tint",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  }
+ ],
+ "characters": [
+  {
+   "id": "alexander",
+   "ready": true,
+   "readyMs": 601,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc"
+   ],
+   "tier": "sd",
+   "requests": 0,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 18.4,
+    "max": 21.1,
+    "calls": 48
+   }
+  },
+  {
+   "id": "mama",
+   "ready": true,
+   "readyMs": 363,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.8176,
+   "expectedCardH": 1.8176,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 23.8
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 18.3,
+    "max": 22.5,
+    "calls": 48
+   }
+  },
+  {
+   "id": "milo",
+   "ready": true,
+   "readyMs": 362,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.8176,
+   "expectedCardH": 1.8176,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 25.7
+   },
+   "frames": {
+    "fps": 59.8,
+    "p95": 17.9,
+    "max": 18.5,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_short",
+   "ready": true,
+   "readyMs": 361,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.6544914285714287,
+   "expectedCardH": 1.6544914285714285,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 0,
+    "webp": 16,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 88.2
+   },
+   "frames": {
+    "fps": 60.2,
+    "p95": 18,
+    "max": 18.6,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_tint",
+   "ready": true,
+   "readyMs": 363,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24.3
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.1,
+    "max": 18.6,
+    "calls": 48
+   }
+  }
+ ],
+ "pending": [
+  {
+   "id": "albert",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "alice",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "dylan",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nancy",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nicolas",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "noah",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  }
+ ],
+ "rosterOk": true,
+ "reselectRequests": 16,
+ "reselectReadyMs": 363,
+ "compare": {
+  "ids": [
+   "qa_short",
+   "qa_tint",
+   "alexander",
+   "mama",
+   "milo"
+  ],
+  "byCharacter": {
+   "qa_short": {
+    "ready": 11,
+    "ktx2": 0,
+    "webp": 11,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 61.8
+   },
+   "qa_tint": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24.3
+   },
+   "alexander": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24
+   },
+   "mama": {
+    "ready": 6,
+    "ktx2": 6,
+    "webp": 0,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 7.8
+   },
+   "milo": {
+    "ready": 6,
+    "ktx2": 6,
+    "webp": 0,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 8
+   }
+  },
+  "frames": {
+   "fps": 60.2,
+   "p95": 18.3,
+   "max": 18.5,
+   "calls": 15
+  },
+  "summary": {
+   "loaded": 55,
+   "gpuMB": 125.9,
+   "budgetMB": 128,
+   "decoder": "ktx2",
+   "format": "uastc",
+   "ktx2Targets": [
+    "astcSupported",
+    "astcHDRSupported",
+    "etc1Supported",
+    "etc2Supported",
+    "dxtSupported",
+    "bptcSupported",
+    "pvrtcSupported"
+   ],
+   "requests": 116,
+   "downloadedBytes": 57829264,
+   "evicted": 59,
+   "uploads": 114,
+   "uploadMsMax": 1.9,
+   "uploadMsMean": 0.4,
+   "urgentUploads": 100,
+   "overBudgetFrames": 0,
+   "decodeMsMax": 105,
+   "formatStatus": {
+    "requested": "uastc",
+    "active": "mixed",
+    "ktx2State": "ready",
+    "gpuFormat": "ASTC 4x4",
+    "atlasesKTX2": 44,
+    "atlasesWebP": 11,
+    "fallbackReason": null,
+    "clipFallbacks": [],
+    "testFailure": null,
+    "byCharacter": {
+     "qa_short": {
+      "ready": 11,
+      "ktx2": 0,
+      "webp": 11,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 61.8
+     },
+     "qa_tint": {
+      "ready": 16,
+      "ktx2": 16,
+      "webp": 0,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 24.3
+     },
+     "alexander": {
+      "ready": 16,
+      "ktx2": 16,
+      "webp": 0,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 24
+     },
+     "mama": {
+      "ready": 6,
+      "ktx2": 6,
+      "webp": 0,
+      "loading": 1,
+      "failed": 0,
+      "gpuMB": 7.8
+     },
+     "milo": {
+      "ready": 6,
+      "ktx2": 6,
+      "webp": 0,
+      "loading": 1,
+      "failed": 0,
+      "gpuMB": 8
+     }
+    }
+   }
+  },
+  "instances": [
+   {
+    "id": "alexander",
+    "clip": "walk_right",
+    "ready": true,
+    "fmt": "uastc"
+   },
+   {
+    "id": "qa_short",
+    "clip": "walk_left",
+    "ready": true,
+    "fmt": "webp"
+   },
+   {
+    "id": "qa_tint",
+    "clip": "walk_front_left",
+    "ready": true,
+    "fmt": "uastc"
+   },
+   {
+    "id": "mama",
+    "clip": "walk_back",
+    "ready": true,
+    "fmt": "uastc"
+   },
+   {
+    "id": "milo",
+    "clip": "walk_back_left",
+    "ready": true,
+    "fmt": "uastc"
+   }
+  ]
+ },
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "mixed",
+  "ktx2State": "ready",
+  "gpuFormat": "ASTC 4x4",
+  "atlasesKTX2": 44,
+  "atlasesWebP": 11,
+  "fallbackReason": null,
+  "clipFallbacks": [],
+  "testFailure": null,
+  "byCharacter": {
+   "qa_short": {
+    "ready": 11,
+    "ktx2": 0,
+    "webp": 11,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 61.8
+   },
+   "qa_tint": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24.3
+   },
+   "alexander": {
+    "ready": 16,
+    "ktx2": 16,
+    "webp": 0,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 24
+   },
+   "mama": {
+    "ready": 6,
+    "ktx2": 6,
+    "webp": 0,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 7.8
+   },
+   "milo": {
+    "ready": 6,
+    "ktx2": 6,
+    "webp": 0,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 8
+   }
+  }
+ },
+ "log": [
+  {
+   "t": 589,
+   "level": "info",
+   "msg": "atlas format: KTX2 UASTC -> ASTC 4x4 on the GPU (transcoder ok)"
+  }
+ ],
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+}

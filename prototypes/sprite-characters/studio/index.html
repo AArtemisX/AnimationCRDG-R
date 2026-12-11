@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character Preview Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #eef2f7; --panel: #ffffff; --line: #d9e0ea; --text: #1d2533; --muted: #66728a; --accent: #2a8f9e;
+      --ok: #1f8a4c; --bad: #c0392b; --pend: #b7791f; --fix: #6b5bd6; --ref: #2a6fd6; }
+    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #141a24; --panel: #1d2533; --line: #2e3a4e; --text: #e8edf5; --muted: #9aa6bb; } }
+    :root[data-theme="dark"] { --bg: #141a24; --panel: #1d2533; --line: #2e3a4e; --text: #e8edf5; --muted: #9aa6bb; }
+    html, body, #root { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: Kanit, system-ui, sans-serif; }
+    .studio { display: grid; grid-template-columns: 270px 1fr 300px; height: 100%; }
+    .roster, .side { background: var(--panel); border-right: 1px solid var(--line); overflow: auto; padding: 12px; }
+    .side { border-right: 0; border-left: 1px solid var(--line); font-size: 13px; }
+    h1 { font-size: 16px; margin: 0 0 10px; } h2 { font-size: 13px; margin: 14px 0 6px; color: var(--muted); font-weight: 600; }
+    .char { display: grid; grid-template-columns: 44px 1fr; gap: 8px; align-items: center; padding: 6px; border-radius: 10px; cursor: pointer; border: 1px solid transparent; }
+    .char:hover { border-color: var(--line); } .char.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+    .char img, .char .ph { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; object-position: 50% 30%; background: var(--line); }
+    .char .ph { display: grid; place-items: center; font-size: 11px; color: var(--muted); }
+    .name { font-weight: 600; font-size: 14px; } .badges { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 2px; }
+    .b { font-size: 11px; padding: 1px 6px; border-radius: 99px; color: #fff; } .b.reference { background: var(--ref); } .b.ready { background: var(--ok); }
+    .b.pending { background: var(--pend); } .b.fixture { background: var(--fix); } .b.PASS { background: var(--ok); } .b.FAIL { background: var(--bad); } .b.PENDING { background: #8a94a6; }
+    .main { position: relative; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+    .bar { display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; font-size: 13px; }
+    .bar button, .bar a { font: inherit; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; text-decoration: none; }
+    .bar button.on, .bar a.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .stage { position: relative; } .stage canvas { display: block; }
+    .labels { position: absolute; inset: 0; pointer-events: none; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: 1fr 1fr; }
+    .labels div { display: flex; align-items: flex-end; justify-content: center; padding-bottom: 6px; font-size: 11px; color: var(--muted); }
+    .rowtag { position: absolute; left: 8px; font-size: 12px; font-weight: 600; color: var(--muted); }
+    .pending-view { padding: 24px; display: grid; grid-template-columns: 260px 1fr; gap: 24px; align-content: start; }
+    .pending-view img { width: 260px; border-radius: 14px; }
+    .pending-view ul { margin: 6px 0 14px; padding-left: 18px; } .pending-view .big { font-size: 22px; font-weight: 600; color: var(--pend); }
+    pre { margin: 0; font: 12px ui-monospace, Menlo, monospace; white-space: pre-wrap; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; } td, th { border-bottom: 1px solid var(--line); padding: 3px 4px; text-align: left; }
+    @media (max-width: 1000px) { .studio { grid-template-columns: 1fr; grid-template-rows: auto 60vh auto; } .roster, .side { border: 0; } .pending-view { grid-template-columns: 1fr; } }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@18.3.1",
+        "react/jsx-runtime": "https://esm.sh/react@18.3.1/jsx-runtime",
+        "react-dom": "https://esm.sh/react-dom@18.3.1",
+        "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+        "three": "https://esm.sh/three@0.170.0",
+        "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.17.10?external=react,react-dom,three"
+      }
+    }
+  </script>
+  <script type="module" src="./studio.js"></script>
+</head>
+<body><div id="root"></div></body>
+</html>

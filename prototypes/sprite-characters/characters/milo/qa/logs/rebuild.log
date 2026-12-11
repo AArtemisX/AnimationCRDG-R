@@ -1,0 +1,7 @@
+render done
+walk_back_left {"frames": 20, "min_edge_margin_px": 62, "foot_contact_y": [960, 961], "shoe_band_max_alpha_change": 255.0, "identical_neighbour_frames": 0, "mean_frame_delta": 1.826, "loop_seam_delta": 2.364, "loop_ok": true}
+walk_left {"frames": 20, "min_edge_margin_px": 62, "foot_contact_y": [960, 961], "shoe_band_max_alpha_change": 255.0, "identical_neighbour_frames": 0, "mean_frame_delta": 2.069, "loop_seam_delta": 2.888, "loop_ok": true}
+walk_front_left {"frames": 20, "min_edge_margin_px": 63, "foot_contact_y": [959, 960], "shoe_band_max_alpha_change": 255.0, "identical_neighbour_frames": 0, "mean_frame_delta": 1.704, "loop_seam_delta": 2.811, "loop_ok": true}
+written 16 motion files
+atlas done
+milo       PASS     passed 100 failed 0

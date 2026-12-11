@@ -1,0 +1,606 @@
+{
+ "id": "mama",
+ "displayName": "MAMA",
+ "status": "ready",
+ "qa": "PASS",
+ "passed": 99,
+ "failed": 0,
+ "info": 0,
+ "missing_deliverables": [],
+ "checks": [
+  {
+   "group": "A structure",
+   "check": "character.json schema",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field world_height",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field frame",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field directions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field states",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field atlas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field rig",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "card artwork in the game assets",
+   "ok": true,
+   "detail": "Web Content/assets/Mama.png"
+  },
+  {
+   "group": "A structure",
+   "check": "asset root exists",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/"
+  },
+  {
+   "group": "B reference",
+   "check": "production sheets present (turnaround, parts cardinal/diagonal, technical rig)",
+   "ok": true,
+   "detail": "source/master_design.png, reference/turnaround_8dir.webp, source/candidates/parts_front_v2_2026-11-19.png, source/candidates/parts_7dir_2026-11-19"
+  },
+  {
+   "group": "C rig",
+   "check": "front: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/front.json"
+  },
+  {
+   "group": "C rig",
+   "check": "front: technical-sheet part names",
+   "ok": true,
+   "detail": "11 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "front: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front: arms layered behind the shirt",
+   "ok": true,
+   "detail": "arms z 2.5/2.6 torso 3"
+  },
+  {
+   "group": "C rig",
+   "check": "front: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/front_right.json"
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: technical-sheet part names",
+   "ok": true,
+   "detail": "11 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "front_right: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "right: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/right.json"
+  },
+  {
+   "group": "C rig",
+   "check": "right: technical-sheet part names",
+   "ok": true,
+   "detail": "11 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "right: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "right: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "right: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "right: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "right: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "right: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "right: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/back_right.json"
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: technical-sheet part names",
+   "ok": true,
+   "detail": "10 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "back_right: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "back: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/back.json"
+  },
+  {
+   "group": "C rig",
+   "check": "back: technical-sheet part names",
+   "ok": true,
+   "detail": "10 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "back: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back: arms layered behind the shirt",
+   "ok": true,
+   "detail": "arms z 2.5/2.6 torso 3"
+  },
+  {
+   "group": "C rig",
+   "check": "back: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/back_left.json"
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: technical-sheet part names",
+   "ok": true,
+   "detail": "10 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "back_left: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "left: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/left.json"
+  },
+  {
+   "group": "C rig",
+   "check": "left: technical-sheet part names",
+   "ok": true,
+   "detail": "11 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "left: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "left: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "left: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "left: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "left: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "left: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "left: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: rig file",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/rigs/front_left.json"
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: technical-sheet part names",
+   "ok": true,
+   "detail": "11 parts"
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: limbs carry screen_side + character_side",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: part images exist and are not empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: pivots inside images",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: parents exist",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: near arm > torso > far arm",
+   "ok": true,
+   "detail": "3.5 > 3 > 0.5"
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: near leg over far leg",
+   "ok": true,
+   "detail": "1.1 > 1.0"
+  },
+  {
+   "group": "C rig",
+   "check": "front_left: frame normalisation present",
+   "ok": true,
+   "detail": "norm.height / foot_x / foot_y"
+  },
+  {
+   "group": "D manifest",
+   "check": "atlas manifest exists",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/characters/mama/atlas_v2/manifest.json"
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: tier present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: 16 clips (8 directions x idle/walk)",
+   "ok": true,
+   "detail": "16 clips"
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: frame counts, fps, grid, cells, anchors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: every declared format exists (uastc/webp)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: file sizes match the manifest (WebP decoded, KTX2 header)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: no empty frames",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: idle feet locked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: feet on the anchor (+-4 px)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "hd: tier present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "hd: 16 clips (8 directions x idle/walk)",
+   "ok": true,
+   "detail": "16 clips"
+  },
+  {
+   "group": "D manifest",
+   "check": "hd: frame counts, fps, grid, cells, anchors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "hd: every declared format exists (uastc/webp)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "hd: file sizes match the manifest (WebP decoded, KTX2 header)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "F deep QA",
+   "check": "one-sided details on their own side, not mirrored (emblem / earbud / pocket)",
+   "ok": true,
+   "detail": "8 directions measured"
+  },
+  {
+   "group": "F deep QA",
+   "check": "shoes point the facing way",
+   "ok": true,
+   "detail": "8 directions measured"
+  },
+  {
+   "group": "F deep QA",
+   "check": "near arm never pokes out of the sleeve (every frame)",
+   "ok": true,
+   "detail": "max poke px per direction {'front_right': 0, 'right': 0, 'back_right': 0, 'back_left': 0, 'left': 0, 'front_left': 0}"
+  },
+  {
+   "group": "F deep QA",
+   "check": "head / neck / collar gaps <= 128 px (QA_Report_v4 limit)",
+   "ok": true,
+   "detail": "max gap px {'front': 0, 'front_right': 0, 'right': 0, 'back_right': 0, 'back': 0, 'back_left': 0, 'left': 2, 'front_left': 0}"
+  },
+  {
+   "group": "F deep QA",
+   "check": "verify8: loops seamless, foot contact",
+   "ok": true,
+   "detail": "16 clips"
+  }
+ ]
+}

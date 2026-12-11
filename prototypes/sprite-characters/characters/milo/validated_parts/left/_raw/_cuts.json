@@ -1,0 +1,49 @@
+{
+ "sheet": "source/candidates/parts_left_clean_2026-11-23.png",
+ "sheet_xy": {
+  "torso": [
+   597,
+   503
+  ],
+  "hair_back": [
+   1191,
+   74
+  ],
+  "hair_front": [
+   928,
+   144
+  ],
+  "limb_arm_1": [
+   842,
+   554
+  ],
+  "limb_arm_2": [
+   1022,
+   554
+  ],
+  "limb_leg_1": [
+   1164,
+   543
+  ],
+  "limb_leg_2": [
+   1355,
+   543
+  ],
+  "glasses": [
+   360,
+   557
+  ],
+  "head_base": [
+   394,
+   166
+  ],
+  "eyes_closed_head": [
+   663,
+   167
+  ],
+  "figure": [
+   21,
+   70
+  ]
+ }
+}

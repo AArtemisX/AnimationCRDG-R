@@ -1,0 +1,6 @@
+back_right err [0.0643, 0.0459] {'torso': (0.931, 1.0), 'arm_near': (0.931, 1.0), 'arm_far': (0.931, 1.0), 'leg_a': (1.039, 1.0), 'leg_b': (0.953, 1.0), 'head_base': (np.float64(0.95), 1.0), 'glasses': (1.0, 1.0), 'hair_back': (1.044, 1.0), 'hair_front': (1.163, 1.0), 'neck': (1.0, 1.0)}
+    head scale from the composite search: 1.055 (next best [1.03, 1.08, 1.005])
+    glasses cut from the figure (sheet x 360-402, y 378-448): 614 px, the sheet temple piece is not used
+    hair on the silhouette: hair_back x1.023 sx 1.00, hair_front x1.118
+    back view: head_base on the visible skin (ears / nape), scale 0.950
+    pairs {'arms': {'chosen': ['limb_arm_2', 'limb_arm_1'], 'score': 1.5333, 'swapped_score': 1.1451}, 'legs': {'chosen': ['limb_leg_2', 'limb_leg_1'], 'score': 1.903, 'swapped_score': 1.886}} 

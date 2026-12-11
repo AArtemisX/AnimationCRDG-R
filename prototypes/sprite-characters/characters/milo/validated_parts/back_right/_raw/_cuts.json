@@ -1,0 +1,45 @@
+{
+ "sheet": "source/candidates/parts_back_right_clean_2026-11-23.png",
+ "sheet_xy": {
+  "torso": [
+   402,
+   799
+  ],
+  "hair_back": [
+   408,
+   417
+  ],
+  "hair_front": [
+   785,
+   462
+  ],
+  "limb_arm_1": [
+   627,
+   823
+  ],
+  "limb_arm_2": [
+   763,
+   823
+  ],
+  "limb_leg_1": [
+   896,
+   800
+  ],
+  "limb_leg_2": [
+   1063,
+   800
+  ],
+  "glasses": [
+   1099,
+   616
+  ],
+  "head_base": [
+   627,
+   139
+  ],
+  "figure": [
+   11,
+   146
+  ]
+ }
+}

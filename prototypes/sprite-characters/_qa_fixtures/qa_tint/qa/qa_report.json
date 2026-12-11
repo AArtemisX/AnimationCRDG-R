@@ -1,0 +1,114 @@
+{
+ "id": "qa_tint",
+ "displayName": "qa_tint",
+ "status": "fixture",
+ "qa": "PASS",
+ "passed": 17,
+ "failed": 0,
+ "info": 0,
+ "missing_deliverables": [],
+ "checks": [
+  {
+   "group": "A structure",
+   "check": "character.json schema",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field world_height",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field frame",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field directions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field states",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field atlas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "field rig",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "A structure",
+   "check": "asset root exists",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/_qa_fixtures/qa_tint/"
+  },
+  {
+   "group": "D manifest",
+   "check": "atlas manifest exists",
+   "ok": true,
+   "detail": "prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/manifest.json"
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: tier present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: 16 clips (8 directions x idle/walk)",
+   "ok": true,
+   "detail": "16 clips"
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: frame counts, fps, grid, cells, anchors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: every declared format exists (uastc/webp)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "D manifest",
+   "check": "sd: file sizes match the manifest (WebP decoded, KTX2 header)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: no empty frames",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: idle feet locked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "E pixels",
+   "check": "sd: feet on the anchor (+-4 px)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "character_id": "milo",
+ "version": 3,
+ "fps": 24,
+ "canvas": {
+  "width": 1024,
+  "height": 1024,
+  "feet_point": [
+   512,
+   960
+  ],
+  "figure_height_px": 875,
+  "background": "transparent"
+ },
+ "atlas": {
+  "scale_from_canvas": 0.5,
+  "crop_in_canvas": [
+   238,
+   71,
+   786,
+   970
+  ],
+  "frame_width": 274,
+  "frame_height": 450,
+  "feet_anchor": [
+   0.5,
+   0.9889
+  ],
+  "feet_anchor_note": "fraction of the cell from top-left; three.js sprite.center = (x, 1 - y)"
+ },
+ "directions": [
+  "front",
+  "front_right",
+  "right",
+  "back_right",
+  "back",
+  "back_left",
+  "left",
+  "front_left"
+ ],
+ "direction_angles_deg": {
+  "front": 0,
+  "front_right": 45,
+  "right": 90,
+  "back_right": 135,
+  "back": 180,
+  "back_left": 225,
+  "left": 270,
+  "front_left": 315
+ },
+ "direction_angle_note": "0 = facing the camera (front), increasing toward screen-right, 180 = back",
+ "animations": {
+  "idle_front": {
+   "character_id": "milo",
+   "animation_name": "idle_front",
+   "state": "idle",
+   "direction": "front",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_front.png",
+   "source_frames": "export/idle_front/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.792,
+    "mean_frame_delta": 0.567,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_front_right": {
+   "character_id": "milo",
+   "animation_name": "idle_front_right",
+   "state": "idle",
+   "direction": "front_right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_front_right.png",
+   "source_frames": "export/idle_front_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.717,
+    "mean_frame_delta": 0.493,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_right": {
+   "character_id": "milo",
+   "animation_name": "idle_right",
+   "state": "idle",
+   "direction": "right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_right.png",
+   "source_frames": "export/idle_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.317,
+    "mean_frame_delta": 0.319,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_back_right": {
+   "character_id": "milo",
+   "animation_name": "idle_back_right",
+   "state": "idle",
+   "direction": "back_right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_back_right.png",
+   "source_frames": "export/idle_back_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.552,
+    "mean_frame_delta": 0.437,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_back": {
+   "character_id": "milo",
+   "animation_name": "idle_back",
+   "state": "idle",
+   "direction": "back",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_back.png",
+   "source_frames": "export/idle_back/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.492,
+    "mean_frame_delta": 0.451,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_back_left": {
+   "character_id": "milo",
+   "animation_name": "idle_back_left",
+   "state": "idle",
+   "direction": "back_left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_back_left.png",
+   "source_frames": "export/idle_back_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.41,
+    "mean_frame_delta": 0.373,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_left": {
+   "character_id": "milo",
+   "animation_name": "idle_left",
+   "state": "idle",
+   "direction": "left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_left.png",
+   "source_frames": "export/idle_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.411,
+    "mean_frame_delta": 0.393,
+    "min_edge_margin_px": 63
+   }
+  },
+  "idle_front_left": {
+   "character_id": "milo",
+   "animation_name": "idle_front_left",
+   "state": "idle",
+   "direction": "front_left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_idle_front_left.png",
+   "source_frames": "export/idle_front_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.441,
+    "mean_frame_delta": 0.398,
+    "min_edge_margin_px": 63
+   }
+  },
+  "walk_front": {
+   "character_id": "milo",
+   "animation_name": "walk_front",
+   "state": "walk",
+   "direction": "front",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_front.png",
+   "source_frames": "export/walk_front/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.053,
+    "mean_frame_delta": 1.499,
+    "min_edge_margin_px": 62
+   }
+  },
+  "walk_front_right": {
+   "character_id": "milo",
+   "animation_name": "walk_front_right",
+   "state": "walk",
+   "direction": "front_right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_front_right.png",
+   "source_frames": "export/walk_front_right/",
+   "ground_stride_px_per_cycle": 80.7,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     959,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.203,
+    "mean_frame_delta": 1.85,
+    "min_edge_margin_px": 63
+   }
+  },
+  "walk_right": {
+   "character_id": "milo",
+   "animation_name": "walk_right",
+   "state": "walk",
+   "direction": "right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_right.png",
+   "source_frames": "export/walk_right/",
+   "ground_stride_px_per_cycle": 130.8,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     959,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.64,
+    "mean_frame_delta": 1.623,
+    "min_edge_margin_px": 63
+   }
+  },
+  "walk_back_right": {
+   "character_id": "milo",
+   "animation_name": "walk_back_right",
+   "state": "walk",
+   "direction": "back_right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_back_right.png",
+   "source_frames": "export/walk_back_right/",
+   "ground_stride_px_per_cycle": 85.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     959,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.647,
+    "mean_frame_delta": 1.74,
+    "min_edge_margin_px": 62
+   }
+  },
+  "walk_back": {
+   "character_id": "milo",
+   "animation_name": "walk_back",
+   "state": "walk",
+   "direction": "back",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_back.png",
+   "source_frames": "export/walk_back/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.535,
+    "mean_frame_delta": 1.329,
+    "min_edge_margin_px": 62
+   }
+  },
+  "walk_back_left": {
+   "character_id": "milo",
+   "animation_name": "walk_back_left",
+   "state": "walk",
+   "direction": "back_left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_back_left.png",
+   "source_frames": "export/walk_back_left/",
+   "ground_stride_px_per_cycle": 92.5,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     959,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.237,
+    "mean_frame_delta": 1.728,
+    "min_edge_margin_px": 63
+   }
+  },
+  "walk_left": {
+   "character_id": "milo",
+   "animation_name": "walk_left",
+   "state": "walk",
+   "direction": "left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_left.png",
+   "source_frames": "export/walk_left/",
+   "ground_stride_px_per_cycle": 166.9,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 3.091,
+    "mean_frame_delta": 2.125,
+    "min_edge_margin_px": 62
+   }
+  },
+  "walk_front_left": {
+   "character_id": "milo",
+   "animation_name": "walk_front_left",
+   "state": "walk",
+   "direction": "front_left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 274,
+   "frame_height": 450,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9889
+   ],
+   "source_atlas": "atlas/milo_walk_front_left.png",
+   "source_frames": "export/walk_front_left/",
+   "ground_stride_px_per_cycle": 94.3,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     959,
+     960
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.77,
+    "mean_frame_delta": 1.732,
+    "min_edge_margin_px": 63
+   }
+  }
+ },
+ "direction_sources": {
+  "front": {
+   "parts_sheet": "parts_sheet_B_cardinal",
+   "panel_col_row": [
+    0,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "front_right": {
+   "parts_sheet": "parts_sheet_A_3quarter",
+   "panel_col_row": [
+    0,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "right": {
+   "parts_sheet": "parts_sheet_B_cardinal",
+   "panel_col_row": [
+    1,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back_right": {
+   "parts_sheet": "parts_sheet_A_3quarter",
+   "panel_col_row": [
+    1,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back": {
+   "parts_sheet": "parts_sheet_B_cardinal",
+   "panel_col_row": [
+    0,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back_left": {
+   "parts_sheet": "parts_sheet_A_3quarter",
+   "panel_col_row": [
+    0,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "left": {
+   "parts_sheet": "parts_sheet_B_cardinal",
+   "panel_col_row": [
+    1,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "front_left": {
+   "parts_sheet": "parts_sheet_A_3quarter",
+   "panel_col_row": [
+    1,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  }
+ },
+ "rig_version": 2
+}

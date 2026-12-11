@@ -1,0 +1,167 @@
+{
+ "schema": "sprite-character/1",
+ "id": "mama",
+ "displayName": "MAMA",
+ "status": "ready",
+ "status_values": "pending = no production reference yet · in_production = sheets received, pipeline running · ready = QA passed · reference = Alexander (frozen, the measuring stick) · fixture = QA test data, never a character",
+ "game_roster": {
+  "id": "mamasan",
+  "access": "FREE",
+  "note": "the game roster still uses id \"mamasan\"; the pipeline id is \"mama\" (renamed 2026-11-18 at the user's request). Map when integrating."
+ },
+ "card_artwork": "Web Content/assets/Mama.png",
+ "asset_root": "prototypes/sprite-characters/characters/mama/",
+ "world_height": 1.75,
+ "world_height_note": "feet to hair top in world units; set from the turnaround (chibi heights differ per character)",
+ "frame": {
+  "size": 1024,
+  "feet_point": [
+   512,
+   960
+  ],
+  "figure_height_px": 875
+ },
+ "frame_note": "every character is normalised to the same frame (feet point + figure height) so texel density is equal; real height differences come only from world_height",
+ "directions": [
+  "front",
+  "front_right",
+  "right",
+  "back_right",
+  "back",
+  "back_left",
+  "left",
+  "front_left"
+ ],
+ "states": {
+  "idle": {
+   "frames": 48,
+   "fps": 24,
+   "loop": true
+  },
+  "walk": {
+   "frames": 20,
+   "fps": 24,
+   "loop": true
+  }
+ },
+ "states_not_in_scope": [
+  "run",
+  "board actions"
+ ],
+ "reference_sheets": {
+  "master_design": "source/master_design.png",
+  "turnaround_8dir": "reference/turnaround_8dir.webp",
+  "parts_front": "source/candidates/parts_front_v2_2026-11-19.png",
+  "parts_7dir": "source/candidates/parts_7dir_2026-11-19"
+ },
+ "sheet_layout": "turnaround V4 = 2 sheets x 4 directions (stacked into source/turnaround_8dir.png); parts per direction on full canvases (spec)",
+ "sheet_layout_note": "4 direction columns, full figure on top, labelled parts below; cut with tools/slice_map.py from reference/slice_map.json",
+ "rig": {
+  "naming": "technical_rig_sheet_v2",
+  "parts_dir": "validated_parts",
+  "rigs_dir": "rigs",
+  "extra_parts": []
+ },
+ "rig_note": "extra_parts: e.g. skirt, hair_long_back, tie, glasses — each with parent, z rule and swing (see REFERENCE_SPEC.md)",
+ "clothing": {
+  "lower": "trousers",
+  "long_hair": false,
+  "accessories": [],
+  "notes": "navy short-sleeve shirt with collar, buttons, two lower pockets; light inner shirt; dark trousers; plain white shoes; no watch/belt"
+ },
+ "asymmetric_details": [
+  {
+   "name": "sleeve_emblem",
+   "character_side": "right",
+   "region": "upper sleeve: round gold gear emblem + two red stripes",
+   "visible_in": [
+    "front",
+    "front_right",
+    "right",
+    "back_right",
+    "front_left"
+   ],
+   "note": "from master design; turnaround V4: not visible from the back / back_left, a sliver at the far sleeve edge in front_left"
+  },
+  {
+   "name": "chest_emblem",
+   "character_side": "right",
+   "region": "right chest: gold/red three-spoke emblem + two red bars",
+   "visible_in": [
+    "front",
+    "front_right",
+    "front_left",
+    "right"
+   ],
+   "note": "from master design"
+  },
+  {
+   "name": "nameplate_pocket",
+   "character_side": "left",
+   "region": "left chest: horizontal gold nameplate over a chest pocket",
+   "visible_in": [
+    "front",
+    "front_right",
+    "front_left",
+    "left"
+   ],
+   "note": "from master design"
+  }
+ ],
+ "asymmetric_note": "each: {name, character_side: left|right, region, visible_in:[directions]} — QA checks it is never mirrored",
+ "repairs": [],
+ "repairs_note": "v1 repairs (patch moves, face transfer) belong to the v1 sheets and are archived in backup/2026-11-18_mama_v1_reference/",
+ "atlas": {
+  "manifest_v2": "atlas_v2/manifest.json",
+  "tiers": [
+   "sd",
+   "hd"
+  ],
+  "formats": [
+   "uastc",
+   "webp"
+  ]
+ },
+ "qa": {
+  "report": "qa/qa_report.json"
+ },
+ "identity_notes_from_card": [
+  "short black hair",
+  "dark navy short-sleeve shirt with chest emblem and shoulder patch",
+  "emblem side: confirm on turnaround (card may be mirrored)"
+ ],
+ "missing_deliverables": [],
+ "order": 1,
+ "reference_status": {
+  "version": "v4",
+  "turnaround": "APPROVED 2026-11-19 — 789-813 px, design matches master, all one-sided details on the correct side (qa/turnaround_v4_measure.json)",
+  "parts": "all 8 directions accepted and built (validated_parts/, rigs/); qa_character PASS 99/99 (2026-11-19)",
+  "older": "v1 in source_v1/, v2 in source_v2/, candidates in source/candidates/"
+ },
+ "source_sheets": {
+  "master_design": "source/master_design.png",
+  "turnaround_8dir": "source/turnaround_8dir.png",
+  "turnaround_front_half": "source/turnaround_v4_front_half.png",
+  "turnaround_back_half": "source/turnaround_v4_back_half.png"
+ },
+ "master_design": "source/master_design.png",
+ "master_design_note": "Friendly Mama 3D Life-Sim Avatar-1.png (user, 2026-11-18): the ONLY design authority; sheets are production aids and lose to it on any conflict",
+ "design_decisions": [
+  {
+   "date": "2026-11-19",
+   "by": "user",
+   "decision": "back/side hair = the soft rounded locks of turnaround V3 (source/candidates/turnaround_v3_2026-11-19.png); the Master Design shows only the front, so this turnaround is the hair authority for back, side and 3/4 views"
+  },
+  {
+   "date": "2026-11-19",
+   "by": "user",
+   "decision": "front parts: legs/hips will be regenerated (not extended by the pipeline); same leg/hips rules apply to all 8 directions (reference/MAMA_PARTS_SPEC.md section 8)"
+  },
+  {
+   "date": "2026-11-19",
+   "by": "user",
+   "decision": "hips are cut from the full figure of each direction's parts sheet (real artwork at the same scale); the art team does not draw hips. Front uses the round-2 sheet (source/candidates/parts_front_v2_2026-11-19.png) legs + other parts; round-3 legs rejected (too long, laced sneakers)"
+  }
+ ],
+ "parts_spec": "reference/MAMA_PARTS_SPEC.md"
+}

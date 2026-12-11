@@ -1,0 +1,66 @@
+{
+ "front": {
+  "arm_screen_left.z": [
+   0.5,
+   2.5
+  ],
+  "arm_screen_right.z": [
+   0.6,
+   2.6
+  ],
+  "head_dy": 0,
+  "gap_before": -16.0,
+  "gap_after": -16.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "front_right": {
+  "head_dy": 5.74,
+  "gap_before": 0.0,
+  "gap_after": -6.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "right": {
+  "head_dy": 0,
+  "gap_before": -27.0,
+  "gap_after": -27.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "back_right": {
+  "head_dy": 3.92,
+  "gap_before": -2.0,
+  "gap_after": -6.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "back": {
+  "arm_screen_left.z": [
+   0.5,
+   2.5
+  ],
+  "arm_screen_right.z": [
+   0.6,
+   2.6
+  ],
+  "head_dy": 0,
+  "gap_before": -19.0,
+  "gap_after": -19.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "back_left": {
+  "head_dy": 0,
+  "gap_before": -10.0,
+  "gap_after": -10.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "left": {
+  "head_dy": 0,
+  "gap_before": -10.0,
+  "gap_after": -10.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ },
+ "front_left": {
+  "head_dy": 0,
+  "gap_before": -45.0,
+  "gap_after": -45.0,
+  "neck": "kept as hidden filler, 60 % height / 80 % width"
+ }
+}

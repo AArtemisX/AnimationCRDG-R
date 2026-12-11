@@ -1,0 +1,39 @@
+{
+ "schema": "sprite-character/1",
+ "id": "",
+ "displayName": "",
+ "status": "pending",
+ "status_values": "pending = no production reference yet · in_production = sheets received, pipeline running · ready = QA passed · reference = Alexander (frozen, the measuring stick) · fixture = QA test data, never a character",
+ "game_roster": { "id": "", "access": "" },
+ "card_artwork": "",
+ "asset_root": "",
+ "world_height": 1.75,
+ "world_height_note": "feet to hair top in world units; set from the turnaround (chibi heights differ per character)",
+ "frame": { "size": 1024, "feet_point": [512, 960], "figure_height_px": 875 },
+ "frame_note": "every character is normalised to the same frame (feet point + figure height) so texel density is equal; real height differences come only from world_height",
+ "directions": ["front", "front_right", "right", "back_right", "back", "back_left", "left", "front_left"],
+ "states": {
+  "idle": { "frames": 48, "fps": 24, "loop": true },
+  "walk": { "frames": 20, "fps": 24, "loop": true }
+ },
+ "states_not_in_scope": ["run", "board actions"],
+ "reference_sheets": {
+  "turnaround_8dir": "reference/turnaround_8dir.webp",
+  "parts_cardinal": "reference/parts_sheet_cardinal.webp",
+  "parts_diagonal": "reference/parts_sheet_diagonal.webp",
+  "technical_rig": "reference/technical_rig_sheet.webp"
+ },
+ "sheet_layout": "standard_v2",
+ "sheet_layout_note": "standard_v2 = the panel layout of Alexander source_v2 (see templates/REFERENCE_SPEC.md); another layout needs its own slice map",
+ "rig": { "naming": "technical_rig_sheet_v2", "parts_dir": "validated_parts", "rigs_dir": "rigs", "extra_parts": [] },
+ "rig_note": "extra_parts: e.g. skirt, hair_long_back, tie, glasses — each with parent, z rule and swing (see REFERENCE_SPEC.md)",
+ "clothing": { "lower": "unknown", "long_hair": false, "accessories": [] },
+ "asymmetric_details": [],
+ "asymmetric_note": "each: {name, character_side: left|right, region, visible_in:[directions]} — QA checks it is never mirrored",
+ "repairs": [],
+ "repairs_note": "art-sheet repairs actually applied (Alexander needed: side torso arm removal, eyes drawn, hip trim, toe direction). New characters start with none and add only what QA proves necessary",
+ "atlas": { "manifest_v2": "atlas_v2/manifest.json", "tiers": ["sd", "hd"], "formats": ["uastc", "webp"] },
+ "qa": { "report": "qa/qa_report.json" },
+ "identity_notes_from_card": [],
+ "missing_deliverables": []
+}
