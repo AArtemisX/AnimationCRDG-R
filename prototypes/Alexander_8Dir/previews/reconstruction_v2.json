@@ -1,0 +1,162 @@
+{
+ "front": {
+  "mean_diff_before": 4.247,
+  "mean_diff_after": 4.316,
+  "holes_px": {
+   "before": {
+    "neck": 242,
+    "shoulders": 95,
+    "hips": 36,
+    "legs": 1116,
+    "total": 2353
+   },
+   "after": {
+    "neck": 242,
+    "shoulders": 95,
+    "hips": 38,
+    "legs": 1306,
+    "total": 2650
+   }
+  }
+ },
+ "front_right": {
+  "mean_diff_before": 5.479,
+  "mean_diff_after": 5.56,
+  "holes_px": {
+   "before": {
+    "neck": 171,
+    "shoulders": 258,
+    "hips": 162,
+    "legs": 1116,
+    "total": 2568
+   },
+   "after": {
+    "neck": 171,
+    "shoulders": 258,
+    "hips": 185,
+    "legs": 1233,
+    "total": 2708
+   }
+  }
+ },
+ "right": {
+  "mean_diff_before": 5.239,
+  "mean_diff_after": 5.313,
+  "holes_px": {
+   "before": {
+    "neck": 110,
+    "shoulders": 352,
+    "hips": 75,
+    "legs": 977,
+    "total": 2101
+   },
+   "after": {
+    "neck": 65,
+    "shoulders": 265,
+    "hips": 316,
+    "legs": 661,
+    "total": 2073
+   }
+  }
+ },
+ "back_right": {
+  "mean_diff_before": 6.07,
+  "mean_diff_after": 6.121,
+  "holes_px": {
+   "before": {
+    "neck": 261,
+    "shoulders": 489,
+    "hips": 191,
+    "legs": 232,
+    "total": 2002
+   },
+   "after": {
+    "neck": 261,
+    "shoulders": 489,
+    "hips": 229,
+    "legs": 241,
+    "total": 1927
+   }
+  }
+ },
+ "back": {
+  "mean_diff_before": 4.828,
+  "mean_diff_after": 5.073,
+  "holes_px": {
+   "before": {
+    "neck": 126,
+    "shoulders": 192,
+    "hips": 60,
+    "legs": 1767,
+    "total": 2863
+   },
+   "after": {
+    "neck": 126,
+    "shoulders": 192,
+    "hips": 71,
+    "legs": 2540,
+    "total": 3707
+   }
+  }
+ },
+ "back_left": {
+  "mean_diff_before": 4.45,
+  "mean_diff_after": 4.479,
+  "holes_px": {
+   "before": {
+    "neck": 186,
+    "shoulders": 344,
+    "hips": 114,
+    "legs": 438,
+    "total": 1819
+   },
+   "after": {
+    "neck": 186,
+    "shoulders": 357,
+    "hips": 95,
+    "legs": 386,
+    "total": 1767
+   }
+  }
+ },
+ "left": {
+  "mean_diff_before": 3.226,
+  "mean_diff_after": 2.934,
+  "holes_px": {
+   "before": {
+    "neck": 9,
+    "shoulders": 79,
+    "hips": 41,
+    "legs": 451,
+    "total": 1261
+   },
+   "after": {
+    "neck": 9,
+    "shoulders": 93,
+    "hips": 272,
+    "legs": 193,
+    "total": 1133
+   }
+  }
+ },
+ "front_left": {
+  "mean_diff_before": 6.548,
+  "mean_diff_after": 6.566,
+  "holes_px": {
+   "before": {
+    "neck": 139,
+    "shoulders": 368,
+    "hips": 475,
+    "legs": 467,
+    "total": 2070
+   },
+   "after": {
+    "neck": 139,
+    "shoulders": 368,
+    "hips": 500,
+    "legs": 437,
+    "total": 2060
+   }
+  }
+ }
+}

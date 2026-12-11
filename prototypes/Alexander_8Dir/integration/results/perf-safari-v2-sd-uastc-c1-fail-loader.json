@@ -1,0 +1,127 @@
+{
+ "ctl": "v2",
+ "crowd": 1,
+ "tierParam": "sd",
+ "preload": "neighbors",
+ "readyAtMs": 403,
+ "tier": "sd",
+ "figurePxOnScreen": null,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 174,
+  "fps": 57.7,
+  "p50": 17,
+  "p95": 24,
+  "p99": 33,
+  "max": 122,
+  "over33": 1,
+  "over50": 1,
+  "drawCalls": 41,
+  "triangles": 25935
+ },
+ "walk": {
+  "frames": 161,
+  "fps": 1,
+  "p50": 17,
+  "p95": 30,
+  "p99": 86,
+  "max": 156204,
+  "over33": 6,
+  "over50": 4,
+  "drawCalls": 40,
+  "triangles": 25891
+ },
+ "switches": {
+  "samples": 161,
+  "walkSamples": 161,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 4,
+  "maxGapMs": 156205,
+  "phaseBreaks": 1,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 0,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.7424,
+   0.8704,
+   0.768,
+   0.8448,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 97,
+  "budgetMB": 128,
+  "decoder": "bitmap",
+  "format": "webp",
+  "ktx2Targets": null,
+  "requests": 16,
+  "downloadedBytes": 5719234,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 20,
+  "uploadMsMean": 11.1,
+  "urgentUploads": 2,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 78,
+  "formatStatus": {
+   "requested": "uastc",
+   "active": "webp",
+   "ktx2State": "failed",
+   "gpuFormat": "RGBA8 (WebP)",
+   "atlasesKTX2": 0,
+   "atlasesWebP": 16,
+   "fallbackReason": "loader: Importing a module script failed.",
+   "clipFallbacks": [],
+   "testFailure": "loader"
+  }
+ },
+ "hiddenEvents": 2,
+ "charReadyMs": 331,
+ "textures": 21,
+ "geometries": 34,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1368,
+  672,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true,
+ "format": "uastc",
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "webp",
+  "ktx2State": "failed",
+  "gpuFormat": "RGBA8 (WebP)",
+  "atlasesKTX2": 0,
+  "atlasesWebP": 16,
+  "fallbackReason": "loader: Importing a module script failed.",
+  "clipFallbacks": [],
+  "testFailure": "loader"
+ },
+ "formatLog": [
+  {
+   "t": 262,
+   "level": "warn",
+   "msg": "KTX2 UASTC unavailable (loader: Importing a module script failed.) -> falling back to WebP for all atlases"
+  }
+ ]
+}

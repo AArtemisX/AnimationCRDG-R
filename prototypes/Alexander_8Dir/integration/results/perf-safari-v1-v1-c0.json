@@ -1,0 +1,69 @@
+{
+ "ctl": "v1",
+ "crowd": 0,
+ "tierParam": "v1",
+ "preload": "neighbors",
+ "readyAtMs": 777,
+ "tier": "v1",
+ "figurePxOnScreen": null,
+ "firstClip": null,
+ "animatesAfterReady": null,
+ "idle": {
+  "frames": 181,
+  "fps": 60.3,
+  "p50": 17,
+  "p95": 18,
+  "p99": 21,
+  "max": 21,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 38,
+  "triangles": 25908
+ },
+ "walk": {
+  "frames": 609,
+  "fps": 60,
+  "p50": 17,
+  "p95": 18,
+  "p99": 23,
+  "max": 47,
+  "over33": 1,
+  "over50": 0,
+  "drawCalls": 38,
+  "triangles": 25892
+ },
+ "switches": {
+  "samples": 609,
+  "walkSamples": 0,
+  "dirSequence": [],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 0,
+  "maxGapMs": 0,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 0,
+  "dirFlicker": 0,
+  "cardWidths": [],
+  "cardAspectMinMax": null
+ },
+ "cache": {
+  "loaded": 0,
+  "gpuMB": 0,
+  "decoder": "bitmap",
+  "requests": 0,
+  "downloadedBytes": 0,
+  "evicted": 0
+ },
+ "textures": 6,
+ "geometries": 33,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1367,
+  671,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true
+}

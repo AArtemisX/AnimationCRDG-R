@@ -1,0 +1,40 @@
+{
+ "left": {
+  "torso.png": "repaired: drawn-in arm removed (3062 px), hidden shirt inpainted (2546 px)",
+  "arm_far.png": "new: generated from arm_near (92% size, 12% darker), sits behind the torso",
+  "eyes_closed.png": "new: lid + lash drawn over the 1 eye(s) detected on head_base (same canvas, exact position)",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs",
+  "leg_b.png": "repaired: shoe pointed right against the facing direction (reach +18 px); flipped -> toe -1 (-18 px)"
+ },
+ "right": {
+  "torso.png (emblem)": "repaired: emblem fragment painted out (69 px) - it would be on the wrong chest after mirroring",
+  "torso.png": "repaired: drawn-in arm removed (3652 px), hidden shirt inpainted (3010 px)",
+  "arm_far.png": "new: generated from arm_near (92% size, 12% darker), sits behind the torso",
+  "eyes_closed.png": "new: lid + lash drawn over the 1 eye(s) detected on head_base (same canvas, exact position)",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs",
+  "leg_b.png": "repaired: shoe pointed left against the facing direction (reach -19 px); flipped -> toe +1 (+19 px)"
+ },
+ "back": {
+  "leg_a.png": "repaired: straight split edge rounded at both ends and shaded so the leg reads round",
+  "leg_b.png": "repaired: straight split edge rounded at both ends and shaded so the leg reads round",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ },
+ "front": {
+  "eyes_closed.png": "new: lid + lash drawn over the 2 eye(s) detected on head_base (same canvas, exact position)",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ },
+ "front_right": {
+  "eyes_closed.png": "new: lid + lash drawn over the 2 eye(s) detected on head_base (same canvas, exact position)",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ },
+ "front_left": {
+  "eyes_closed.png": "new: lid + lash drawn over the 2 eye(s) detected on head_base (same canvas, exact position)",
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ },
+ "back_right": {
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ },
+ "back_left": {
+  "hips.png": "repaired: lower 40% faded out so the shorts' leg-hole edges never show between the legs"
+ }
+}

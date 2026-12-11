@@ -1,0 +1,56 @@
+{
+ "front_right": {
+  "skin_left": 1916,
+  "skin_right": 1057,
+  "bigger_visible_arm": "screen_left",
+  "fit_arm_near_side": "screen_left",
+  "fit_arm_near_x": 47.4,
+  "torso_x": 80.0,
+  "agree": true
+ },
+ "right": {
+  "skin_left": 2066,
+  "skin_right": 0,
+  "bigger_visible_arm": "screen_left",
+  "fit_arm_near_side": "centre",
+  "fit_arm_near_x": 71.0,
+  "torso_x": 72.5,
+  "agree": true
+ },
+ "back_right": {
+  "skin_left": 937,
+  "skin_right": 1893,
+  "bigger_visible_arm": "screen_right",
+  "fit_arm_near_side": "screen_right",
+  "fit_arm_near_x": 116.2,
+  "torso_x": 71.5,
+  "agree": true
+ },
+ "back_left": {
+  "skin_left": 2000,
+  "skin_right": 1060,
+  "bigger_visible_arm": "screen_left",
+  "fit_arm_near_side": "screen_left",
+  "fit_arm_near_x": 43.7,
+  "torso_x": 72.5,
+  "agree": true
+ },
+ "left": {
+  "skin_left": 0,
+  "skin_right": 1843,
+  "bigger_visible_arm": "screen_right",
+  "fit_arm_near_side": "screen_right",
+  "fit_arm_near_x": 67.1,
+  "torso_x": 61.0,
+  "agree": true
+ },
+ "front_left": {
+  "skin_left": 998,
+  "skin_right": 1975,
+  "bigger_visible_arm": "screen_right",
+  "fit_arm_near_side": "screen_right",
+  "fit_arm_near_x": 119.8,
+  "torso_x": 69.0,
+  "agree": true
+ }
+}

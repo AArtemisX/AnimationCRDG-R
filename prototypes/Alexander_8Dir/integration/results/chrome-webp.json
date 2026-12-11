@@ -1,0 +1,194 @@
+{
+ "directions": [
+  {
+   "expected": "front",
+   "walk": "walk_front",
+   "idle": "idle_front",
+   "msToWalkClip": 16,
+   "ok": true
+  },
+  {
+   "expected": "front_right",
+   "walk": "walk_front_right",
+   "idle": "idle_front_right",
+   "msToWalkClip": 23,
+   "ok": true
+  },
+  {
+   "expected": "right",
+   "walk": "walk_right",
+   "idle": "idle_right",
+   "msToWalkClip": 23,
+   "ok": true
+  },
+  {
+   "expected": "back_right",
+   "walk": "walk_back_right",
+   "idle": "idle_back_right",
+   "msToWalkClip": 17,
+   "ok": true
+  },
+  {
+   "expected": "back",
+   "walk": "walk_back",
+   "idle": "idle_back",
+   "msToWalkClip": 27,
+   "ok": true
+  },
+  {
+   "expected": "back_left",
+   "walk": "walk_back_left",
+   "idle": "idle_back_left",
+   "msToWalkClip": 22,
+   "ok": true
+  },
+  {
+   "expected": "left",
+   "walk": "walk_left",
+   "idle": "idle_left",
+   "msToWalkClip": 23,
+   "ok": true
+  },
+  {
+   "expected": "front_left",
+   "walk": "walk_front_left",
+   "idle": "idle_front_left",
+   "msToWalkClip": 18,
+   "ok": true
+  }
+ ],
+ "rotated": [
+  {
+   "expected": "front",
+   "walk": "walk_front",
+   "idle": "idle_front",
+   "msToWalkClip": 18,
+   "ok": true
+  },
+  {
+   "expected": "front_right",
+   "walk": "walk_front_right",
+   "idle": "idle_front_right",
+   "msToWalkClip": 23,
+   "ok": true
+  },
+  {
+   "expected": "right",
+   "walk": "walk_right",
+   "idle": "idle_right",
+   "msToWalkClip": 17,
+   "ok": true
+  },
+  {
+   "expected": "back_right",
+   "walk": "walk_back_right",
+   "idle": "idle_back_right",
+   "msToWalkClip": 18,
+   "ok": true
+  },
+  {
+   "expected": "back",
+   "walk": "walk_back",
+   "idle": "idle_back",
+   "msToWalkClip": 20,
+   "ok": true
+  },
+  {
+   "expected": "back_left",
+   "walk": "walk_back_left",
+   "idle": "idle_back_left",
+   "msToWalkClip": 16,
+   "ok": true
+  },
+  {
+   "expected": "left",
+   "walk": "walk_left",
+   "idle": "idle_left",
+   "msToWalkClip": 18,
+   "ok": true
+  },
+  {
+   "expected": "front_left",
+   "walk": "walk_front_left",
+   "idle": "idle_front_left",
+   "msToWalkClip": 20,
+   "ok": true
+  }
+ ],
+ "perf": [
+  {
+   "mode": "matched",
+   "fps": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "worstMs": 19.5,
+   "gaitCycles": 1.72,
+   "clamped": false
+  },
+  {
+   "mode": "game",
+   "fps": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "worstMs": 21.5,
+   "gaitCycles": 6.5,
+   "clamped": true
+  }
+ ],
+ "spots": [],
+ "cameraSwing": [
+  {
+   "yaw": -40,
+   "dir": "back_right"
+  },
+  {
+   "yaw": -20,
+   "dir": "back_right"
+  },
+  {
+   "yaw": 0,
+   "dir": "back"
+  },
+  {
+   "yaw": 20,
+   "dir": "back"
+  },
+  {
+   "yaw": 40,
+   "dir": "back_left"
+  }
+ ],
+ "cache": {
+  "loaded": 8,
+  "gpuMB": 129.80859375,
+  "decoder": "bitmap",
+  "requests": 47,
+  "downloadedBytes": 30781356,
+  "evicted": 39
+ },
+ "textures": 16,
+ "heapMB": 20,
+ "done": true,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36",
+ "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+ "viewport": [
+  1200,
+  553,
+  2
+ ],
+ "format": "webp"
+}

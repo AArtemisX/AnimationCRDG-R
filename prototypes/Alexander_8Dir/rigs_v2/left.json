@@ -1,0 +1,152 @@
+{
+ "direction": "left",
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 0.92,
+   "x": 61.0,
+   "y": 239.05,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null
+  },
+  "leg_a": {
+   "image": "leg_a.png",
+   "s": 0.9,
+   "x": 68.809,
+   "y": 221.514,
+   "r": -5.0,
+   "pv": [
+    0.6642,
+    0.06
+   ],
+   "z": 1.1,
+   "parent": null,
+   "match": 1499.2
+  },
+  "leg_b": {
+   "image": "leg_b.png",
+   "s": 0.9,
+   "x": 49.036,
+   "y": 215.126,
+   "r": -6.0,
+   "pv": [
+    0.7,
+    0.06
+   ],
+   "z": 1,
+   "parent": null,
+   "match": 1823.5
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 0.93,
+   "x": 63.0,
+   "y": 192.1,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "match": 2435.4
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 0.9,
+   "x": 34.0,
+   "y": 119.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.9,
+   "parent": "torso",
+   "match": 136.2
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 67.06,
+   "y": 155.993,
+   "r": 0.0,
+   "pv": [
+    0.4583,
+    0.06
+   ],
+   "z": 3.5,
+   "parent": "torso",
+   "match": 100.0
+  },
+  "arm_far": {
+   "image": "arm_far.png",
+   "s": 0.96,
+   "x": 69.08,
+   "y": 158.993,
+   "r": -1.0,
+   "pv": [
+    0.4545,
+    0.06
+   ],
+   "z": 0.5,
+   "parent": "torso",
+   "match": 0.0
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 0.92,
+   "x": 83.0,
+   "y": 75.5,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 3.95,
+   "parent": "head_base"
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.04,
+   "x": 59.0,
+   "y": 130.088,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso"
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.09,
+   "x": 68.0,
+   "y": 67.0,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base"
+  }
+ },
+ "norm": {
+  "ref_size": [
+   141,
+   369
+  ]
+ },
+ "fit": {
+  "initial_error": 7.772,
+  "final_error": 2.934
+ }
+}

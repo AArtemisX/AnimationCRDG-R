@@ -1,0 +1,173 @@
+{
+ "ctl": "v2",
+ "crowd": 1,
+ "tierParam": "sd",
+ "preload": "neighbors",
+ "readyAtMs": 736,
+ "tier": "sd",
+ "figurePxOnScreen": null,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 181,
+  "fps": 60.3,
+  "p50": 17,
+  "p95": 19,
+  "p99": 24,
+  "max": 25,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25936
+ },
+ "walk": {
+  "frames": 597,
+  "fps": 58.6,
+  "p50": 17,
+  "p95": 19,
+  "p99": 38,
+  "max": 72,
+  "over33": 8,
+  "over50": 2,
+  "drawCalls": 41,
+  "triangles": 25921
+ },
+ "switches": {
+  "samples": 597,
+  "walkSamples": 566,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left",
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 2,
+  "maxGapMs": 72,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 0,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.7424,
+   0.8704,
+   0.8448,
+   0.768,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 97,
+  "budgetMB": 128,
+  "decoder": "bitmap",
+  "format": "webp",
+  "ktx2Targets": [
+   "astcSupported",
+   "astcHDRSupported",
+   "etc1Supported",
+   "etc2Supported",
+   "dxtSupported",
+   "bptcSupported",
+   "pvrtcSupported"
+  ],
+  "requests": 16,
+  "downloadedBytes": 5719234,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 19,
+  "uploadMsMean": 11.1,
+  "urgentUploads": 2,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 70,
+  "formatStatus": {
+   "requested": "uastc",
+   "active": "webp",
+   "ktx2State": "failed",
+   "gpuFormat": "RGBA8 (WebP)",
+   "atlasesKTX2": 0,
+   "atlasesWebP": 16,
+   "fallbackReason": "transcoding failed: fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found",
+   "clipFallbacks": [
+    {
+     "clip": "walk_back",
+     "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found"
+    },
+    {
+     "clip": "idle_back",
+     "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found"
+    }
+   ],
+   "testFailure": "transcoder"
+  }
+ },
+ "hiddenEvents": 0,
+ "charReadyMs": 305,
+ "textures": 22,
+ "geometries": 35,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1367,
+  671,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true,
+ "format": "uastc",
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "webp",
+  "ktx2State": "failed",
+  "gpuFormat": "RGBA8 (WebP)",
+  "atlasesKTX2": 0,
+  "atlasesWebP": 16,
+  "fallbackReason": "transcoding failed: fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found",
+  "clipFallbacks": [
+   {
+    "clip": "walk_back",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found"
+   },
+   {
+    "clip": "idle_back",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found"
+   }
+  ],
+  "testFailure": "transcoder"
+ },
+ "formatLog": [
+  {
+   "t": 596,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 596,
+   "level": "warn",
+   "msg": "KTX2 failed for idle_back (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 596,
+   "level": "warn",
+   "msg": "KTX2 UASTC unavailable (transcoding failed: fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/integration/missing-basis/basis_transcoder.js\" responded with 404: Not Found) -> falling back to WebP for all atlases"
+  }
+ ]
+}

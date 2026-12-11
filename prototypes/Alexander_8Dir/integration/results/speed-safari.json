@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "speedSet": 0.6,
+   "speedMoved": 0.6,
+   "clip": "walk_right",
+   "cyclesWanted": 0.77,
+   "cyclesPlayed": 0.78,
+   "clamped": false
+  },
+  {
+   "speedSet": 0.9,
+   "speedMoved": 0.9,
+   "clip": "walk_right",
+   "cyclesWanted": 1.16,
+   "cyclesPlayed": 1.16,
+   "clamped": false
+  },
+  {
+   "speedSet": 1.1,
+   "speedMoved": 1.1,
+   "clip": "walk_right",
+   "cyclesWanted": 1.42,
+   "cyclesPlayed": 1.4,
+   "clamped": false
+  },
+  {
+   "speedSet": 1.35,
+   "speedMoved": 1.35,
+   "clip": "walk_right",
+   "cyclesWanted": 1.74,
+   "cyclesPlayed": 1.74,
+   "clamped": false
+  },
+  {
+   "speedSet": 1.7,
+   "speedMoved": 1.7,
+   "clip": "walk_right",
+   "cyclesWanted": 2.19,
+   "cyclesPlayed": 2.18,
+   "clamped": false
+  },
+  {
+   "speedSet": 2.2,
+   "speedMoved": 2.2,
+   "clip": "walk_right",
+   "cyclesWanted": 2.84,
+   "cyclesPlayed": 2.2,
+   "clamped": true
+  },
+  {
+   "speedSet": 2.6,
+   "speedMoved": 2.6,
+   "clip": "walk_right",
+   "cyclesWanted": 3.36,
+   "cyclesPlayed": 2.2,
+   "clamped": true
+  },
+  {
+   "speedSet": 3.2,
+   "speedMoved": 3.2,
+   "clip": "walk_right",
+   "cyclesWanted": 4.13,
+   "cyclesPlayed": 2.18,
+   "clamped": true
+  },
+  {
+   "speedSet": 4,
+   "speedMoved": 3.99,
+   "clip": "walk_right",
+   "cyclesWanted": 5.16,
+   "cyclesPlayed": 2.2,
+   "clamped": true
+  },
+  {
+   "speedSet": 5.2,
+   "speedMoved": 5.02,
+   "clip": "idle_right",
+   "cyclesWanted": 6.42,
+   "cyclesPlayed": 2.14,
+   "clamped": true
+  }
+ ],
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "done": true
+}

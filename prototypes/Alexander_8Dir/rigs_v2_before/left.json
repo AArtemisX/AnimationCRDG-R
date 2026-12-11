@@ -1,0 +1,138 @@
+{
+ "direction": "left",
+ "parts_dir": "validated_parts_raw",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 0.97,
+   "x": 62.0,
+   "y": 246.12,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null
+  },
+  "leg_a": {
+   "image": "leg_a.png",
+   "s": 0.9,
+   "x": 68.809,
+   "y": 221.514,
+   "r": -5.0,
+   "pv": [
+    0.6642,
+    0.06
+   ],
+   "z": 1.1,
+   "parent": null,
+   "match": 1499.2
+  },
+  "leg_b": {
+   "image": "leg_b.png",
+   "s": 0.89,
+   "x": 45.078,
+   "y": 215.854,
+   "r": -3.0,
+   "pv": [
+    0.2857,
+    0.06
+   ],
+   "z": 1,
+   "parent": null,
+   "match": 1986.5
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 0.92,
+   "x": 62.5,
+   "y": 186.18,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "match": 5964.6
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 0.9,
+   "x": 32.0,
+   "y": 116.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.9,
+   "parent": "torso",
+   "match": 41.2
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 1.0,
+   "x": 67.06,
+   "y": 155.993,
+   "r": 0.0,
+   "pv": [
+    0.4583,
+    0.06
+   ],
+   "z": 3.5,
+   "parent": "torso",
+   "match": 100.0
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 0.92,
+   "x": 83.0,
+   "y": 75.5,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 3.95,
+   "parent": "head_base"
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.04,
+   "x": 59.0,
+   "y": 130.088,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso"
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.09,
+   "x": 68.0,
+   "y": 67.0,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base"
+  }
+ },
+ "norm": {
+  "ref_size": [
+   141,
+   369
+  ]
+ },
+ "fit": {
+  "initial_error": 5.524,
+  "final_error": 3.226
+ }
+}

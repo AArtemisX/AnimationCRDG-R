@@ -1,0 +1,145 @@
+{
+ "ctl": "v2",
+ "crowd": 1,
+ "tierParam": "auto",
+ "preload": "neighbors",
+ "readyAtMs": 947,
+ "tier": "sd",
+ "figurePxOnScreen": 149,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 181,
+  "fps": 60,
+  "p50": 17,
+  "p95": 18,
+  "p99": 18,
+  "max": 18,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25936
+ },
+ "walk": {
+  "frames": 614,
+  "fps": 60.4,
+  "p50": 17,
+  "p95": 22,
+  "p99": 28,
+  "max": 40,
+  "over33": 1,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25921
+ },
+ "switches": {
+  "samples": 614,
+  "walkSamples": 584,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left",
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 0,
+  "maxGapMs": 39,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 16,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.7424,
+   0.8704,
+   0.8448,
+   0.768,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 24.2,
+  "budgetMB": 128,
+  "decoder": "ktx2",
+  "format": "uastc",
+  "ktx2Targets": [
+   "astcSupported",
+   "astcHDRSupported",
+   "etc1Supported",
+   "etc2Supported",
+   "dxtSupported",
+   "bptcSupported",
+   "pvrtcSupported"
+  ],
+  "requests": 16,
+  "downloadedBytes": 7917642,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 1,
+  "uploadMsMean": 0.8,
+  "urgentUploads": 2,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 121,
+  "formatStatus": {
+   "requested": "uastc",
+   "active": "uastc",
+   "ktx2State": "ready",
+   "gpuFormat": "ASTC 4x4",
+   "atlasesKTX2": 16,
+   "atlasesWebP": 0,
+   "fallbackReason": null,
+   "clipFallbacks": [],
+   "testFailure": null
+  }
+ },
+ "hiddenEvents": 0,
+ "charReadyMs": 329,
+ "textures": 22,
+ "geometries": 35,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1367,
+  671,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true,
+ "format": "uastc",
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "uastc",
+  "ktx2State": "ready",
+  "gpuFormat": "ASTC 4x4",
+  "atlasesKTX2": 16,
+  "atlasesWebP": 0,
+  "fallbackReason": null,
+  "clipFallbacks": [],
+  "testFailure": null
+ },
+ "formatLog": [
+  {
+   "t": 910,
+   "level": "info",
+   "msg": "atlas format: KTX2 UASTC -> ASTC 4x4 on the GPU (transcoder ok)"
+  }
+ ]
+}

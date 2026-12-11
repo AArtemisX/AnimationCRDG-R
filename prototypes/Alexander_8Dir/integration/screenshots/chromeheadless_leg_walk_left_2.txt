@@ -1,0 +1,1 @@
+leg_walk_left_2 · walk_left · left · yaw 0° · cutaway on

@@ -1,0 +1,145 @@
+{
+ "ctl": "v2",
+ "crowd": 1,
+ "tierParam": "sd",
+ "preload": "neighbors",
+ "readyAtMs": 657,
+ "tier": "sd",
+ "figurePxOnScreen": null,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 180,
+  "fps": 60,
+  "p50": 17,
+  "p95": 19,
+  "p99": 24,
+  "max": 25,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25936
+ },
+ "walk": {
+  "frames": 611,
+  "fps": 60,
+  "p50": 17,
+  "p95": 22,
+  "p99": 32,
+  "max": 52,
+  "over33": 4,
+  "over50": 1,
+  "drawCalls": 41,
+  "triangles": 25922
+ },
+ "switches": {
+  "samples": 611,
+  "walkSamples": 579,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left",
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 1,
+  "maxGapMs": 53,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 0,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.7424,
+   0.8704,
+   0.8448,
+   0.768,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 97,
+  "budgetMB": 128,
+  "decoder": "bitmap",
+  "format": "webp",
+  "ktx2Targets": [
+   "astcSupported",
+   "astcHDRSupported",
+   "etc1Supported",
+   "etc2Supported",
+   "dxtSupported",
+   "bptcSupported",
+   "pvrtcSupported"
+  ],
+  "requests": 16,
+  "downloadedBytes": 5719234,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 19,
+  "uploadMsMean": 10.9,
+  "urgentUploads": 2,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 79,
+  "formatStatus": {
+   "requested": "uastc",
+   "active": "webp",
+   "ktx2State": "failed",
+   "gpuFormat": "RGBA8 (WebP)",
+   "atlasesKTX2": 0,
+   "atlasesWebP": 16,
+   "fallbackReason": "no compressed texture format on this GPU",
+   "clipFallbacks": [],
+   "testFailure": "nosupport"
+  }
+ },
+ "hiddenEvents": 0,
+ "charReadyMs": 224,
+ "textures": 22,
+ "geometries": 35,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1367,
+  671,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true,
+ "format": "uastc",
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "webp",
+  "ktx2State": "failed",
+  "gpuFormat": "RGBA8 (WebP)",
+  "atlasesKTX2": 0,
+  "atlasesWebP": 16,
+  "fallbackReason": "no compressed texture format on this GPU",
+  "clipFallbacks": [],
+  "testFailure": "nosupport"
+ },
+ "formatLog": [
+  {
+   "t": 586,
+   "level": "warn",
+   "msg": "KTX2 UASTC unavailable (no compressed texture format on this GPU) -> falling back to WebP for all atlases"
+  }
+ ]
+}

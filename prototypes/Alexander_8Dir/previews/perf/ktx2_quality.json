@@ -1,0 +1,1014 @@
+{
+ "summary": {
+  "sd/webp/150": {
+   "ssim_mean": 0.9813,
+   "ssim_min": 0.977,
+   "mad": 2.42,
+   "n": 5
+  },
+  "sd/webp/250": {
+   "ssim_mean": 0.989,
+   "ssim_min": 0.9867,
+   "mad": 1.55,
+   "n": 5
+  },
+  "sd/webp/437": {
+   "ssim_mean": 0.9802,
+   "ssim_min": 0.9774,
+   "mad": 1.73,
+   "n": 5
+  },
+  "sd/uastc/150": {
+   "ssim_mean": 0.9787,
+   "ssim_min": 0.9744,
+   "mad": 2.61,
+   "n": 5
+  },
+  "sd/uastc/250": {
+   "ssim_mean": 0.9874,
+   "ssim_min": 0.9847,
+   "mad": 1.58,
+   "n": 5
+  },
+  "sd/uastc/437": {
+   "ssim_mean": 0.9777,
+   "ssim_min": 0.9745,
+   "mad": 1.73,
+   "n": 5
+  },
+  "sd/etc1s/150": {
+   "ssim_mean": 0.9718,
+   "ssim_min": 0.965,
+   "mad": 3.26,
+   "n": 5
+  },
+  "sd/etc1s/250": {
+   "ssim_mean": 0.982,
+   "ssim_min": 0.978,
+   "mad": 2.18,
+   "n": 5
+  },
+  "sd/etc1s/437": {
+   "ssim_mean": 0.9714,
+   "ssim_min": 0.9664,
+   "mad": 2.34,
+   "n": 5
+  },
+  "hd/webp/150": {
+   "ssim_mean": 0.9795,
+   "ssim_min": 0.9753,
+   "mad": 2.7,
+   "n": 5
+  },
+  "hd/webp/250": {
+   "ssim_mean": 0.9873,
+   "ssim_min": 0.9848,
+   "mad": 1.7,
+   "n": 5
+  },
+  "hd/webp/437": {
+   "ssim_mean": 0.9943,
+   "ssim_min": 0.9935,
+   "mad": 0.78,
+   "n": 5
+  },
+  "hd/uastc/150": {
+   "ssim_mean": 0.9779,
+   "ssim_min": 0.9742,
+   "mad": 2.88,
+   "n": 5
+  },
+  "hd/uastc/250": {
+   "ssim_mean": 0.9857,
+   "ssim_min": 0.9832,
+   "mad": 1.78,
+   "n": 5
+  },
+  "hd/uastc/437": {
+   "ssim_mean": 0.9919,
+   "ssim_min": 0.9909,
+   "mad": 0.86,
+   "n": 5
+  },
+  "hd/etc1s/150": {
+   "ssim_mean": 0.9717,
+   "ssim_min": 0.9657,
+   "mad": 3.47,
+   "n": 5
+  },
+  "hd/etc1s/250": {
+   "ssim_mean": 0.9799,
+   "ssim_min": 0.9755,
+   "mad": 2.37,
+   "n": 5
+  },
+  "hd/etc1s/437": {
+   "ssim_mean": 0.9856,
+   "ssim_min": 0.9834,
+   "mad": 1.59,
+   "n": 5
+  }
+ },
+ "rows": [
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.972,
+   "mad": 3.35,
+   "maxdiff": 57
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.98,
+   "mad": 2.29,
+   "maxdiff": 60
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9851,
+   "mad": 1.59,
+   "maxdiff": 65
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9657,
+   "mad": 4.01,
+   "maxdiff": 97
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9755,
+   "mad": 2.72,
+   "maxdiff": 106
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9834,
+   "mad": 1.78,
+   "maxdiff": 78
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9687,
+   "mad": 3.86,
+   "maxdiff": 66
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9791,
+   "mad": 2.59,
+   "maxdiff": 79
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9852,
+   "mad": 1.75,
+   "maxdiff": 64
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.9764,
+   "mad": 3.18,
+   "maxdiff": 86
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.9823,
+   "mad": 2.21,
+   "maxdiff": 62
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.987,
+   "mad": 1.45,
+   "maxdiff": 74
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9756,
+   "mad": 2.94,
+   "maxdiff": 68
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9825,
+   "mad": 2.03,
+   "maxdiff": 59
+  },
+  {
+   "tier": "hd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9873,
+   "mad": 1.37,
+   "maxdiff": 67
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9814,
+   "mad": 2.51,
+   "maxdiff": 50
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9876,
+   "mad": 1.66,
+   "maxdiff": 57
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9944,
+   "mad": 0.76,
+   "maxdiff": 34
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9753,
+   "mad": 3.11,
+   "maxdiff": 58
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9848,
+   "mad": 1.96,
+   "maxdiff": 54
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9939,
+   "mad": 0.87,
+   "maxdiff": 33
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9785,
+   "mad": 2.75,
+   "maxdiff": 54
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9854,
+   "mad": 1.75,
+   "maxdiff": 55
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9916,
+   "mad": 0.87,
+   "maxdiff": 83
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9742,
+   "mad": 3.3,
+   "maxdiff": 57
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9832,
+   "mad": 2.04,
+   "maxdiff": 65
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9909,
+   "mad": 0.95,
+   "maxdiff": 87
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9756,
+   "mad": 3.16,
+   "maxdiff": 56
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9852,
+   "mad": 1.92,
+   "maxdiff": 54
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9915,
+   "mad": 0.95,
+   "maxdiff": 68
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.9807,
+   "mad": 2.74,
+   "maxdiff": 68
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.9869,
+   "mad": 1.7,
+   "maxdiff": 50
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.9926,
+   "mad": 0.8,
+   "maxdiff": 81
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9806,
+   "mad": 2.45,
+   "maxdiff": 62
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9876,
+   "mad": 1.49,
+   "maxdiff": 57
+  },
+  {
+   "tier": "hd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.993,
+   "mad": 0.73,
+   "maxdiff": 76
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9769,
+   "mad": 3.01,
+   "maxdiff": 63
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9865,
+   "mad": 1.85,
+   "maxdiff": 52
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9935,
+   "mad": 0.89,
+   "maxdiff": 41
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.982,
+   "mad": 2.56,
+   "maxdiff": 80
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.9884,
+   "mad": 1.61,
+   "maxdiff": 50
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.9949,
+   "mad": 0.71,
+   "maxdiff": 35
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9821,
+   "mad": 2.29,
+   "maxdiff": 70
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9891,
+   "mad": 1.43,
+   "maxdiff": 55
+  },
+  {
+   "tier": "hd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9947,
+   "mad": 0.68,
+   "maxdiff": 33
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9715,
+   "mad": 3.08,
+   "maxdiff": 71
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9826,
+   "mad": 2.1,
+   "maxdiff": 59
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9715,
+   "mad": 2.29,
+   "maxdiff": 97
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.965,
+   "mad": 3.8,
+   "maxdiff": 77
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.978,
+   "mad": 2.52,
+   "maxdiff": 74
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9664,
+   "mad": 2.66,
+   "maxdiff": 89
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9683,
+   "mad": 3.65,
+   "maxdiff": 70
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9816,
+   "mad": 2.39,
+   "maxdiff": 62
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9702,
+   "mad": 2.55,
+   "maxdiff": 80
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.9773,
+   "mad": 3.06,
+   "maxdiff": 65
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.9837,
+   "mad": 2.03,
+   "maxdiff": 82
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.9736,
+   "mad": 2.2,
+   "maxdiff": 89
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9767,
+   "mad": 2.72,
+   "maxdiff": 67
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9842,
+   "mad": 1.86,
+   "maxdiff": 66
+  },
+  {
+   "tier": "sd",
+   "fmt": "etc1s",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9751,
+   "mad": 2.01,
+   "maxdiff": 88
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.982,
+   "mad": 2.25,
+   "maxdiff": 65
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9896,
+   "mad": 1.5,
+   "maxdiff": 43
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9803,
+   "mad": 1.71,
+   "maxdiff": 85
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.977,
+   "mad": 2.83,
+   "maxdiff": 70
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9867,
+   "mad": 1.82,
+   "maxdiff": 56
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9774,
+   "mad": 1.95,
+   "maxdiff": 75
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9787,
+   "mad": 2.46,
+   "maxdiff": 55
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9877,
+   "mad": 1.55,
+   "maxdiff": 58
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_back",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9776,
+   "mad": 1.73,
+   "maxdiff": 92
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 150,
+   "ssim": 0.9744,
+   "mad": 3.04,
+   "maxdiff": 69
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 250,
+   "ssim": 0.9847,
+   "mad": 1.84,
+   "maxdiff": 72
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "idle_front",
+   "frame": 0,
+   "size": 437,
+   "ssim": 0.9745,
+   "mad": 1.95,
+   "maxdiff": 105
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9766,
+   "mad": 2.86,
+   "maxdiff": 58
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9873,
+   "mad": 1.69,
+   "maxdiff": 59
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.977,
+   "mad": 1.86,
+   "maxdiff": 101
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.9818,
+   "mad": 2.49,
+   "maxdiff": 57
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.9884,
+   "mad": 1.5,
+   "maxdiff": 70
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.9791,
+   "mad": 1.64,
+   "maxdiff": 73
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.982,
+   "mad": 2.19,
+   "maxdiff": 61
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9887,
+   "mad": 1.34,
+   "maxdiff": 62
+  },
+  {
+   "tier": "sd",
+   "fmt": "uastc",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9801,
+   "mad": 1.48,
+   "maxdiff": 83
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9787,
+   "mad": 2.73,
+   "maxdiff": 61
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9884,
+   "mad": 1.68,
+   "maxdiff": 62
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_front_left",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9784,
+   "mad": 1.9,
+   "maxdiff": 78
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 150,
+   "ssim": 0.984,
+   "mad": 2.29,
+   "maxdiff": 62
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 250,
+   "ssim": 0.99,
+   "mad": 1.45,
+   "maxdiff": 60
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_left",
+   "frame": 12,
+   "size": 437,
+   "ssim": 0.9818,
+   "mad": 1.62,
+   "maxdiff": 67
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 150,
+   "ssim": 0.9848,
+   "mad": 2.0,
+   "maxdiff": 60
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 250,
+   "ssim": 0.9905,
+   "mad": 1.29,
+   "maxdiff": 47
+  },
+  {
+   "tier": "sd",
+   "fmt": "webp",
+   "clip": "walk_right",
+   "frame": 5,
+   "size": 437,
+   "ssim": 0.9829,
+   "mad": 1.46,
+   "maxdiff": 66
+  }
+ ]
+}

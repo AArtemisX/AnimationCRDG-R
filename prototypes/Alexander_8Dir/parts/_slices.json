@@ -1,0 +1,922 @@
+{
+ "front": {
+  "sheet": "parts_sheet_B_cardinal",
+  "panel": [
+   0,
+   0
+  ],
+  "reference_full": {
+   "size": [
+    194,
+    447
+   ],
+   "sheet_bbox": [
+    60,
+    75,
+    254,
+    522
+   ]
+  },
+  "head_base": {
+   "size": [
+    142,
+    124
+   ],
+   "sheet_bbox": [
+    265,
+    97,
+    407,
+    221
+   ]
+  },
+  "hair_front": {
+   "size": [
+    160,
+    131
+   ],
+   "sheet_bbox": [
+    405,
+    77,
+    565,
+    208
+   ]
+  },
+  "hair_back": {
+   "size": [
+    145,
+    147
+   ],
+   "sheet_bbox": [
+    565,
+    79,
+    710,
+    226
+   ]
+  },
+  "torso": {
+   "size": [
+    135,
+    123
+   ],
+   "sheet_bbox": [
+    409,
+    232,
+    544,
+    355
+   ]
+  },
+  "arm_left": {
+   "size": [
+    85,
+    123
+   ],
+   "sheet_bbox": [
+    315,
+    238,
+    400,
+    361
+   ]
+  },
+  "arm_right": {
+   "size": [
+    83,
+    123
+   ],
+   "sheet_bbox": [
+    555,
+    238,
+    638,
+    361
+   ]
+  },
+  "leg_left": {
+   "size": [
+    87,
+    168
+   ],
+   "sheet_bbox": [
+    351,
+    352,
+    438,
+    520
+   ]
+  },
+  "leg_right": {
+   "size": [
+    86,
+    168
+   ],
+   "sheet_bbox": [
+    511,
+    352,
+    597,
+    520
+   ]
+  }
+ },
+ "right": {
+  "sheet": "parts_sheet_B_cardinal",
+  "panel": [
+   1,
+   1
+  ],
+  "reference_full": {
+   "size": [
+    189,
+    457
+   ],
+   "sheet_bbox": [
+    764,
+    568,
+    953,
+    1025
+   ]
+  },
+  "head_base": {
+   "size": [
+    123,
+    124
+   ],
+   "sheet_bbox": [
+    967,
+    597,
+    1090,
+    721
+   ]
+  },
+  "hair_front": {
+   "size": [
+    154,
+    142
+   ],
+   "sheet_bbox": [
+    1100,
+    576,
+    1254,
+    718
+   ]
+  },
+  "hair_back": {
+   "size": [
+    156,
+    155
+   ],
+   "sheet_bbox": [
+    1261,
+    577,
+    1417,
+    732
+   ]
+  },
+  "torso": {
+   "size": [
+    89,
+    123
+   ],
+   "sheet_bbox": [
+    1115,
+    735,
+    1204,
+    858
+   ]
+  },
+  "arm_left": {
+   "size": [
+    80,
+    122
+   ],
+   "sheet_bbox": [
+    1001,
+    741,
+    1081,
+    863
+   ]
+  },
+  "arm_right": {
+   "size": [
+    80,
+    120
+   ],
+   "sheet_bbox": [
+    1237,
+    742,
+    1317,
+    862
+   ]
+  },
+  "leg_left": {
+   "size": [
+    98,
+    167
+   ],
+   "sheet_bbox": [
+    1034,
+    857,
+    1132,
+    1024
+   ]
+  },
+  "leg_right": {
+   "size": [
+    98,
+    167
+   ],
+   "sheet_bbox": [
+    1194,
+    857,
+    1292,
+    1024
+   ]
+  }
+ },
+ "back": {
+  "sheet": "parts_sheet_B_cardinal",
+  "panel": [
+   0,
+   1
+  ],
+  "reference_full": {
+   "size": [
+    194,
+    459
+   ],
+   "sheet_bbox": [
+    56,
+    567,
+    250,
+    1026
+   ]
+  },
+  "head_base": {
+   "size": [
+    139,
+    121
+   ],
+   "sheet_bbox": [
+    265,
+    595,
+    404,
+    716
+   ]
+  },
+  "hair_front": {
+   "size": [
+    160,
+    130
+   ],
+   "sheet_bbox": [
+    403,
+    572,
+    563,
+    702
+   ]
+  },
+  "hair_back": {
+   "size": [
+    148,
+    154
+   ],
+   "sheet_bbox": [
+    562,
+    574,
+    710,
+    728
+   ]
+  },
+  "torso": {
+   "size": [
+    138,
+    123
+   ],
+   "sheet_bbox": [
+    412,
+    734,
+    550,
+    857
+   ]
+  },
+  "arm_left": {
+   "size": [
+    83,
+    122
+   ],
+   "sheet_bbox": [
+    316,
+    740,
+    399,
+    862
+   ]
+  },
+  "arm_right": {
+   "size": [
+    83,
+    122
+   ],
+   "sheet_bbox": [
+    559,
+    740,
+    642,
+    862
+   ]
+  },
+  "leg_left": {
+   "size": [
+    83,
+    169
+   ],
+   "sheet_bbox": [
+    358,
+    857,
+    441,
+    1026
+   ]
+  },
+  "leg_right": {
+   "size": [
+    85,
+    169
+   ],
+   "sheet_bbox": [
+    519,
+    857,
+    604,
+    1026
+   ]
+  }
+ },
+ "left": {
+  "sheet": "parts_sheet_B_cardinal",
+  "panel": [
+   1,
+   0
+  ],
+  "reference_full": {
+   "size": [
+    181,
+    446
+   ],
+   "sheet_bbox": [
+    767,
+    75,
+    948,
+    521
+   ]
+  },
+  "head_base": {
+   "size": [
+    122,
+    123
+   ],
+   "sheet_bbox": [
+    975,
+    97,
+    1097,
+    220
+   ]
+  },
+  "hair_front": {
+   "size": [
+    157,
+    143
+   ],
+   "sheet_bbox": [
+    1104,
+    78,
+    1261,
+    221
+   ]
+  },
+  "hair_back": {
+   "size": [
+    152,
+    155
+   ],
+   "sheet_bbox": [
+    1261,
+    79,
+    1413,
+    234
+   ]
+  },
+  "torso": {
+   "size": [
+    87,
+    122
+   ],
+   "sheet_bbox": [
+    1120,
+    232,
+    1207,
+    354
+   ]
+  },
+  "arm_left": {
+   "size": [
+    78,
+    122
+   ],
+   "sheet_bbox": [
+    1007,
+    239,
+    1085,
+    361
+   ]
+  },
+  "arm_right": {
+   "size": [
+    76,
+    121
+   ],
+   "sheet_bbox": [
+    1239,
+    240,
+    1315,
+    361
+   ]
+  },
+  "leg_left": {
+   "size": [
+    94,
+    168
+   ],
+   "sheet_bbox": [
+    1031,
+    352,
+    1125,
+    520
+   ]
+  },
+  "leg_right": {
+   "size": [
+    92,
+    167
+   ],
+   "sheet_bbox": [
+    1192,
+    352,
+    1284,
+    519
+   ]
+  }
+ },
+ "front_right": {
+  "sheet": "parts_sheet_A_3quarter",
+  "panel": [
+   0,
+   0
+  ],
+  "reference_full": {
+   "size": [
+    202,
+    472
+   ],
+   "sheet_bbox": [
+    65,
+    39,
+    267,
+    511
+   ]
+  },
+  "head_base": {
+   "size": [
+    117,
+    121
+   ],
+   "sheet_bbox": [
+    279,
+    75,
+    396,
+    196
+   ]
+  },
+  "hair_front": {
+   "size": [
+    163,
+    141
+   ],
+   "sheet_bbox": [
+    401,
+    49,
+    564,
+    190
+   ]
+  },
+  "hair_back": {
+   "size": [
+    139,
+    146
+   ],
+   "sheet_bbox": [
+    563,
+    54,
+    702,
+    200
+   ]
+  },
+  "torso": {
+   "size": [
+    144,
+    126
+   ],
+   "sheet_bbox": [
+    400,
+    203,
+    544,
+    329
+   ]
+  },
+  "arm_left": {
+   "size": [
+    77,
+    117
+   ],
+   "sheet_bbox": [
+    307,
+    222,
+    384,
+    339
+   ]
+  },
+  "arm_right": {
+   "size": [
+    76,
+    115
+   ],
+   "sheet_bbox": [
+    557,
+    224,
+    633,
+    339
+   ]
+  },
+  "leg_left": {
+   "size": [
+    95,
+    178
+   ],
+   "sheet_bbox": [
+    349,
+    332,
+    444,
+    510
+   ]
+  },
+  "leg_right": {
+   "size": [
+    100,
+    175
+   ],
+   "sheet_bbox": [
+    492,
+    331,
+    592,
+    506
+   ]
+  }
+ },
+ "back_right": {
+  "sheet": "parts_sheet_A_3quarter",
+  "panel": [
+   1,
+   0
+  ],
+  "reference_full": {
+   "size": [
+    188,
+    466
+   ],
+   "sheet_bbox": [
+    768,
+    42,
+    956,
+    508
+   ]
+  },
+  "head_base": {
+   "size": [
+    116,
+    121
+   ],
+   "sheet_bbox": [
+    981,
+    76,
+    1097,
+    197
+   ]
+  },
+  "hair_front": {
+   "size": [
+    149,
+    131
+   ],
+   "sheet_bbox": [
+    1106,
+    50,
+    1255,
+    181
+   ]
+  },
+  "hair_back": {
+   "size": [
+    148,
+    146
+   ],
+   "sheet_bbox": [
+    1256,
+    56,
+    1404,
+    202
+   ]
+  },
+  "torso": {
+   "size": [
+    141,
+    127
+   ],
+   "sheet_bbox": [
+    1106,
+    201,
+    1247,
+    328
+   ]
+  },
+  "arm_left": {
+   "size": [
+    74,
+    116
+   ],
+   "sheet_bbox": [
+    1013,
+    221,
+    1087,
+    337
+   ]
+  },
+  "arm_right": {
+   "size": [
+    74,
+    116
+   ],
+   "sheet_bbox": [
+    1261,
+    221,
+    1335,
+    337
+   ]
+  },
+  "leg_left": {
+   "size": [
+    104,
+    175
+   ],
+   "sheet_bbox": [
+    1049,
+    333,
+    1153,
+    508
+   ]
+  },
+  "leg_right": {
+   "size": [
+    99,
+    175
+   ],
+   "sheet_bbox": [
+    1198,
+    332,
+    1297,
+    507
+   ]
+  }
+ },
+ "back_left": {
+  "sheet": "parts_sheet_A_3quarter",
+  "panel": [
+   0,
+   1
+  ],
+  "reference_full": {
+   "size": [
+    194,
+    469
+   ],
+   "sheet_bbox": [
+    64,
+    566,
+    258,
+    1035
+   ]
+  },
+  "head_base": {
+   "size": [
+    118,
+    122
+   ],
+   "sheet_bbox": [
+    278,
+    599,
+    396,
+    721
+   ]
+  },
+  "hair_front": {
+   "size": [
+    151,
+    141
+   ],
+   "sheet_bbox": [
+    407,
+    572,
+    558,
+    713
+   ]
+  },
+  "hair_back": {
+   "size": [
+    148,
+    157
+   ],
+   "sheet_bbox": [
+    562,
+    578,
+    710,
+    735
+   ]
+  },
+  "torso": {
+   "size": [
+    144,
+    126
+   ],
+   "sheet_bbox": [
+    400,
+    728,
+    544,
+    854
+   ]
+  },
+  "arm_left": {
+   "size": [
+    77,
+    117
+   ],
+   "sheet_bbox": [
+    301,
+    747,
+    378,
+    864
+   ]
+  },
+  "arm_right": {
+   "size": [
+    75,
+    115
+   ],
+   "sheet_bbox": [
+    556,
+    748,
+    631,
+    863
+   ]
+  },
+  "leg_left": {
+   "size": [
+    110,
+    177
+   ],
+   "sheet_bbox": [
+    336,
+    857,
+    446,
+    1034
+   ]
+  },
+  "leg_right": {
+   "size": [
+    89,
+    178
+   ],
+   "sheet_bbox": [
+    495,
+    856,
+    584,
+    1034
+   ]
+  }
+ },
+ "front_left": {
+  "sheet": "parts_sheet_A_3quarter",
+  "panel": [
+   1,
+   1
+  ],
+  "reference_full": {
+   "size": [
+    193,
+    468
+   ],
+   "sheet_bbox": [
+    760,
+    567,
+    953,
+    1035
+   ]
+  },
+  "head_base": {
+   "size": [
+    118,
+    123
+   ],
+   "sheet_bbox": [
+    979,
+    601,
+    1097,
+    724
+   ]
+  },
+  "hair_front": {
+   "size": [
+    156,
+    137
+   ],
+   "sheet_bbox": [
+    1106,
+    576,
+    1262,
+    713
+   ]
+  },
+  "hair_back": {
+   "size": [
+    139,
+    149
+   ],
+   "sheet_bbox": [
+    1270,
+    580,
+    1409,
+    729
+   ]
+  },
+  "torso": {
+   "size": [
+    144,
+    125
+   ],
+   "sheet_bbox": [
+    1104,
+    731,
+    1248,
+    856
+   ]
+  },
+  "arm_left": {
+   "size": [
+    77,
+    115
+   ],
+   "sheet_bbox": [
+    1009,
+    748,
+    1086,
+    863
+   ]
+  },
+  "arm_right": {
+   "size": [
+    76,
+    115
+   ],
+   "sheet_bbox": [
+    1264,
+    749,
+    1340,
+    864
+   ]
+  },
+  "leg_left": {
+   "size": [
+    104,
+    174
+   ],
+   "sheet_bbox": [
+    1045,
+    858,
+    1149,
+    1032
+   ]
+  },
+  "leg_right": {
+   "size": [
+    94,
+    179
+   ],
+   "sheet_bbox": [
+    1200,
+    857,
+    1294,
+    1036
+   ]
+  }
+ }
+}

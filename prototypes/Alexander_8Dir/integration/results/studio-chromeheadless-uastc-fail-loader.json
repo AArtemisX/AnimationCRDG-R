@@ -1,0 +1,372 @@
+{
+ "format": "uastc",
+ "failTest": "loader",
+ "roster": [
+  {
+   "id": "alexander",
+   "kind": "character",
+   "status": "reference",
+   "qa": "PASS"
+  },
+  {
+   "id": "mamasan",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "milo",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "albert",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "alice",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "dylan",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nancy",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nicolas",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "noah",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "qa_short",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  },
+  {
+   "id": "qa_tint",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  }
+ ],
+ "characters": [
+  {
+   "id": "alexander",
+   "ready": true,
+   "readyMs": 513,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 0,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 0,
+    "webp": 16,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 97
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.2,
+    "max": 19.1,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_short",
+   "ready": true,
+   "readyMs": 361,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.6544914285714287,
+   "expectedCardH": 1.6544914285714285,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 0,
+    "webp": 16,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 88.2
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.2,
+    "max": 17.9,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_tint",
+   "ready": true,
+   "readyMs": 361,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 0,
+    "webp": 16,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 96.9
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.4,
+    "max": 17.6,
+    "calls": 48
+   }
+  }
+ ],
+ "pending": [
+  {
+   "id": "mamasan",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "milo",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "albert",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "alice",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "dylan",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nancy",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nicolas",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "noah",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  }
+ ],
+ "rosterOk": true,
+ "reselectRequests": 16,
+ "reselectReadyMs": 392,
+ "compare": {
+  "ids": [
+   "qa_tint",
+   "alexander",
+   "qa_short"
+  ],
+  "byCharacter": {
+   "qa_tint": {
+    "ready": 6,
+    "ktx2": 0,
+    "webp": 6,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 31.3
+   },
+   "alexander": {
+    "ready": 11,
+    "ktx2": 0,
+    "webp": 11,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 60.8
+   },
+   "qa_short": {
+    "ready": 6,
+    "ktx2": 0,
+    "webp": 6,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 28.5
+   }
+  },
+  "frames": {
+   "fps": 60,
+   "p95": 17.3,
+   "max": 17.6,
+   "calls": 9
+  },
+  "summary": {
+   "loaded": 23,
+   "gpuMB": 120.7,
+   "budgetMB": 128,
+   "decoder": "bitmap",
+   "format": "webp",
+   "ktx2Targets": null,
+   "requests": 221,
+   "downloadedBytes": 70848166,
+   "evicted": 197,
+   "uploads": 130,
+   "uploadMsMax": 3,
+   "uploadMsMean": 1,
+   "urgentUploads": 73,
+   "overBudgetFrames": 118,
+   "decodeMsMax": 58,
+   "formatStatus": {
+    "requested": "uastc",
+    "active": "webp",
+    "ktx2State": "failed",
+    "gpuFormat": "RGBA8 (WebP)",
+    "atlasesKTX2": 0,
+    "atlasesWebP": 23,
+    "fallbackReason": "loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js",
+    "clipFallbacks": [],
+    "testFailure": "loader",
+    "byCharacter": {
+     "qa_tint": {
+      "ready": 6,
+      "ktx2": 0,
+      "webp": 6,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 31.3
+     },
+     "alexander": {
+      "ready": 11,
+      "ktx2": 0,
+      "webp": 11,
+      "loading": 1,
+      "failed": 0,
+      "gpuMB": 60.8
+     },
+     "qa_short": {
+      "ready": 6,
+      "ktx2": 0,
+      "webp": 6,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 28.5
+     }
+    }
+   }
+  },
+  "instances": [
+   {
+    "id": "alexander",
+    "clip": "walk_back_right",
+    "ready": true,
+    "fmt": "webp"
+   },
+   {
+    "id": "qa_tint",
+    "clip": "walk_back_left",
+    "ready": true,
+    "fmt": "webp"
+   },
+   {
+    "id": "qa_short",
+    "clip": "walk_back",
+    "ready": true,
+    "fmt": "webp"
+   }
+  ]
+ },
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "webp",
+  "ktx2State": "failed",
+  "gpuFormat": "RGBA8 (WebP)",
+  "atlasesKTX2": 0,
+  "atlasesWebP": 23,
+  "fallbackReason": "loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js",
+  "clipFallbacks": [],
+  "testFailure": "loader",
+  "byCharacter": {
+   "qa_tint": {
+    "ready": 6,
+    "ktx2": 0,
+    "webp": 6,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 31.3
+   },
+   "alexander": {
+    "ready": 11,
+    "ktx2": 0,
+    "webp": 11,
+    "loading": 1,
+    "failed": 0,
+    "gpuMB": 60.8
+   },
+   "qa_short": {
+    "ready": 6,
+    "ktx2": 0,
+    "webp": 6,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 28.5
+   }
+  }
+ },
+ "log": [
+  {
+   "t": 541,
+   "level": "warn",
+   "msg": "KTX2 UASTC unavailable (loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js) -> falling back to WebP for all atlases"
+  }
+ ],
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+}

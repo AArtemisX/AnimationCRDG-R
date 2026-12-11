@@ -1,0 +1,103 @@
+{
+ "ctl": "v2",
+ "crowd": 9,
+ "tierParam": "sd",
+ "preload": "neighbors",
+ "readyAtMs": 1696,
+ "tier": "sd",
+ "figurePxOnScreen": null,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 177,
+  "fps": 59,
+  "p50": 17,
+  "p95": 22,
+  "p99": 40,
+  "max": 51,
+  "over33": 3,
+  "over50": 1,
+  "drawCalls": 65,
+  "triangles": 26159
+ },
+ "walk": {
+  "frames": 612,
+  "fps": 60,
+  "p50": 17,
+  "p95": 20,
+  "p99": 26,
+  "max": 45,
+  "over33": 2,
+  "over50": 0,
+  "drawCalls": 64,
+  "triangles": 26143
+ },
+ "switches": {
+  "samples": 612,
+  "walkSamples": 582,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left",
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 0,
+  "maxGapMs": 44,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 0,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.8704,
+   0.7424,
+   0.8448,
+   0.768,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 97,
+  "budgetMB": 128,
+  "decoder": "bitmap",
+  "requests": 16,
+  "downloadedBytes": 5719234,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 22,
+  "uploadMsMean": 12.5,
+  "urgentUploads": 11,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 126
+ },
+ "textures": 22,
+ "geometries": 51,
+ "heapMB": null,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+ "viewport": [
+  1367,
+  671,
+  2
+ ],
+ "renderer": "Apple GPU",
+ "done": true
+}

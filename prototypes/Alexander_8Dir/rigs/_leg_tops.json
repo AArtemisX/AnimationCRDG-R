@@ -1,0 +1,102 @@
+{
+ "front": {
+  "skipped": "front/back were already clean (rounded leg tops hidden under the shirt); the re-cut hips added a faded block at the side"
+ },
+ "front_right": {
+  "hem": 230,
+  "crotch_apex": 275,
+  "hips_rows": [
+   211,
+   288
+  ],
+  "hips_px": [
+   91,
+   78
+  ],
+  "hand_cover_filled_px": 695,
+  "hips_before": {
+   "x": 85.36,
+   "y": 228.615,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 0.92
+  }
+ },
+ "right": {
+  "skipped": "side view: the hand covers the trousers in the figure, the re-cut hips poked out behind it; original sheet pieces kept"
+ },
+ "back_right": {
+  "hem": 225,
+  "crotch_apex": 270,
+  "hips_rows": [
+   231,
+   292
+  ],
+  "hips_px": [
+   82,
+   62
+  ],
+  "hand_cover_filled_px": 35,
+  "hips_before": {
+   "x": 75.83,
+   "y": 230.43,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 0.86
+  }
+ },
+ "back": {
+  "skipped": "front/back were already clean (rounded leg tops hidden under the shirt); the re-cut hips added a faded block at the side"
+ },
+ "back_left": {
+  "hem": 228,
+  "crotch_apex": 273,
+  "hips_rows": [
+   231,
+   289
+  ],
+  "hips_px": [
+   83,
+   59
+  ],
+  "hand_cover_filled_px": 62,
+  "hips_before": {
+   "x": 65.13,
+   "y": 230.615,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 0.9
+  }
+ },
+ "left": {
+  "skipped": "side view: the hand covers the trousers in the figure, the re-cut hips poked out behind it; original sheet pieces kept"
+ },
+ "front_left": {
+  "hem": 228,
+  "crotch_apex": 273,
+  "hips_rows": [
+   213,
+   290
+  ],
+  "hips_px": [
+   88,
+   78
+  ],
+  "hand_cover_filled_px": 98,
+  "hips_before": {
+   "x": 66.59,
+   "y": 230.615,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "s": 0.96
+  }
+ }
+}

@@ -1,0 +1,696 @@
+{
+ "format": "uastc",
+ "failTest": "file",
+ "roster": [
+  {
+   "id": "alexander",
+   "kind": "character",
+   "status": "reference",
+   "qa": "PASS"
+  },
+  {
+   "id": "mamasan",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "milo",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "albert",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "alice",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "dylan",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nancy",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "nicolas",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "noah",
+   "kind": "character",
+   "status": "pending",
+   "qa": "PENDING"
+  },
+  {
+   "id": "qa_short",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  },
+  {
+   "id": "qa_tint",
+   "kind": "fixture",
+   "status": "fixture",
+   "qa": "PASS"
+  }
+ ],
+ "characters": [
+  {
+   "id": "alexander",
+   "ready": true,
+   "readyMs": 691,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc",
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 0,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.5,
+    "max": 22.4,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_short",
+   "ready": true,
+   "readyMs": 361,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.6544914285714287,
+   "expectedCardH": 1.6544914285714285,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 0,
+    "webp": 16,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 88.2
+   },
+   "frames": {
+    "fps": 60,
+    "p95": 17.5,
+    "max": 19.9,
+    "calls": 48
+   }
+  },
+  {
+   "id": "qa_tint",
+   "ready": true,
+   "readyMs": 361,
+   "cellsOk": 16,
+   "cells": 16,
+   "formats": [
+    "uastc",
+    "webp"
+   ],
+   "tier": "sd",
+   "requests": 16,
+   "cardH": 1.8432000000000002,
+   "expectedCardH": 1.8432,
+   "cardHOk": true,
+   "byCharacter": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   },
+   "frames": {
+    "fps": 59.9,
+    "p95": 17.5,
+    "max": 18.2,
+    "calls": 48
+   }
+  }
+ ],
+ "pending": [
+  {
+   "id": "mamasan",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "milo",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "albert",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "alice",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "dylan",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nancy",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "nicolas",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  },
+  {
+   "id": "noah",
+   "pendingView": true,
+   "atlasRequests": 0,
+   "networkUnderFolder": 0
+  }
+ ],
+ "rosterOk": true,
+ "reselectRequests": 16,
+ "reselectReadyMs": 361,
+ "compare": {
+  "ids": [
+   "qa_short",
+   "qa_tint",
+   "alexander"
+  ],
+  "byCharacter": {
+   "qa_short": {
+    "ready": 7,
+    "ktx2": 0,
+    "webp": 7,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 31.8
+   },
+   "qa_tint": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   },
+   "alexander": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   }
+  },
+  "frames": {
+   "fps": 60,
+   "p95": 17.5,
+   "max": 17.8,
+   "calls": 9
+  },
+  "summary": {
+   "loaded": 39,
+   "gpuMB": 125.3,
+   "budgetMB": 128,
+   "decoder": "ktx2",
+   "format": "uastc",
+   "ktx2Targets": [
+    "astcSupported",
+    "astcHDRSupported",
+    "etc1Supported",
+    "etc2Supported",
+    "dxtSupported",
+    "bptcSupported",
+    "pvrtcSupported"
+   ],
+   "requests": 72,
+   "downloadedBytes": 27662442,
+   "evicted": 33,
+   "uploads": 72,
+   "uploadMsMax": 3.3,
+   "uploadMsMean": 0.8,
+   "urgentUploads": 67,
+   "overBudgetFrames": 91,
+   "decodeMsMax": 190,
+   "formatStatus": {
+    "requested": "uastc",
+    "active": "mixed",
+    "ktx2State": "ready",
+    "gpuFormat": "ASTC 4x4",
+    "atlasesKTX2": 16,
+    "atlasesWebP": 23,
+    "fallbackReason": null,
+    "clipFallbacks": [
+     {
+      "clip": "walk_front",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_right.missing.ktx2\" responded with 404: Not Fo"
+     },
+     {
+      "clip": "walk_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_right.missing.ktx2\" responded with 404: Not Fou"
+     },
+     {
+      "clip": "walk_back",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_left.missing.ktx2\" responded with 404: Not Foun"
+     },
+     {
+      "clip": "walk_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_left.missing.ktx2\" responded with 404: Not Fou"
+     },
+     {
+      "clip": "walk_front",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_right",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_back_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found"
+     },
+     {
+      "clip": "walk_front_left",
+      "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found"
+     }
+    ],
+    "testFailure": "file",
+    "byCharacter": {
+     "qa_short": {
+      "ready": 7,
+      "ktx2": 0,
+      "webp": 7,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 31.8
+     },
+     "qa_tint": {
+      "ready": 16,
+      "ktx2": 8,
+      "webp": 8,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 46.9
+     },
+     "alexander": {
+      "ready": 16,
+      "ktx2": 8,
+      "webp": 8,
+      "loading": 0,
+      "failed": 0,
+      "gpuMB": 46.9
+     }
+    }
+   }
+  },
+  "instances": [
+   {
+    "id": "alexander",
+    "clip": "walk_back_right",
+    "ready": true,
+    "fmt": "webp"
+   },
+   {
+    "id": "qa_short",
+    "clip": "walk_back",
+    "ready": true,
+    "fmt": "webp"
+   },
+   {
+    "id": "qa_tint",
+    "clip": "walk_back_left",
+    "ready": true,
+    "fmt": "webp"
+   }
+  ]
+ },
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "mixed",
+  "ktx2State": "ready",
+  "gpuFormat": "ASTC 4x4",
+  "atlasesKTX2": 16,
+  "atlasesWebP": 23,
+  "fallbackReason": null,
+  "clipFallbacks": [
+   {
+    "clip": "walk_front",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_right.missing.ktx2\" responded with 404: Not Fo"
+   },
+   {
+    "clip": "walk_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_right.missing.ktx2\" responded with 404: Not Fou"
+   },
+   {
+    "clip": "walk_back",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_left.missing.ktx2\" responded with 404: Not Foun"
+   },
+   {
+    "clip": "walk_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_left.missing.ktx2\" responded with 404: Not Fou"
+   },
+   {
+    "clip": "walk_front",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_right",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_back_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found"
+   },
+   {
+    "clip": "walk_front_left",
+    "reason": "fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found"
+   }
+  ],
+  "testFailure": "file",
+  "byCharacter": {
+   "qa_short": {
+    "ready": 7,
+    "ktx2": 0,
+    "webp": 7,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 31.8
+   },
+   "qa_tint": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   },
+   "alexander": {
+    "ready": 16,
+    "ktx2": 8,
+    "webp": 8,
+    "loading": 0,
+    "failed": 0,
+    "gpuMB": 46.9
+   }
+  }
+ },
+ "log": [
+  {
+   "t": 521,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 567,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 699,
+   "level": "info",
+   "msg": "atlas format: KTX2 UASTC -> ASTC 4x4 on the GPU (transcoder ok)"
+  },
+  {
+   "t": 701,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 746,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 770,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 795,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 818,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 846,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 4740,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 4767,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_right (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_right.missing.ktx2\" responded with 404: Not Fo) -> WebP for this atlas"
+  },
+  {
+   "t": 4795,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_right (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 4810,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_right (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_right.missing.ktx2\" responded with 404: Not Fou) -> WebP for this atlas"
+  },
+  {
+   "t": 4825,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 4839,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_left (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_back_left.missing.ktx2\" responded with 404: Not Foun) -> WebP for this atlas"
+  },
+  {
+   "t": 4854,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_left (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 4870,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_left (fetch for \"http://127.0.0.1:4192/prototypes/sprite-characters/_qa_fixtures/qa_tint/atlas_v2/sd/qa_tint_walk_front_left.missing.ktx2\" responded with 404: Not Fou) -> WebP for this atlas"
+  },
+  {
+   "t": 6607,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6651,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6671,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6689,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_right (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_right.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6709,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6724,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_back_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_back_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6738,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  },
+  {
+   "t": 6752,
+   "level": "warn",
+   "msg": "KTX2 failed for walk_front_left (fetch for \"http://127.0.0.1:4192/prototypes/Alexander_8Dir/atlas_v2/sd/alexander_walk_front_left.missing.ktx2\" responded with 404: Not Found) -> WebP for this atlas"
+  }
+ ],
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+}

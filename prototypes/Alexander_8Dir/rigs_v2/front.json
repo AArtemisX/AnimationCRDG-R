@@ -1,0 +1,152 @@
+{
+ "direction": "front",
+ "parts_dir": "validated_parts",
+ "parts": {
+  "torso": {
+   "image": "torso.png",
+   "s": 1.0,
+   "x": 80.0,
+   "y": 239.0,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    1.0
+   ],
+   "z": 3,
+   "parent": null
+  },
+  "arm_near": {
+   "image": "arm_near.png",
+   "s": 0.92,
+   "x": 120.523,
+   "y": 169.086,
+   "r": -6.0,
+   "pv": [
+    0.2979,
+    0.06
+   ],
+   "z": 0.5,
+   "parent": "torso",
+   "match": 469.3
+  },
+  "leg_a": {
+   "image": "leg_a.png",
+   "s": 0.91,
+   "x": 67.449,
+   "y": 227.43,
+   "r": 3.0,
+   "pv": [
+    0.6786,
+    0.06
+   ],
+   "z": 1,
+   "parent": null,
+   "match": 110.1
+  },
+  "leg_b": {
+   "image": "leg_b.png",
+   "s": 0.9,
+   "x": 103.35,
+   "y": 226.972,
+   "r": 0.0,
+   "pv": [
+    0.3396,
+    0.06
+   ],
+   "z": 1.1,
+   "parent": null,
+   "match": 100.4
+  },
+  "hips": {
+   "image": "hips.png",
+   "s": 0.92,
+   "x": 66.5,
+   "y": 239.935,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.15
+   ],
+   "z": 0.95,
+   "parent": "torso",
+   "match": 202.9
+  },
+  "neck": {
+   "image": "neck.png",
+   "s": 0.91,
+   "x": 99.5,
+   "y": 100.5,
+   "r": 0.0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 2.9,
+   "parent": "torso",
+   "match": 89.7
+  },
+  "arm_far": {
+   "image": "arm_far.png",
+   "s": 0.94,
+   "x": 36.662,
+   "y": 168.249,
+   "r": 6.0,
+   "pv": [
+    0.663,
+    0.06
+   ],
+   "z": 0.6,
+   "parent": "torso",
+   "match": 362.0
+  },
+  "hair_back": {
+   "image": "hair_back.png",
+   "s": 0.93,
+   "x": 93.0,
+   "y": 73.5,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 0.2,
+   "parent": "head_base"
+  },
+  "head_base": {
+   "image": "head_base.png",
+   "s": 1.07,
+   "x": 80.5,
+   "y": 133.616,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.95
+   ],
+   "z": 4,
+   "parent": "torso"
+  },
+  "hair_front": {
+   "image": "hair_front.png",
+   "s": 1.1,
+   "x": 78.0,
+   "y": 56.5,
+   "r": 0,
+   "pv": [
+    0.5,
+    0.5
+   ],
+   "z": 4.2,
+   "parent": "head_base"
+  }
+ },
+ "norm": {
+  "ref_size": [
+   158,
+   373
+  ]
+ },
+ "fit": {
+  "initial_error": 4.627,
+  "final_error": 4.316
+ }
+}

@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ozxmlscene>
+<ozml version="5.15">
+
+<displayversion>6.4</displayversion>
+
+<factory id="1" uuid="46c844a813d311d8a438000a95af9f7e">
+	<description>Channel</description>
+	<manufacturer>Apple</manufacturer>
+	<version>1</version>
+</factory>
+
+<factory id="2" uuid="65cb4dc9d4504fa281921f5f751fba06">
+	<description>Widget</description>
+	<manufacturer>Apple</manufacturer>
+	<version>1</version>
+</factory>
+
+<factory id="3" uuid="66fc0d6af6a911d6a7a7000393670732">
+	<description>Image</description>
+	<manufacturer>Apple</manufacturer>
+	<version>1</version>
+</factory>
+
+<factory id="4" uuid="7d468273c013498e9806a0d7bc32fddf">
+	<description>Project</description>
+	<manufacturer>Apple</manufacturer>
+	<version>1</version>
+</factory>
+
+<build></build>
+
+<description></description>
+
+<canvas>
+	<layout>1</layout>
+	<activeView>0</activeView>
+</canvas>
+
+<viewer subview="0">
+	<resolutionMode>0</resolutionMode>
+	<dynamicResolution>1</dynamicResolution>
+	<viewmode>0</viewmode>
+	<overlayOptions>125452</overlayOptions>
+	<oscOptions>30</oscOptions>
+	<compensateAspectRatio>1</compensateAspectRatio>
+	<renderFields>0</renderFields>
+	<showMotionBlur>0</showMotionBlur>
+	<showFrameBlending>1</showFrameBlending>
+	<showLighting>1</showLighting>
+	<showShadows>1</showShadows>
+	<showReflection>1</showReflection>
+	<showDepthOfField>0</showDepthOfField>
+	<renderFullView>0</renderFullView>
+	<renderQuality>2</renderQuality>
+	<textRenderQuality>2</textRenderQuality>
+	<showHighQualityResampling>0</showHighQualityResampling>
+	<showShapeAntialiasing>1</showShapeAntialiasing>
+	<show3DIntersectionAntialiasing>0</show3DIntersectionAntialiasing>
+	<cameraType>0</cameraType>
+	<cameraName>Active Camera</cameraName>
+	<mirrorHMD>0</mirrorHMD>
+	<panZoom camera="0" zoom="0.63148146867752075" panX="161" panY="5" mode="2" centered="1"/>
+</viewer>
+
+<projectPanel>
+	<layersPreviewColumn>1</layersPreviewColumn>
+	<layersOpacityColumn>0</layersOpacityColumn>
+	<layersBlendColumn>0</layersBlendColumn>
+	<displayMasks>1</displayMasks>
+	<displayBehaviors>1</displayBehaviors>
+	<displayEffects>1</displayEffects>
+	<layersVerticalZoom>1.7999999523162842</layersVerticalZoom>
+	<mediaPreviewColumn>1</mediaPreviewColumn>
+	<mediaTypeColumn>1</mediaTypeColumn>
+	<mediaDurationColumn>1</mediaDurationColumn>
+	<mediaInUseColumn>1</mediaInUseColumn>
+	<mediaFrameSizeColumn>1</mediaFrameSizeColumn>
+	<mediaCompressorColumn>1</mediaCompressorColumn>
+	<mediaDepthColumn>1</mediaDepthColumn>
+	<mediaFrameRateColumn>1</mediaFrameRateColumn>
+	<mediaDataRateColumn>1</mediaDataRateColumn>
+	<mediaAudioRateColumn>1</mediaAudioRateColumn>
+	<mediaAudioFormatColumn>1</mediaAudioFormatColumn>
+	<mediaFileSizeColumn>1</mediaFileSizeColumn>
+	<mediaFileCreatedColumn>1</mediaFileCreatedColumn>
+	<mediaDileModifiedColumn>1</mediaDileModifiedColumn>
+	<mediaVerticalZoom>1.7999999523162842</mediaVerticalZoom>
+</projectPanel>
+
+<timeline>
+	<displayVideo>1</displayVideo>
+	<displayAudio>0</displayAudio>
+	<displayKeyframes>0</displayKeyframes>
+	<displayMasks>1</displayMasks>
+	<displayBehaviors>1</displayBehaviors>
+	<displayEffects>1</displayEffects>
+	<videoVerticalZoom>1.5555555555555556</videoVerticalZoom>
+	<audioVerticalZoom>1.5555555555555556</audioVerticalZoom>
+	<displayRange in="-284772058 1468750000 3 0" out="3196887359 1000000000 3 0"/>
+</timeline>
+
+<curveeditor>
+	<autozoom>0</autozoom>
+	<snapping>0</snapping>
+	<displayAudioWaveform>0</displayAudioWaveform>
+	<lockKeyframesInTime>0</lockKeyframesInTime>
+	<displayRange in="-284772058 1468750000 3 0" out="3196887359 1000000000 3 0"/>
+	<currentviewvolume originx="-0.19388735863829787" originy="-62.5" width="3.3907747179999999" height="125"/>
+	<snapshotChannels>0</snapshotChannels>
+</curveeditor>
+
+<inspector>
+	<collapseState id="./1/100" state="1"/>
+	<collapseState id="./1/200" state="1"/>
+	<collapseState id="./1/324" state="0"/>
+	<collapseState id="./1/344" state="1"/>
+</inspector>
+
+<scene>
+	<sceneSettings>
+		<width>1024</width>
+		<height>1024</height>
+		<duration>48</duration>
+		<shouldOverrideFCDuration>0</shouldOverrideFCDuration>
+		<frameRate>24</frameRate>
+		<NTSC>0</NTSC>
+		<pixelAspectRatio>1</pixelAspectRatio>
+		<workingGamut>0</workingGamut>
+		<viewGamut>-1</viewGamut>
+		<optimizeForDisplay>0</optimizeForDisplay>
+		<backgroundColor red="0" green="0" blue="0" alpha="0"/>
+		<audioChannels>2</audioChannels>
+		<audioBitsPerSample>32</audioBitsPerSample>
+		<fieldRenderingMode>0</fieldRenderingMode>
+		<motionBlurSamples>8</motionBlurSamples>
+		<motionBlurDuration>1</motionBlurDuration>
+		<sharpScaling>0</sharpScaling>
+		<startTimecode>0</startTimecode>
+		<backgroundMode>1</backgroundMode>
+		<reflectionRecursionLimit>2</reflectionRecursionLimit>
+		<glyphOSCMode>0</glyphOSCMode>
+		<animateFlag>0</animateFlag>
+		<parameterColorSpaceID>3</parameterColorSpaceID>
+		<savePreviewMovie>0</savePreviewMovie>
+		<Object3DEnvironments>100</Object3DEnvironments>
+		<DRTSupport>0</DRTSupport>
+		<onHDRDisplay>0</onHDRDisplay>
+	</sceneSettings>
+	<publishSettings>
+		<version>2</version>
+	</publishSettings>
+	<currentFrame>0 1 1 0</currentFrame>
+	<activeLayer>20034</activeLayer>
+	<timeRange offset="0 1 1 0" duration="240000 120000 1 0"/>
+	<playRange offset="0 1 1 0" duration="240000 120000 1 0"/>
+	<flags>1</flags>
+	<audioTracks>0</audioTracks>
+	<timemarkerset/>
+	<guideset/>
+	<curvesets selected="1"/>
+	<scenenode name="Project" id="10000" factoryID="4" version="5">
+		<scenenode name="Widget" id="10002" factoryID="2" version="5">
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>16</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Options" id="103" flags="8589938688"/>
+				<parameter name="Hidden" id="102" flags="8589934608" default="0" value="1"/>
+				<parameter name="Snapshots" id="101" flags="8589938706"/>
+				<parameter name="Widget" id="100" flags="8589934608" default="1" value="1"/>
+			</parameter>
+		</scenenode>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>16</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</scenenode>
+	<layer name="Alexander_idle_front" id="20034">
+		
+		<scenenode name="hair_front" id="20003" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="-4.632472"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-4.632472</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-3.627031</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-2.595317</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-1.555091</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-0.524297</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>0.479260</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>1.438224</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>2.336005</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>3.157071</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>3.887227</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>4.513871</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>5.026213</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>5.415466</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>5.675000</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>5.800446</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>5.789772</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>5.643306</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>5.363719</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>4.955973</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>4.427217</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>3.786657</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>3.045388</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>2.216196</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>1.313330</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.352258</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.650600</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-1.678153</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-2.712921</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-3.737335</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-4.734021</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-5.686095</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-6.577434</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>-7.392945</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>-8.118814</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>-8.742728</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>-9.254086</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>-9.644166</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>-9.906282</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>-10.035890</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>-10.030673</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>-9.890588</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>-9.617871</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>-9.217016</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>-8.694701</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>-8.059695</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-7.322714</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-6.496252</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-5.594371</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="296.893135"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>296.893135</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>297.362341</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>297.833200</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>298.297432</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>298.746970</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>299.174110</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>299.571642</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>299.932968</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>300.252195</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>300.524227</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>300.744817</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>300.910615</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>301.019200</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>301.069088</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>301.059735</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>300.991523</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>300.865742</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>300.684556</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>300.450967</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>300.168770</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>299.842503</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>299.477386</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>299.079261</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>298.654514</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>298.210001</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>297.752952</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>297.290878</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>296.831462</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>296.382440</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>295.951483</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>295.546060</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>295.173309</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>294.839898</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>294.551893</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>294.314629</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>294.132590</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>294.009306</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>293.947263</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>293.947832</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>294.011230</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>294.136494</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>294.321497</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>294.562976</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>294.856598</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>295.197047</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>295.578136</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>295.992936</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>296.433923</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="0.029779"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.029779</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.027351</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.024456</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.021141</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.017466</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>0.013491</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>0.009285</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>0.004921</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>0.000472</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.003984</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.008373</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.012618</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.016648</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.020392</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.023788</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.026776</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.029307</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.031336</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.032829</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.033760</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.034113</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-0.033883</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-0.033073</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-0.031697</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-0.029779</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.027351</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-0.024456</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-0.021141</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-0.017466</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-0.013491</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-0.009285</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-0.004921</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>-0.000472</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.003984</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.008373</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.012618</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.016648</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.020392</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.023788</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.026776</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.029307</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.031336</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.032829</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.033760</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.034113</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.033883</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.033073</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.031697</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.516111"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.516111"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="0.0000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20001" value="20001"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="119"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="103"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="eyes_closed" id="20006" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="3.855548"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>3.855548</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>4.302726</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>4.738152</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>5.154261</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>5.543785</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>5.899895</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>6.216322</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>6.487480</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>6.708574</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>6.875689</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>6.985868</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>7.037170</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>7.028707</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>6.960658</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>6.834265</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>6.651808</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>6.416554</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>6.132697</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>5.805270</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>5.440046</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>5.043434</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>4.622352</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>4.184102</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>3.736238</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>3.286434</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>2.842351</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>2.411506</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>2.001155</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>1.618171</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>1.268940</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.959259</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.694255</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.478306</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.314975</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.206960</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.156056</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.163123</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.228078</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.349889</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.526589</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.755302</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>1.032281</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>1.352962</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>1.712031</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>2.103498</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>2.520797</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>2.956882</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>3.404348</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="120.595182"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>120.595182</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>121.038395</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>121.483448</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>121.922832</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>122.349143</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>122.755201</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>123.134162</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>123.479631</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>123.785763</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>124.047362</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>124.259962</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>124.419905</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>124.524406</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>124.571604</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>124.560596</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>124.491462</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>124.365269</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>124.184065</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>123.950844</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>123.669510</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>123.344811</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>122.982265</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>122.588065</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>122.168979</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>121.732225</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>121.285351</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>120.836098</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>120.392259</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>119.961542</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>119.551429</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>119.169038</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>118.820999</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>118.513331</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>118.251337</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>118.039509</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>117.881451</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>117.779820</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>117.736283</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>117.751492</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>117.825081</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>117.955679</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>118.140939</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>118.377590</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>118.661494</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>118.987727</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>119.350669</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>119.744097</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>120.161299</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="0.015742"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.015742</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.012576</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.009194</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.005655</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.002020</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.001650</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.005292</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.008844</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.012244</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.015434</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.018361</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.020973</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.023227</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.025083</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.026509</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.027483</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.027986</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.028010</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.027555</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.026628</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.025246</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-0.023432</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-0.021217</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-0.018639</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-0.015742</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.012576</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-0.009194</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-0.005655</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-0.002020</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.001650</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.005292</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.008844</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.012244</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.015434</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.018361</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.020973</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.023227</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.025083</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.026509</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.027483</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.027986</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.028010</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.027555</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.026628</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.025246</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.023432</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.021217</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.018639</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.447569"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.447569"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-38.7000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608"><curve type="1" default="1" value="0.000000"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.600000</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>1.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>1.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.600000</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.000000</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.000000</value></keypoint></curve></parameter>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20004" value="20004"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="102"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="86"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="head_base" id="20009" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="3.855548"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>3.855548</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>4.302726</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>4.738152</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>5.154261</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>5.543785</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>5.899895</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>6.216322</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>6.487480</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>6.708574</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>6.875689</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>6.985868</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>7.037170</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>7.028707</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>6.960658</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>6.834265</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>6.651808</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>6.416554</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>6.132697</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>5.805270</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>5.440046</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>5.043434</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>4.622352</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>4.184102</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>3.736238</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>3.286434</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>2.842351</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>2.411506</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>2.001155</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>1.618171</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>1.268940</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.959259</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.694255</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.478306</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.314975</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.206960</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.156056</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.163123</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.228078</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.349889</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.526589</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.755302</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>1.032281</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>1.352962</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>1.712031</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>2.103498</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>2.520797</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>2.956882</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>3.404348</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="120.595182"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>120.595182</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>121.038395</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>121.483448</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>121.922832</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>122.349143</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>122.755201</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>123.134162</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>123.479631</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>123.785763</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>124.047362</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>124.259962</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>124.419905</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>124.524406</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>124.571604</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>124.560596</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>124.491462</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>124.365269</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>124.184065</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>123.950844</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>123.669510</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>123.344811</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>122.982265</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>122.588065</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>122.168979</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>121.732225</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>121.285351</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>120.836098</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>120.392259</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>119.961542</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>119.551429</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>119.169038</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>118.820999</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>118.513331</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>118.251337</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>118.039509</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>117.881451</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>117.779820</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>117.736283</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>117.751492</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>117.825081</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>117.955679</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>118.140939</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>118.377590</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>118.661494</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>118.987727</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>119.350669</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>119.744097</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>120.161299</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="0.015742"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.015742</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.012576</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.009194</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.005655</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.002020</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.001650</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.005292</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.008844</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.012244</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.015434</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.018361</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.020973</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.023227</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.025083</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.026509</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.027483</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.027986</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.028010</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.027555</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.026628</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.025246</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-0.023432</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-0.021217</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-0.018639</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-0.015742</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.012576</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-0.009194</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-0.005655</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-0.002020</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.001650</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.005292</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.008844</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.012244</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.015434</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.018361</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.020973</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.023227</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.025083</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.026509</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.027483</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.027986</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.028010</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.027555</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.026628</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.025246</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.023432</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.021217</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.018639</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.447569"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.447569"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-38.7000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20007" value="20007"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="102"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="86"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="torso" id="20012" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="2.430556"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-134.458333"/>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="-0.003398"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>0.002320</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-0.002320</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="1" value="2.430556"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>2.430556</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>2.429604</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>2.428668</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>2.427765</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>2.426910</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>2.426117</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>2.425400</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>2.424771</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>2.424241</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>2.423819</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>2.423512</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>2.423326</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>2.423264</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>2.423326</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>2.423512</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>2.423819</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>2.424241</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>2.424771</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>2.425400</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>2.426117</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>2.426910</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>2.427765</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>2.428668</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>2.429604</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>2.430556</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>2.431507</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>2.432443</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>2.433346</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>2.434201</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>2.434994</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>2.435712</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>2.436340</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>2.436870</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>2.437292</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>2.437599</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>2.437785</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>2.437847</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>2.437785</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>2.437599</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>2.437292</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>2.436870</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>2.436340</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>2.435712</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>2.434994</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>2.434201</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>2.433346</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>2.432443</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>2.431507</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="1" value="2.430556"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>2.430556</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>2.433728</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>2.436846</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>2.439857</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>2.442708</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>2.445352</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>2.447742</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>2.449838</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>2.451605</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>2.453011</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>2.454033</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>2.454653</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>2.454861</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>2.454653</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>2.454033</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>2.453011</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>2.451605</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>2.449838</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>2.447742</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>2.445352</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>2.442708</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>2.439857</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>2.436846</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>2.433728</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>2.430556</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>2.427383</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>2.424265</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>2.421254</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>2.418403</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>2.415759</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>2.413369</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>2.411273</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>2.409506</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>2.408100</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>2.407078</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>2.406458</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>2.406250</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>2.406458</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>2.407078</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>2.408100</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>2.409506</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>2.411273</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>2.413369</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>2.415759</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>2.418403</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>2.421254</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>2.424265</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>2.427383</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-53.5000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20010" value="20010"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="118"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="107"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="neck" id="20015" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="50.970095"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>50.970095</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>51.296673</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>51.598878</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>51.871410</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>52.109450</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>52.308747</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>52.465706</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>52.577464</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>52.641946</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>52.657917</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>52.625008</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>52.543732</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>52.415475</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>52.242475</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>52.027783</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>51.775200</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>51.489204</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>51.174867</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>50.837752</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>50.483806</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>50.119247</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>49.750446</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>49.383810</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>49.025663</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>48.682136</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>48.359063</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>48.061882</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>47.795550</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>47.564466</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>47.372406</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>47.222469</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>47.117044</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>47.057770</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>47.045531</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>47.080438</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>47.161845</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>47.288356</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>47.457850</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>47.667518</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>47.913901</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>48.192941</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>48.500042</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>48.830134</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>49.177748</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>49.537098</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>49.902167</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>50.266804</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>50.624821</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="202.010602"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>202.010602</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>202.400384</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>202.786047</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>203.161067</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>203.519104</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>203.854110</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>204.160423</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>204.432864</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>204.666817</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>204.858305</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>205.004059</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>205.101571</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>205.149138</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>205.145894</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>205.091831</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>204.987796</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>204.835493</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>204.637447</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>204.396978</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>204.118140</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>203.805660</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>203.464861</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>203.101569</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>202.722017</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>202.332733</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>201.940431</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>201.551888</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>201.173827</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>200.812792</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>200.475038</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>200.166412</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>199.892252</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>199.657292</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>199.465575</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>199.320388</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>199.224200</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>199.178622</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>199.184385</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>199.241328</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>199.348404</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>199.503705</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>199.704499</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>199.947281</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>200.227838</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>200.541325</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>200.882353</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>201.245078</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>201.623307</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="-0.003398"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>0.002320</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-0.002320</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="1.769444"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="1.327083"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="0.0000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20013" value="20013"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="26"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="26"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="arm_screen_right" id="20018" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="101.500686"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>101.500686</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>101.636454</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>101.760569</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>101.870831</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>101.965253</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>102.042106</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>102.099950</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>102.137675</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>102.154523</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>102.150109</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>102.124437</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>102.077902</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>102.011288</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>101.925756</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>101.822819</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>101.704319</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>101.572382</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>101.429383</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>101.277892</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>101.120622</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>100.960376</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>100.799992</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>100.642284</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>100.489994</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>100.345738</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>100.211963</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>100.090906</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>99.984561</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>99.894646</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>99.822586</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>99.769490</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>99.736147</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>99.723017</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>99.730230</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>99.757591</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>99.804592</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>99.870415</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>99.953955</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>100.053832</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>100.168416</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>100.295845</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>100.434052</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>100.580795</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>100.733683</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>100.890211</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>101.047796</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>101.203814</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>101.355639</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="35.083513"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>35.083513</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>35.309050</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>35.537570</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>35.765172</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>35.987961</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>36.202112</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>36.403935</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>36.589944</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>36.756914</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>36.901943</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>37.022504</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>37.116486</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>37.182242</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>37.218613</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>37.224955</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>37.201145</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>37.147593</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>37.065228</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>36.955483</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>36.820272</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>36.661950</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>36.483274</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>36.287349</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>36.077574</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>35.857580</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>35.631165</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>35.402227</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>35.174692</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>34.952453</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>34.739298</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>34.538847</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>34.354494</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>34.189350</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>34.046193</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>33.927425</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>33.835030</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>33.770550</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>33.735056</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>33.729135</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>33.752876</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>33.805878</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>33.887248</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>33.995620</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>34.129175</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>34.285671</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>34.462475</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>34.656609</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>34.864796</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="0.079641"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.079641</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.082943</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.086617</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.090601</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.094827</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>0.099222</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>0.103711</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>0.108218</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>0.112664</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>0.116975</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>0.121076</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>0.124897</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>0.128373</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>0.131444</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>0.134058</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>0.136169</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>0.137743</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>0.138752</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>0.139178</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>0.139015</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>0.138265</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>0.136941</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>0.135066</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>0.132672</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.129799</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>0.126497</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>0.122822</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>0.118838</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>0.114612</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.110217</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.105728</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.101222</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.096775</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.092465</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.088364</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.084543</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.081067</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.077996</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.075382</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.073270</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.071696</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.070688</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.070261</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.070424</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.071174</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.072498</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.074373</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.076768</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.236111"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.236111"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="-9.4987"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="42.2400"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20016" value="20016"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="47"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="96"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="arm_screen_left" id="20021" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="-102.320043"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-102.320043</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-102.101562</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-101.896119</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-101.707357</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-101.538657</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-101.393072</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-101.273266</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-101.181450</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-101.119340</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-101.088115</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-101.088387</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-101.120188</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-101.182965</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-101.275593</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-101.396393</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-101.543171</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-101.713263</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-101.903591</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-102.110726</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-102.330960</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-102.560382</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-102.794951</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-103.030576</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-103.263188</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-103.488818</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-103.703658</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-103.904126</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-104.086919</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-104.249061</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-104.387948</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-104.501372</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-104.587555</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>-104.645167</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>-104.673336</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>-104.671657</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>-104.640193</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>-104.579475</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>-104.490489</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>-104.374663</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>-104.233855</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>-104.070320</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>-103.886691</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>-103.685938</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>-103.471336</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>-103.246412</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-103.014899</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-102.780683</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-102.547733</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="37.810550"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>37.810550</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>38.246299</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>38.669430</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>39.072740</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>39.449358</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>39.792860</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>40.097383</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>40.357716</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>40.569395</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>40.728778</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>40.833108</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>40.880564</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>40.870292</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>40.802425</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>40.678082</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>40.499353</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>40.269264</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>39.991732</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>39.671492</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>39.314025</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>38.925458</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>38.512463</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>38.082136</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>37.641880</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>37.199270</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>36.761921</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>36.337360</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>35.932887</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>35.555452</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>35.211532</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>34.907023</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>34.647133</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>34.436295</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>34.278095</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>34.175208</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>34.129358</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>34.141289</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>34.210755</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>34.336528</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>34.516421</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>34.747327</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>35.025276</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>35.345503</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>35.702527</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>36.090253</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>36.502066</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>36.930949</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>37.369599</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="-0.086437"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-0.086437</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-0.091779</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-0.097343</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-0.103032</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-0.108751</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.114400</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.119884</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.125109</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.129984</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.134428</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.138363</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.141722</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.144448</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.146495</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.147826</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.148420</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.148267</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.147368</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.145740</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.143409</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.140417</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-0.136814</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-0.132662</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-0.128031</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-0.123002</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.117660</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-0.112097</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-0.106407</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-0.100689</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-0.095039</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-0.089555</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-0.084331</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>-0.079455</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>-0.075012</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>-0.071077</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>-0.067718</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>-0.064991</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>-0.062945</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>-0.061613</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>-0.061019</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>-0.061173</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>-0.062071</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>-0.063700</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>-0.066030</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>-0.069023</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-0.072626</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-0.076778</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-0.081408</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.284722"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.284722"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="7.4980"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="42.2400"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20019" value="20019"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="46"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="96"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="leg_screen_right" id="20024" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="59.184028"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-105.223611"/>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608" default="0" value="-0.000000"/>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.187500"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.187500"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="-8.5012"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="76.4193"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20022" value="20022"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="53"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="163"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="leg_screen_left" id="20027" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="-28.075347"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="-106.336806"/>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608" default="0" value="-0.052360"/>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.211806"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.211806"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="10.0016"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="75.4804"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20025" value="20025"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="56"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="163"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="hips" id="20030" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="12.165111"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>12.165111</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>12.165006</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>12.164692</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>12.164176</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>12.163468</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>12.162580</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>12.161527</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>12.160327</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>12.159001</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>12.157571</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>12.156059</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>12.154492</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>12.152895</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>12.151294</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>12.149717</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>12.148188</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>12.146734</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>12.145379</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>12.144147</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>12.143058</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>12.142131</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>12.141383</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>12.140828</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>12.140475</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>12.140332</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>12.140402</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>12.140685</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>12.141177</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>12.141870</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>12.142753</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>12.143810</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>12.145023</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>12.146372</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>12.147832</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>12.149379</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>12.150983</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>12.152618</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>12.154255</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>12.155863</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>12.157415</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>12.158885</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>12.160245</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>12.161473</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>12.162549</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>12.163453</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>12.164171</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>12.164691</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>12.165006</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="-130.845560"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-130.845560</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-130.850716</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-130.855215</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-130.858978</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-130.861943</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-130.864059</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-130.865292</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-130.865620</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-130.865039</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-130.863561</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-130.861210</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-130.858029</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-130.854070</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-130.849404</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-130.844108</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-130.838274</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-130.832000</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-130.825394</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-130.818567</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-130.811635</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-130.804717</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-130.797929</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-130.791388</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-130.785203</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-130.779482</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-130.774321</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-130.769809</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-130.766024</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-130.763031</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-130.760881</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-130.759613</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-130.759249</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>-130.759797</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>-130.761246</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>-130.763575</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>-130.766743</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>-130.770696</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>-130.775368</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>-130.780677</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>-130.786533</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>-130.792835</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>-130.799475</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>-130.806337</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>-130.813304</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>-130.820256</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-130.827072</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-130.833636</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-130.839834</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="-0.003398"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>-0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>-0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>-0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>-0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>-0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>-0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>-0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>-0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>0.002320</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>0.003398</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>0.004418</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>0.005363</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>0.006216</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>0.006962</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>0.007589</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>0.008087</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>0.008446</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.008660</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.008726</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.008643</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.008413</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.008038</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.007525</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.006884</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.006125</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.005262</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.004308</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.003281</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.002197</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.001076</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>-0.000064</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>-0.001202</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>-0.002320</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.430556"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.430556"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="10.5000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20028" value="20028"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="56"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="30"/>
+			</parameter>
+		</scenenode>
+		<scenenode name="hair_back" id="20033" factoryID="3" version="5">
+			<validTracks>1</validTracks>
+			<aspectRatio>0</aspectRatio>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704">
+				<parameter name="Transform" id="100" flags="8589938704">
+					<parameter name="Position" id="101" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608"><curve type="1" default="0" value="30.270198"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>30.270198</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>31.154129</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>32.055692</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>32.959287</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>33.849266</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>34.710206</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>35.527197</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>36.286098</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>36.973800</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>37.578455</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>38.089683</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>38.498757</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>38.798745</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>38.984629</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>39.053377</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>39.003989</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>38.837502</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>38.556952</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>38.167318</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>37.675419</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>37.089787</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>36.420517</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>35.679086</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>34.878158</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>34.031368</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>33.153094</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>32.258217</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>31.361881</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>30.479241</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>29.625217</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>28.814250</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>28.060069</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>27.375462</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>26.772067</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>26.260176</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>25.848563</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>25.544332</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>25.352792</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>25.277358</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>25.319486</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>25.478636</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>25.752269</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>26.135879</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>26.623059</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>27.205595</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>27.873606</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>28.615699</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>29.419165</value></keypoint></curve></parameter>
+						<parameter name="Y" id="2" flags="8589934608"><curve type="1" default="0" value="258.573218"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>258.573218</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>258.932102</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>259.285568</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>259.627417</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>259.951730</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>260.252976</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>260.526100</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>260.766610</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>260.970632</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>261.134970</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>261.257133</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>261.335356</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>261.368613</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>261.356608</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>261.299767</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>261.199210</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>261.056726</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>260.874737</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>260.656257</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>260.404849</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>260.124574</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>259.819938</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>259.495838</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>259.157493</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>258.810382</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>258.460170</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>258.112629</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>257.773553</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>257.448672</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>257.143557</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>256.863525</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>256.613540</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>256.398121</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>256.221241</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>256.086248</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>255.995778</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>255.951693</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>255.955026</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>256.005944</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>256.103729</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>256.246781</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>256.432639</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>256.658026</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>256.918909</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>257.210580</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>257.527756</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>257.864687</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>258.215279</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Rotation" id="109" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="Z" id="3" flags="8589934608"><curve type="1" default="0" value="0.028048"><numberOfKeypoints>48</numberOfKeypoints><keypoint interpolation="1" flags="0"><time>0 120000 1 0</time><value>0.028048</value></keypoint><keypoint interpolation="1" flags="0"><time>5000 120000 1 0</time><value>0.025606</value></keypoint><keypoint interpolation="1" flags="0"><time>10000 120000 1 0</time><value>0.022726</value></keypoint><keypoint interpolation="1" flags="0"><time>15000 120000 1 0</time><value>0.019456</value></keypoint><keypoint interpolation="1" flags="0"><time>20000 120000 1 0</time><value>0.015854</value></keypoint><keypoint interpolation="1" flags="0"><time>25000 120000 1 0</time><value>0.011981</value></keypoint><keypoint interpolation="1" flags="0"><time>30000 120000 1 0</time><value>0.007902</value></keypoint><keypoint interpolation="1" flags="0"><time>35000 120000 1 0</time><value>0.003689</value></keypoint><keypoint interpolation="1" flags="0"><time>40000 120000 1 0</time><value>-0.000588</value></keypoint><keypoint interpolation="1" flags="0"><time>45000 120000 1 0</time><value>-0.004855</value></keypoint><keypoint interpolation="1" flags="0"><time>50000 120000 1 0</time><value>-0.009038</value></keypoint><keypoint interpolation="1" flags="0"><time>55000 120000 1 0</time><value>-0.013067</value></keypoint><keypoint interpolation="1" flags="0"><time>60000 120000 1 0</time><value>-0.016873</value></keypoint><keypoint interpolation="1" flags="0"><time>65000 120000 1 0</time><value>-0.020389</value></keypoint><keypoint interpolation="1" flags="0"><time>70000 120000 1 0</time><value>-0.023557</value></keypoint><keypoint interpolation="1" flags="0"><time>75000 120000 1 0</time><value>-0.026322</value></keypoint><keypoint interpolation="1" flags="0"><time>80000 120000 1 0</time><value>-0.028636</value></keypoint><keypoint interpolation="1" flags="0"><time>85000 120000 1 0</time><value>-0.030461</value></keypoint><keypoint interpolation="1" flags="0"><time>90000 120000 1 0</time><value>-0.031764</value></keypoint><keypoint interpolation="1" flags="0"><time>95000 120000 1 0</time><value>-0.032523</value></keypoint><keypoint interpolation="1" flags="0"><time>100000 120000 1 0</time><value>-0.032727</value></keypoint><keypoint interpolation="1" flags="0"><time>105000 120000 1 0</time><value>-0.032370</value></keypoint><keypoint interpolation="1" flags="0"><time>110000 120000 1 0</time><value>-0.031459</value></keypoint><keypoint interpolation="1" flags="0"><time>115000 120000 1 0</time><value>-0.030011</value></keypoint><keypoint interpolation="1" flags="0"><time>120000 120000 1 0</time><value>-0.028048</value></keypoint><keypoint interpolation="1" flags="0"><time>125000 120000 1 0</time><value>-0.025606</value></keypoint><keypoint interpolation="1" flags="0"><time>130000 120000 1 0</time><value>-0.022726</value></keypoint><keypoint interpolation="1" flags="0"><time>135000 120000 1 0</time><value>-0.019456</value></keypoint><keypoint interpolation="1" flags="0"><time>140000 120000 1 0</time><value>-0.015854</value></keypoint><keypoint interpolation="1" flags="0"><time>145000 120000 1 0</time><value>-0.011981</value></keypoint><keypoint interpolation="1" flags="0"><time>150000 120000 1 0</time><value>-0.007902</value></keypoint><keypoint interpolation="1" flags="0"><time>155000 120000 1 0</time><value>-0.003689</value></keypoint><keypoint interpolation="1" flags="0"><time>160000 120000 1 0</time><value>0.000588</value></keypoint><keypoint interpolation="1" flags="0"><time>165000 120000 1 0</time><value>0.004855</value></keypoint><keypoint interpolation="1" flags="0"><time>170000 120000 1 0</time><value>0.009038</value></keypoint><keypoint interpolation="1" flags="0"><time>175000 120000 1 0</time><value>0.013067</value></keypoint><keypoint interpolation="1" flags="0"><time>180000 120000 1 0</time><value>0.016873</value></keypoint><keypoint interpolation="1" flags="0"><time>185000 120000 1 0</time><value>0.020389</value></keypoint><keypoint interpolation="1" flags="0"><time>190000 120000 1 0</time><value>0.023557</value></keypoint><keypoint interpolation="1" flags="0"><time>195000 120000 1 0</time><value>0.026322</value></keypoint><keypoint interpolation="1" flags="0"><time>200000 120000 1 0</time><value>0.028636</value></keypoint><keypoint interpolation="1" flags="0"><time>205000 120000 1 0</time><value>0.030461</value></keypoint><keypoint interpolation="1" flags="0"><time>210000 120000 1 0</time><value>0.031764</value></keypoint><keypoint interpolation="1" flags="0"><time>215000 120000 1 0</time><value>0.032523</value></keypoint><keypoint interpolation="1" flags="0"><time>220000 120000 1 0</time><value>0.032727</value></keypoint><keypoint interpolation="1" flags="0"><time>225000 120000 1 0</time><value>0.032370</value></keypoint><keypoint interpolation="1" flags="0"><time>230000 120000 1 0</time><value>0.031459</value></keypoint><keypoint interpolation="1" flags="0"><time>235000 120000 1 0</time><value>0.030011</value></keypoint></curve></parameter>
+					</parameter>
+					<parameter name="Scale" id="105" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="1" value="2.127222"/>
+						<parameter name="Y" id="2" flags="8589934608" default="1" value="2.127222"/>
+					</parameter>
+					<parameter name="Anchor Point" id="107" flags="8589938704">
+						<foldFlags>15</foldFlags>
+						<parameter name="X" id="1" flags="8589934608" default="0" value="0.0000"/>
+						<parameter name="Y" id="2" flags="8589934608" default="0" value="0.0000"/>
+					</parameter>
+				</parameter>
+				<parameter name="Blending" id="200" flags="8589938704">
+					<parameter name="Opacity" id="202" flags="8589934608" default="1" value="1.000000"/>
+				</parameter>
+				<parameter name="Media" id="324" flags="8589938704">
+					<foldFlags>4</foldFlags>
+					<parameter name="Source Media" id="300" flags="81604444176" default="20031" value="20031"/>
+				</parameter>
+			</parameter>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Width" id="313" flags="8589934610" default="1" value="108"/>
+				<parameter name="Height" id="314" flags="8589934610" default="1" value="123"/>
+			</parameter>
+		</scenenode>
+		<aspectRatio>1</aspectRatio>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="235000 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704">
+			<parameter name="Fixed Width" id="302" flags="12884901908" default="1024" value="1024"/>
+			<parameter name="Fixed Height" id="303" flags="12884901908" default="1024" value="1024"/>
+			<parameter name="Flatten" id="311" flags="8589934610" default="0" value="0"/>
+			<parameter name="Layer Order" id="305" flags="8589934610" default="0" value="0"/>
+		</parameter>
+	</layer>
+	
+	<footage name="hair_front" id="20002">
+		<clip name="hair_front" id="20001">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/hair_front.png</pathURL>
+			<missingWidth>119</missingWidth>
+			<missingHeight>103</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="119" value="119"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="103" value="103"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="eyes_closed" id="20005">
+		<clip name="eyes_closed" id="20004">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/eyes_closed.png</pathURL>
+			<missingWidth>102</missingWidth>
+			<missingHeight>86</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="102" value="102"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="86" value="86"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="head_base" id="20008">
+		<clip name="head_base" id="20007">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/head_base.png</pathURL>
+			<missingWidth>102</missingWidth>
+			<missingHeight>86</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="102" value="102"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="86" value="86"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="torso" id="20011">
+		<clip name="torso" id="20010">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/torso.png</pathURL>
+			<missingWidth>118</missingWidth>
+			<missingHeight>107</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="118" value="118"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="107" value="107"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="neck" id="20014">
+		<clip name="neck" id="20013">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/neck.png</pathURL>
+			<missingWidth>26</missingWidth>
+			<missingHeight>26</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="26" value="26"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="26" value="26"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="arm_screen_right" id="20017">
+		<clip name="arm_screen_right" id="20016">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/arm_near.png</pathURL>
+			<missingWidth>47</missingWidth>
+			<missingHeight>96</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="47" value="47"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="96" value="96"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="arm_screen_left" id="20020">
+		<clip name="arm_screen_left" id="20019">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/arm_far.png</pathURL>
+			<missingWidth>46</missingWidth>
+			<missingHeight>96</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="46" value="46"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="96" value="96"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="leg_screen_right" id="20023">
+		<clip name="leg_screen_right" id="20022">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/leg_b.png</pathURL>
+			<missingWidth>53</missingWidth>
+			<missingHeight>163</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="53" value="53"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="163" value="163"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="leg_screen_left" id="20026">
+		<clip name="leg_screen_left" id="20025">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/leg_a.png</pathURL>
+			<missingWidth>56</missingWidth>
+			<missingHeight>163</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="56" value="56"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="163" value="163"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="hips" id="20029">
+		<clip name="hips" id="20028">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/hips.png</pathURL>
+			<missingWidth>56</missingWidth>
+			<missingHeight>30</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="56" value="56"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="30" value="30"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+	<footage name="hair_back" id="20032">
+		<clip name="hair_back" id="20031">
+			<pathURL>file:///Users/tanapolauyporn/Documents/Ai-District/prototypes/Alexander_8Dir/validated_parts/front/hair_back.png</pathURL>
+			<missingWidth>108</missingWidth>
+			<missingHeight>123</missingHeight>
+			<missingDuration>0.041666666666666664</missingDuration>
+			<creationDuration>1</creationDuration>
+			<flags>0</flags>
+			<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+			<foldFlags>0</foldFlags>
+			<baseFlags>524304</baseFlags>
+			<parameter name="Properties" id="1" flags="8589938704"/>
+			<parameter name="Object" id="2" flags="8589938704">
+				<parameter name="Alpha Type" id="100" flags="8589938704">
+					<parameter name="Alpha Type" id="101" flags="8590000128" default="0" value="1"/>
+				</parameter>
+				<parameter name="Fixed Width" id="114" flags="12884901888" default="108" value="108"/>
+				<parameter name="Fixed Height" id="115" flags="12884901888" default="123" value="123"/>
+				<parameter name="Missing Is Still" id="128" flags="8589934610" default="0" value="1"/>
+				<parameter name="Footage Version" id="131" flags="8589934610" default="1" value="2"/>
+			</parameter>
+		</clip>
+		<flags>0</flags>
+		<timing in="0 1 1 0" out="0 120000 1 0" offset="0 1 1 0"/>
+		<foldFlags>0</foldFlags>
+		<baseFlags>524304</baseFlags>
+		<parameter name="Properties" id="1" flags="8589938704"/>
+		<parameter name="Object" id="2" flags="8589938704"/>
+	</footage>
+</scene>
+
+</ozml>

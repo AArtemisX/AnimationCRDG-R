@@ -1,0 +1,689 @@
+{
+ "character_id": "alexander",
+ "version": 3,
+ "fps": 24,
+ "canvas": {
+  "width": 1024,
+  "height": 1024,
+  "feet_point": [
+   512,
+   960
+  ],
+  "figure_height_px": 875,
+  "background": "transparent"
+ },
+ "atlas": {
+  "scale_from_canvas": 0.5,
+  "crop_in_canvas": [
+   292,
+   65,
+   732,
+   974
+  ],
+  "frame_width": 220,
+  "frame_height": 454,
+  "feet_anchor": [
+   0.5,
+   0.9846
+  ],
+  "feet_anchor_note": "fraction of the cell from top-left; three.js sprite.center = (x, 1 - y)"
+ },
+ "directions": [
+  "front",
+  "front_right",
+  "right",
+  "back_right",
+  "back",
+  "back_left",
+  "left",
+  "front_left"
+ ],
+ "direction_angles_deg": {
+  "front": 0,
+  "front_right": 45,
+  "right": 90,
+  "back_right": 135,
+  "back": 180,
+  "back_left": 225,
+  "left": 270,
+  "front_left": 315
+ },
+ "direction_angle_note": "0 = facing the camera (front), increasing toward screen-right, 180 = back",
+ "animations": {
+  "idle_front": {
+   "character_id": "alexander",
+   "animation_name": "idle_front",
+   "state": "idle",
+   "direction": "front",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_front.png",
+   "source_frames": "export/idle_front/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     963,
+     963
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.686,
+    "mean_frame_delta": 0.433,
+    "min_edge_margin_px": 60
+   }
+  },
+  "idle_front_right": {
+   "character_id": "alexander",
+   "animation_name": "idle_front_right",
+   "state": "idle",
+   "direction": "front_right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_front_right.png",
+   "source_frames": "export/idle_front_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     962,
+     962
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.365,
+    "mean_frame_delta": 0.303,
+    "min_edge_margin_px": 61
+   }
+  },
+  "idle_right": {
+   "character_id": "alexander",
+   "animation_name": "idle_right",
+   "state": "idle",
+   "direction": "right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_right.png",
+   "source_frames": "export/idle_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.285,
+    "mean_frame_delta": 0.25,
+    "min_edge_margin_px": 62
+   }
+  },
+  "idle_back_right": {
+   "character_id": "alexander",
+   "animation_name": "idle_back_right",
+   "state": "idle",
+   "direction": "back_right",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_back_right.png",
+   "source_frames": "export/idle_back_right/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     962,
+     962
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.308,
+    "mean_frame_delta": 0.245,
+    "min_edge_margin_px": 61
+   }
+  },
+  "idle_back": {
+   "character_id": "alexander",
+   "animation_name": "idle_back",
+   "state": "idle",
+   "direction": "back",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_back.png",
+   "source_frames": "export/idle_back/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     965,
+     965
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.633,
+    "mean_frame_delta": 0.367,
+    "min_edge_margin_px": 58
+   }
+  },
+  "idle_back_left": {
+   "character_id": "alexander",
+   "animation_name": "idle_back_left",
+   "state": "idle",
+   "direction": "back_left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_back_left.png",
+   "source_frames": "export/idle_back_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     961
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.333,
+    "mean_frame_delta": 0.254,
+    "min_edge_margin_px": 62
+   }
+  },
+  "idle_left": {
+   "character_id": "alexander",
+   "animation_name": "idle_left",
+   "state": "idle",
+   "direction": "left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_left.png",
+   "source_frames": "export/idle_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     958,
+     958
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.334,
+    "mean_frame_delta": 0.283,
+    "min_edge_margin_px": 65
+   }
+  },
+  "idle_front_left": {
+   "character_id": "alexander",
+   "animation_name": "idle_front_left",
+   "state": "idle",
+   "direction": "front_left",
+   "fps": 24,
+   "frame_count": 48,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 6,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_idle_front_left.png",
+   "source_frames": "export/idle_front_left/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": true,
+   "verification": {
+    "foot_contact_y": [
+     963,
+     963
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 0.333,
+    "mean_frame_delta": 0.302,
+    "min_edge_margin_px": 60
+   }
+  },
+  "walk_front": {
+   "character_id": "alexander",
+   "animation_name": "walk_front",
+   "state": "walk",
+   "direction": "front",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_front.png",
+   "source_frames": "export/walk_front/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     963
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.689,
+    "mean_frame_delta": 1.335,
+    "min_edge_margin_px": 60
+   }
+  },
+  "walk_front_right": {
+   "character_id": "alexander",
+   "animation_name": "walk_front_right",
+   "state": "walk",
+   "direction": "front_right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_front_right.png",
+   "source_frames": "export/walk_front_right/",
+   "ground_stride_px_per_cycle": 89.2,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     963
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.462,
+    "mean_frame_delta": 1.723,
+    "min_edge_margin_px": 60
+   }
+  },
+  "walk_right": {
+   "character_id": "alexander",
+   "animation_name": "walk_right",
+   "state": "walk",
+   "direction": "right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_right.png",
+   "source_frames": "export/walk_right/",
+   "ground_stride_px_per_cycle": 194.1,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     962
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.817,
+    "mean_frame_delta": 2.455,
+    "min_edge_margin_px": 61
+   }
+  },
+  "walk_back_right": {
+   "character_id": "alexander",
+   "animation_name": "walk_back_right",
+   "state": "walk",
+   "direction": "back_right",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_back_right.png",
+   "source_frames": "export/walk_back_right/",
+   "ground_stride_px_per_cycle": 91.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     964
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.797,
+    "mean_frame_delta": 1.606,
+    "min_edge_margin_px": 59
+   }
+  },
+  "walk_back": {
+   "character_id": "alexander",
+   "animation_name": "walk_back",
+   "state": "walk",
+   "direction": "back",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_back.png",
+   "source_frames": "export/walk_back/",
+   "ground_stride_px_per_cycle": 0.0,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     965
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 1.568,
+    "mean_frame_delta": 1.206,
+    "min_edge_margin_px": 58
+   }
+  },
+  "walk_back_left": {
+   "character_id": "alexander",
+   "animation_name": "walk_back_left",
+   "state": "walk",
+   "direction": "back_left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_back_left.png",
+   "source_frames": "export/walk_back_left/",
+   "ground_stride_px_per_cycle": 89.5,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     960,
+     962
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.211,
+    "mean_frame_delta": 1.679,
+    "min_edge_margin_px": 61
+   }
+  },
+  "walk_left": {
+   "character_id": "alexander",
+   "animation_name": "walk_left",
+   "state": "walk",
+   "direction": "left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_left.png",
+   "source_frames": "export/walk_left/",
+   "ground_stride_px_per_cycle": 192.2,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     957,
+     958
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 3.46,
+    "mean_frame_delta": 2.436,
+    "min_edge_margin_px": 65
+   }
+  },
+  "walk_front_left": {
+   "character_id": "alexander",
+   "animation_name": "walk_front_left",
+   "state": "walk",
+   "direction": "front_left",
+   "fps": 24,
+   "frame_count": 20,
+   "loop": true,
+   "frame_width": 220,
+   "frame_height": 454,
+   "columns": 8,
+   "rows": 3,
+   "feet_anchor": [
+    0.5,
+    0.9846
+   ],
+   "source_atlas": "atlas/alexander_walk_front_left.png",
+   "source_frames": "export/walk_front_left/",
+   "ground_stride_px_per_cycle": 91.2,
+   "blink": false,
+   "verification": {
+    "foot_contact_y": [
+     961,
+     963
+    ],
+    "loop_ok": true,
+    "loop_seam_delta": 2.463,
+    "mean_frame_delta": 1.568,
+    "min_edge_margin_px": 60
+   }
+  }
+ },
+ "direction_sources": {
+  "front": {
+   "parts_sheet": "parts_sheet_cardinal",
+   "panel_col_row": [
+    0,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "eyes_closed.png",
+    "hips.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "front_right": {
+   "parts_sheet": "parts_sheet_diagonal",
+   "panel_col_row": [
+    0,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "eyes_closed.png",
+    "hips.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "right": {
+   "parts_sheet": "parts_sheet_cardinal",
+   "panel_col_row": [
+    1,
+    1
+   ],
+   "parts_mirrored_from_sheet": true,
+   "repairs": [
+    "arm_far.png",
+    "eyes_closed.png",
+    "hips.png",
+    "leg_b.png",
+    "torso.png",
+    "torso.png (emblem)"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back_right": {
+   "parts_sheet": "parts_sheet_diagonal",
+   "panel_col_row": [
+    1,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "hips.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back": {
+   "parts_sheet": "parts_sheet_cardinal",
+   "panel_col_row": [
+    0,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "hips.png",
+    "leg_a.png",
+    "leg_b.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "back_left": {
+   "parts_sheet": "parts_sheet_diagonal",
+   "panel_col_row": [
+    0,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "hips.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "left": {
+   "parts_sheet": "parts_sheet_cardinal",
+   "panel_col_row": [
+    1,
+    0
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "arm_far.png",
+    "eyes_closed.png",
+    "hips.png",
+    "leg_b.png",
+    "torso.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  },
+  "front_left": {
+   "parts_sheet": "parts_sheet_diagonal",
+   "panel_col_row": [
+    1,
+    1
+   ],
+   "parts_mirrored_from_sheet": false,
+   "repairs": [
+    "eyes_closed.png",
+    "hips.png"
+   ],
+   "mirrored_parts": [],
+   "generated_parts": [
+    "eyes_closed"
+   ],
+   "leg_pieces": "one piece per leg (hip to shoe), hips piece fills the crotch behind them"
+  }
+ },
+ "rig_version": 2
+}

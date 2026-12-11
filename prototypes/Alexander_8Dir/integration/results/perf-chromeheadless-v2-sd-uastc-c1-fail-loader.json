@@ -1,0 +1,137 @@
+{
+ "ctl": "v2",
+ "crowd": 1,
+ "tierParam": "sd",
+ "preload": "neighbors",
+ "readyAtMs": 503,
+ "tier": "sd",
+ "figurePxOnScreen": null,
+ "firstClip": "idle_back",
+ "animatesAfterReady": true,
+ "idle": {
+  "frames": 180,
+  "fps": 60,
+  "p50": 16.7,
+  "p95": 17.5,
+  "p99": 17.9,
+  "max": 17.9,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25936
+ },
+ "walk": {
+  "frames": 607,
+  "fps": 60,
+  "p50": 16.7,
+  "p95": 17.5,
+  "p99": 17.7,
+  "max": 25.5,
+  "over33": 0,
+  "over50": 0,
+  "drawCalls": 41,
+  "triangles": 25923
+ },
+ "switches": {
+  "samples": 607,
+  "walkSamples": 577,
+  "dirSequence": [
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left",
+   "front",
+   "front_right",
+   "right",
+   "back_right",
+   "back",
+   "back_left",
+   "left",
+   "front_left"
+  ],
+  "frameJumps": 0,
+  "jumpsAfterLongFrame": 0,
+  "longFrames": 0,
+  "maxGapMs": 25,
+  "phaseBreaks": 0,
+  "idleWhileWalking": 0,
+  "maxFallbackMs": 17,
+  "dirFlicker": 0,
+  "cardWidths": [
+   0.8192,
+   0.7424,
+   0.8704,
+   0.8448,
+   0.768,
+   0.7936
+  ],
+  "cardAspectMinMax": [
+   2.11764,
+   2.48276
+  ]
+ },
+ "cache": {
+  "loaded": 16,
+  "gpuMB": 97,
+  "budgetMB": 128,
+  "decoder": "bitmap",
+  "format": "webp",
+  "ktx2Targets": null,
+  "requests": 16,
+  "downloadedBytes": 5719234,
+  "evicted": 0,
+  "uploads": 16,
+  "uploadMsMax": 4.3,
+  "uploadMsMean": 1.7,
+  "urgentUploads": 2,
+  "overBudgetFrames": 0,
+  "decodeMsMax": 83,
+  "formatStatus": {
+   "requested": "uastc",
+   "active": "webp",
+   "ktx2State": "failed",
+   "gpuFormat": "RGBA8 (WebP)",
+   "atlasesKTX2": 0,
+   "atlasesWebP": 16,
+   "fallbackReason": "loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js",
+   "clipFallbacks": [],
+   "testFailure": "loader"
+  }
+ },
+ "hiddenEvents": 0,
+ "charReadyMs": 211,
+ "textures": 22,
+ "geometries": 35,
+ "heapMB": 13,
+ "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+ "viewport": [
+  1200,
+  613,
+  2
+ ],
+ "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+ "done": true,
+ "format": "uastc",
+ "formatStatus": {
+  "requested": "uastc",
+  "active": "webp",
+  "ktx2State": "failed",
+  "gpuFormat": "RGBA8 (WebP)",
+  "atlasesKTX2": 0,
+  "atlasesWebP": 16,
+  "fallbackReason": "loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js",
+  "clipFallbacks": [],
+  "testFailure": "loader"
+ },
+ "formatLog": [
+  {
+   "t": 451,
+   "level": "warn",
+   "msg": "KTX2 UASTC unavailable (loader: Failed to fetch dynamically imported module: https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/KTX2Loader.missing.js) -> falling back to WebP for all atlases"
+  }
+ ]
+}

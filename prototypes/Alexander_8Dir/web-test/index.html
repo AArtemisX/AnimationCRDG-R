@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alexander 8-Dir Test</title>
+<style>
+  :root { --bg:#1d2230; --panel:#262c3d; --text:#e8ecf5; --muted:#9aa3b8; --accent:#c9a24a; --line:#3a4258; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font:14px/1.4 system-ui, -apple-system, "Sukhumvit Set", sans-serif; overflow:hidden; }
+  #stage { position:fixed; inset:0; }
+  .panel { position:fixed; top:12px; left:12px; background:color-mix(in srgb, var(--panel) 92%, transparent); border:1px solid var(--line); border-radius:12px; padding:12px 14px; width:min(320px, calc(100vw - 24px)); display:grid; gap:10px; }
+  .panel h1 { font-size:15px; margin:0; }
+  .row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  button { background:#323a52; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 10px; font:inherit; cursor:pointer; }
+  button.on { background:var(--accent); color:#1b1b1b; border-color:var(--accent); font-weight:600; }
+  .dirpad { display:grid; grid-template-columns:repeat(3, 1fr); gap:4px; width:180px; }
+  .dirpad button { padding:5px 0; font-size:12px; }
+  .dirpad .mid { visibility:hidden; }
+  label { color:var(--muted); font-size:12px; display:flex; gap:8px; align-items:center; }
+  input[type=range] { flex:1; }
+  #stats { font:12px ui-monospace, Menlo, monospace; color:var(--muted); white-space:pre; }
+  #loading { position:fixed; inset:0; display:grid; place-items:center; color:var(--muted); }
+  .hint { color:var(--muted); font-size:12px; }
+  @media (max-width: 720px) { .panel { top:auto; bottom:12px; left:12px; right:12px; width:auto; gap:6px; padding:10px 12px; } .hint, .dirpad { display:none; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="loading">กำลังโหลด sprite 16 ท่า…</div>
+<div class="panel">
+  <h1>Alexander · 8 ทิศ ในฉาก 3D</h1>
+  <div class="row">
+    <button id="btnAuto" class="on">อัตโนมัติ</button>
+    <button id="btnIdle">Idle</button>
+    <button id="btnWalk">Walk</button>
+    <button id="btnPause">Pause</button>
+  </div>
+  <div class="dirpad" id="dirpad"></div>
+  <label>ความสูงตัวละคร <input id="size" type="range" min="0.8" max="3" step="0.05" value="1.6"><span id="sizeVal">1.6</span> ช่อง</label>
+  <label>ความเร็วเดิน <input id="speed" type="range" min="0.4" max="2" step="0.1" value="0.9"><span id="speedVal">0.9</span> ช่อง/วิ</label>
+  <label>สีพื้นหลัง
+    <select id="bg"><option value="#1d2230">กลางคืน</option><option value="#f2efe6">สว่าง</option><option value="#ff00ff">Magenta</option><option value="#00c853">Green</option></select>
+  </label>
+  <label><input id="grid" type="checkbox" checked> เส้นกริด</label>
+  <div class="hint">คลิกพื้นเพื่อเดิน · WASD / ลูกศรเดินตามทิศบนจอ (กดสองปุ่มพร้อมกันได้ทแยง) · หยุดแล้ว Idle หันทิศล่าสุด · ปุ่ม 8 ทิศใช้ดูแต่ละท่า</div>
+  <div id="stats"></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+
+const ROOT = '../';
+const manifest = await (await fetch(ROOT + 'Animation_Manifest.json')).json();
+const DIRS = manifest.directions;   // front, front_right, right, back_right, back, back_left, left, front_left
+
+// ---------- renderer / scene ----------
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#1d2230');
+const VIEW = 5.5;
+const camera = new THREE.OrthographicCamera(-VIEW, VIEW, VIEW, -VIEW, 0.1, 200);
+camera.position.set(20, 20 * Math.tan(Math.PI / 6) * Math.SQRT2, 20);
+camera.lookAt(0, 0, 0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x445066, 1.6));
+const sun = new THREE.DirectionalLight(0xffffff, 1.2); sun.position.set(6, 10, 4); scene.add(sun);
+
+// ---------- isometric floor ----------
+const N = 9, HALF = (N - 1) / 2;
+const tiles = [];
+const tileGeo = new THREE.BoxGeometry(0.96, 0.2, 0.96);
+for (let x = 0; x < N; x++) for (let z = 0; z < N; z++) {
+  const t = new THREE.Mesh(tileGeo, new THREE.MeshStandardMaterial({ color: (x + z) % 2 ? 0x7389ad : 0x8fa6c9, roughness: 0.9 }));
+  t.position.set(x - HALF, -0.1, z - HALF); scene.add(t); tiles.push(t);
+}
+const grid = new THREE.GridHelper(N, N, 0x2b3550, 0x2b3550); grid.position.y = 0.002; scene.add(grid);
+
+// ---------- 16 clips ----------
+const loader = new THREE.TextureLoader();
+const clips = {};
+await Promise.all(Object.values(manifest.animations).map(async a => {
+  const tex = await loader.loadAsync(ROOT + a.source_atlas);
+  tex.colorSpace = THREE.SRGBColorSpace; tex.minFilter = THREE.LinearMipMapLinearFilter;
+  tex.repeat.set(1 / a.columns, 1 / a.rows);
+  clips[a.animation_name] = { ...a, tex };
+}));
+document.getElementById('loading').remove();
+
+const A = manifest.atlas;
+const material = new THREE.SpriteMaterial({ map: clips.idle_front.tex, transparent: true, alphaTest: 0.02, depthWrite: false });
+const sprite = new THREE.Sprite(material);
+sprite.center.set(A.feet_anchor[0], 1 - A.feet_anchor[1]);
+const actor = new THREE.Group(); actor.add(sprite); scene.add(actor);
+const shadowTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+  const r = g.createRadialGradient(64, 64, 4, 64, 64, 62); r.addColorStop(0, 'rgba(0,0,0,0.45)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
+const shadow = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, depthWrite: false }));
+shadow.rotation.x = -Math.PI / 2; shadow.position.y = 0.004; actor.add(shadow);
+
+let height = 1.6, worldPerPx = 1;
+function applySize() {
+  const figurePx = manifest.canvas.figure_height_px * A.scale_from_canvas;     // visible figure inside a cell
+  worldPerPx = height / figurePx;
+  sprite.scale.set(A.frame_width * worldPerPx, A.frame_height * worldPerPx, 1);
+  shadow.scale.set(height * 0.42, height * 0.26, 1);
+  document.getElementById('sizeVal').textContent = height.toFixed(2);
+}
+applySize();
+
+// ---------- state ----------
+let dir = 'front', mode = 'auto', paused = false, clip = clips.idle_front, frame = 0, acc = 0, switches = 0, lastSwitchT = 0, minGap = Infinity;
+let speed = 0.9, cycleRate = 0, holdT = 1;   // 0.9 tiles/s keeps the planted foot locked at <= 2.2 cycles/s
+function setClip(name) {
+  const c = clips[name]; if (c === clip) return;
+  // keep the gait phase when only the direction changes, so turning does not restart the step
+  const phase = frame / clip.frame_count; const sameState = c.state === clip.state;
+  clip = c; frame = sameState ? Math.floor(phase * c.frame_count) % c.frame_count : 0; if (!sameState) acc = 0;
+  material.map = c.tex; material.needsUpdate = true;
+}
+function showFrame() { const c = clip; c.tex.offset.set((frame % c.columns) / c.columns, 1 - (Math.floor(frame / c.columns) + 1) / c.rows); }
+
+// screen-space movement -> one of 8 directions, with hysteresis so near-boundary motion does not flicker
+const tmpA = new THREE.Vector3(), tmpB = new THREE.Vector3();
+function screenDelta(from, to) {
+  tmpA.copy(from).project(camera); tmpB.copy(to).project(camera);
+  return { x: (tmpB.x - tmpA.x) * innerWidth / 2, y: -(tmpB.y - tmpA.y) * innerHeight / 2 };   // y down
+}
+function pickDir(sx, sy) {
+  const ang = (Math.atan2(sx, sy) * 180 / Math.PI + 360) % 360;      // 0 = toward camera (screen down), 90 = screen right
+  const cur = DIRS.indexOf(dir) * 45;
+  let diff = Math.abs(((ang - cur + 540) % 360) - 180);
+  if (diff <= 22.5 + 4) return dir;                                 // 4 deg dead band around the current sector
+  const nd = DIRS[Math.round(ang / 45) % 8];
+  if (nd !== dir) { const t = performance.now(); if (lastSwitchT) minGap = Math.min(minGap, t - lastSwitchT); lastSwitchT = t; switches++; }
+  return nd;
+}
+
+// ---------- movement ----------
+const target = new THREE.Vector3(); let moving = false;
+function clampCell(v) { return Math.max(-HALF, Math.min(HALF, v)); }
+function goTo(x, z) { target.set(clampCell(x), 0, clampCell(z)); moving = true; }
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+renderer.domElement.addEventListener('pointerdown', e => {
+  mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); ray.setFromCamera(mouse, camera);
+  const hit = ray.intersectObjects(tiles)[0]; if (hit) { goTo(hit.object.position.x, hit.object.position.z); setMode('auto'); }
+});
+const keys = new Set();
+addEventListener('keydown', e => { keys.add(e.key.toLowerCase()); if (e.key.startsWith('Arrow')) e.preventDefault(); });
+addEventListener('keyup', e => keys.delete(e.key.toLowerCase()));
+// screen directions expressed in world axes for this iso camera
+const SCREEN_RIGHT = new THREE.Vector3(1, 0, -1).normalize(), SCREEN_UP = new THREE.Vector3(-1, 0, -1).normalize();
+
+// ---------- UI ----------
+const btn = id => document.getElementById(id);
+function setMode(m) { mode = m; ['Auto', 'Idle', 'Walk'].forEach(k => btn('btn' + k).classList.toggle('on', m === k.toLowerCase())); if (m !== 'auto') moving = false; }
+btn('btnAuto').onclick = () => setMode('auto'); btn('btnIdle').onclick = () => setMode('idle'); btn('btnWalk').onclick = () => setMode('walk');
+btn('btnPause').onclick = () => { paused = !paused; btn('btnPause').classList.toggle('on', paused); };
+const pad = btn('dirpad');
+const padOrder = ['back_left', 'back', 'back_right', 'left', null, 'right', 'front_left', 'front', 'front_right'];
+const padLabel = { back_left: '↖ BL', back: '↑ B', back_right: '↗ BR', left: '← L', right: 'R →', front_left: '↙ FL', front: '↓ F', front_right: 'FR ↘' };
+for (const d of padOrder) { const b = document.createElement('button'); if (!d) { b.className = 'mid'; } else { b.textContent = padLabel[d]; b.onclick = () => { dir = d; if (mode === 'auto') setMode('idle'); }; b.dataset.dir = d; } pad.appendChild(b); }
+btn('size').oninput = e => { height = +e.target.value; applySize(); };
+btn('speed').oninput = e => { speed = +e.target.value; btn('speedVal').textContent = speed.toFixed(1); };
+btn('bg').onchange = e => { scene.background = new THREE.Color(e.target.value); document.body.style.background = e.target.value; };
+btn('grid').onchange = e => { grid.visible = e.target.checked; };
+function resize() { const a = innerWidth / innerHeight; camera.left = -VIEW * a; camera.right = VIEW * a; camera.top = VIEW; camera.bottom = -VIEW; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); }
+addEventListener('resize', resize); resize();
+
+// ---------- loop ----------
+const clock = new THREE.Clock(); const stats = btn('stats');
+let fpsT = 0, fpsN = 0, fps = 0;
+function tick(dt) {
+  let kx = 0, ky = 0;
+  if (keys.has('w') || keys.has('arrowup')) ky += 1;
+  if (keys.has('s') || keys.has('arrowdown')) ky -= 1;
+  if (keys.has('a') || keys.has('arrowleft')) kx -= 1;
+  if (keys.has('d') || keys.has('arrowright')) kx += 1;
+  if (kx || ky) {
+    const v = SCREEN_RIGHT.clone().multiplyScalar(kx).add(SCREEN_UP.clone().multiplyScalar(ky * 2)).normalize();   // x2: screen-up is foreshortened 2:1, so diagonals read as 45° on screen
+    goTo(actor.position.x + v.x * 0.6, actor.position.z + v.z * 0.6); if (mode !== 'auto') setMode('auto');
+  }
+  let walking = mode === 'walk';
+  cycleRate = 0;
+  if (mode === 'auto' && moving) {
+    const d = target.clone().sub(actor.position); const dist = d.length();
+    if (dist < 0.02) { actor.position.copy(target); moving = false; }
+    else {
+      const step = Math.min(dist, speed * dt);
+      const next = actor.position.clone().addScaledVector(d.normalize(), step);
+      const sd = screenDelta(actor.position, next);
+      // turn only when really travelling (not in the last few cm) and not more than once per 0.15 s
+      holdT += dt;
+      if (Math.hypot(sd.x, sd.y) > 0.01 && dist > 0.12 && holdT > 0.15) { const nd = pickDir(sd.x, sd.y); if (nd !== dir) { dir = nd; holdT = 0; } }
+      // foot-locked playback: legs cycle at the rate the planted foot needs to keep up with the ground
+      const c = clips['walk_' + dir];
+      const strideWorld = c.ground_stride_px_per_cycle * worldPerPx;
+      const vScreenX = Math.abs(sd.x) / Math.max(1e-6, Math.hypot(sd.x, sd.y)) * speed;
+      cycleRate = strideWorld > 0 && vScreenX > 0.25 * speed ? THREE.MathUtils.clamp(vScreenX / strideWorld, 0.6, 2.2) : speed / 0.9 * (24 / c.frame_count);
+      actor.position.copy(next); walking = true;
+    }
+  }
+  setClip((walking ? 'walk_' : 'idle_') + dir);
+  if (!paused) {
+    const rate = walking && cycleRate ? cycleRate * clip.frame_count : clip.fps;
+    acc += dt * rate;
+    while (acc >= 1) { acc -= 1; frame = (frame + 1) % clip.frame_count; }
+  }
+  showFrame();
+  renderer.render(scene, camera);
+  for (const b of pad.querySelectorAll('button[data-dir]')) b.classList.toggle('on', b.dataset.dir === dir);
+  fpsN++; fpsT += dt; if (fpsT > 0.5) { fps = fpsN / fpsT; fpsN = 0; fpsT = 0; }
+  stats.textContent = `clip  ${clip.animation_name}  ${String(frame + 1).padStart(2)}/${clip.frame_count}\n` +
+    `pos   x ${actor.position.x.toFixed(2)}  z ${actor.position.z.toFixed(2)}\n` +
+    `gait  ${walking ? (cycleRate ? cycleRate.toFixed(2) + ' cycle/s' : clip.fps + ' fps') : '-'}   fps ${fps.toFixed(0)}\n` +
+    `dir switches ${switches}  min gap ${isFinite(minGap) ? (minGap / 1000).toFixed(2) + 's' : '-'}`;
+}
+renderer.setAnimationLoop(() => tick(Math.min(clock.getDelta(), 0.1)));
+window.__alex8 = { tick, SCREEN_RIGHT, SCREEN_UP, get clip() { return clip.animation_name; }, get dir() { return dir; }, get frame() { return frame; }, get switches() { return switches; }, get minGap() { return minGap; }, actor, goTo, setMode, manifest, clips };
+</script>
+</body>
+</html>

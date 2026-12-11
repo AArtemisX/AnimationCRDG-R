@@ -1,0 +1,446 @@
+{
+ "front": {
+  "sheet": "parts_sheet_cardinal",
+  "panel": [
+   0,
+   0
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    158,
+    373
+   ],
+   "head_base": [
+    102,
+    86
+   ],
+   "hair_front": [
+    119,
+    103
+   ],
+   "hair_back": [
+    108,
+    123
+   ],
+   "neck": [
+    26,
+    26
+   ],
+   "torso": [
+    118,
+    107
+   ],
+   "hips": [
+    61,
+    51
+   ],
+   "arm_near": [
+    47,
+    96
+   ],
+   "arm_far": [
+    46,
+    96
+   ],
+   "leg_a": [
+    56,
+    167
+   ],
+   "leg_b": [
+    53,
+    168
+   ],
+   "eyelid_marks": [
+    52,
+    25
+   ]
+  }
+ },
+ "left": {
+  "sheet": "parts_sheet_cardinal",
+  "panel": [
+   1,
+   0
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    141,
+    369
+   ],
+   "head_base": [
+    89,
+    81
+   ],
+   "hair_front": [
+    126,
+    122
+   ],
+   "hair_back": [
+    121,
+    123
+   ],
+   "neck": [
+    25,
+    24
+   ],
+   "torso": [
+    65,
+    119
+   ],
+   "hips": [
+    75,
+    60
+   ],
+   "arm_near": [
+    36,
+    103
+   ],
+   "leg_a": [
+    67,
+    170
+   ],
+   "leg_b": [
+    70,
+    169
+   ],
+   "eyelid_marks": [
+    24,
+    27
+   ]
+  }
+ },
+ "back": {
+  "sheet": "parts_sheet_cardinal",
+  "panel": [
+   0,
+   1
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    153,
+    376
+   ],
+   "head_base": [
+    104,
+    85
+   ],
+   "hair_front": [
+    115,
+    105
+   ],
+   "hair_back": [
+    130,
+    130
+   ],
+   "neck": [
+    27,
+    26
+   ],
+   "torso": [
+    123,
+    108
+   ],
+   "hips": [
+    67,
+    55
+   ],
+   "arm_near": [
+    50,
+    101
+   ],
+   "arm_far": [
+    49,
+    101
+   ],
+   "leg_a": [
+    51,
+    186
+   ],
+   "leg_b": [
+    52,
+    186
+   ]
+  }
+ },
+ "right": {
+  "sheet": "parts_sheet_cardinal",
+  "panel": [
+   1,
+   1
+  ],
+  "mirrored": true,
+  "parts": {
+   "reference_full": [
+    140,
+    373
+   ],
+   "head_base": [
+    90,
+    83
+   ],
+   "hair_front": [
+    119,
+    122
+   ],
+   "hair_back": [
+    122,
+    126
+   ],
+   "neck": [
+    26,
+    25
+   ],
+   "torso": [
+    66,
+    126
+   ],
+   "hips": [
+    77,
+    62
+   ],
+   "arm_near": [
+    37,
+    109
+   ],
+   "leg_a": [
+    74,
+    174
+   ],
+   "leg_b": [
+    69,
+    176
+   ],
+   "eyelid_marks": [
+    25,
+    29
+   ]
+  }
+ },
+ "front_right": {
+  "sheet": "parts_sheet_diagonal",
+  "panel": [
+   0,
+   0
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    149,
+    385
+   ],
+   "head_base": [
+    102,
+    99
+   ],
+   "hair_front": [
+    123,
+    107
+   ],
+   "hair_back": [
+    117,
+    123
+   ],
+   "neck": [
+    26,
+    24
+   ],
+   "torso": [
+    104,
+    102
+   ],
+   "hips": [
+    93,
+    79
+   ],
+   "eyes_closed_face": [
+    76,
+    81
+   ],
+   "arm_near": [
+    56,
+    89
+   ],
+   "arm_far": [
+    40,
+    75
+   ],
+   "leg_a": [
+    67,
+    147
+   ],
+   "leg_b": [
+    76,
+    141
+   ]
+  }
+ },
+ "back_right": {
+  "sheet": "parts_sheet_diagonal",
+  "panel": [
+   1,
+   0
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    140,
+    384
+   ],
+   "head_base": [
+    99,
+    97
+   ],
+   "hair_front": [
+    119,
+    106
+   ],
+   "hair_back": [
+    113,
+    122
+   ],
+   "neck": [
+    25,
+    24
+   ],
+   "torso": [
+    99,
+    101
+   ],
+   "hips": [
+    93,
+    78
+   ],
+   "arm_near": [
+    56,
+    89
+   ],
+   "arm_far": [
+    41,
+    75
+   ],
+   "leg_a": [
+    75,
+    148
+   ],
+   "leg_b": [
+    73,
+    139
+   ]
+  }
+ },
+ "back_left": {
+  "sheet": "parts_sheet_diagonal",
+  "panel": [
+   0,
+   1
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    144,
+    386
+   ],
+   "head_base": [
+    96,
+    97
+   ],
+   "hair_front": [
+    119,
+    107
+   ],
+   "hair_back": [
+    119,
+    126
+   ],
+   "neck": [
+    26,
+    25
+   ],
+   "torso": [
+    99,
+    102
+   ],
+   "hips": [
+    93,
+    79
+   ],
+   "arm_near": [
+    54,
+    89
+   ],
+   "arm_far": [
+    41,
+    74
+   ],
+   "leg_a": [
+    79,
+    147
+   ],
+   "leg_b": [
+    77,
+    142
+   ]
+  }
+ },
+ "front_left": {
+  "sheet": "parts_sheet_diagonal",
+  "panel": [
+   1,
+   1
+  ],
+  "mirrored": false,
+  "parts": {
+   "reference_full": [
+    151,
+    387
+   ],
+   "head_base": [
+    101,
+    98
+   ],
+   "hair_front": [
+    120,
+    108
+   ],
+   "hair_back": [
+    114,
+    125
+   ],
+   "neck": [
+    26,
+    24
+   ],
+   "torso": [
+    106,
+    102
+   ],
+   "hips": [
+    90,
+    79
+   ],
+   "eyes_closed_face": [
+    77,
+    81
+   ],
+   "arm_near": [
+    54,
+    87
+   ],
+   "arm_far": [
+    41,
+    73
+   ],
+   "leg_a": [
+    77,
+    150
+   ],
+   "leg_b": [
+    76,
+    147
+   ]
+  }
+ }
+}
